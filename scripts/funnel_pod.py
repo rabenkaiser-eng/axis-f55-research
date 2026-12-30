@@ -12,8 +12,9 @@ TRI = re.compile(r"^F55_L(\d+)_l(\d+)_.*_X(\d+)_P([\d.]+)_")
 
 def intake(sym, path="/root/mt5/scores.jsonl", top=300):
     best = {}
+    needle = '"sym": "%s"' % sym
     for line in open(path, errors="ignore"):
-        if "F55_" not in line: continue
+        if needle not in line or "F55_" not in line: continue
         try: o = json.loads(line)
         except Exception: continue
         m = TRI.match(o.get("tag") or "")

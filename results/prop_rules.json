@@ -3,7 +3,7 @@
  "daily_loss_pct": 3.0,
  "max_dd_pct": 5.0,
  "trailing": true,
- "max_trades_day": 10,
+ "max_trades_day": 20,
  "max_strats": 18,
  "edge_kept": 0.5,
  "max_risk_pct": 0.35,

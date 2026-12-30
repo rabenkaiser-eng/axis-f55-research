@@ -1,35 +1,42 @@
 # PORTEFEUILLE PROP — AXIS F55
-2026-12-30 12:17
+2026-12-30 23:03
 
 ## Book demontre (DEMO + DEMO_PROV)
 
 | | |
 |---|---|
-| strategies | 5 |
-| risque/trade | 0.25 % |
-| P(+8 % en 250 j) | 67 % |
-| P(casse) | 4.8 % |
+| strategies | 7 |
+| risque/trade | 0.20 % |
+| P(+8 % en 250 j) | 89 % |
+| P(casse) | 3.4 % |
 
+- GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96` (DEMO)
+- GBPJPY `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H48` (DEMO)
 - NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (DEMO)
 - NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
+- GBPUSD `F55_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48` (DEMO)
 - EURJPY `F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144` (DEMO_PROV)
 - USDJPY `F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144` (DEMO)
-- EURJPY `F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48` (DEMO_PROV)
 
 ## Book elargi (DEMO + VEILLE)
 
 | | |
 |---|---|
-| strategies | 5 |
-| risque/trade | 0.25 % |
-| P(+8 % en 250 j) | 67 % |
-| P(casse) | 4.8 % |
+| strategies | 10 |
+| risque/trade | 0.20 % |
+| P(+8 % en 250 j) | 93 % |
+| P(casse) | 4.5 % |
 
+- GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96` (DEMO)
+- GBPJPY `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H48` (DEMO)
 - NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (DEMO)
 - NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
+- GBPUSD `F55_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48` (DEMO)
 - EURJPY `F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144` (DEMO_PROV)
 - USDJPY `F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144` (DEMO)
-- EURJPY `F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48` (DEMO_PROV)
+- USDCAD `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X28_P2.50_Q5.00_TR2631_H48` (VEILLE)
+- USA30IDXUSD `F55_L10_l38_T25_t25_R0_V0_S4_D2_A14_O0.50_X25_P2.00_Q8.00_TR1302_H288` (VEILLE)
+- AUSIDXAUD `F55_L7_l10_T25_t25_R0_V0_S15_D1_A14_O0.50_X15_P3.00_Q10.00_TR0_H288` (VEILLE)
 
 ## Resilience annee par annee (MT5, R net)
 
@@ -69,22 +76,33 @@
 
 | sym | stage | n | meanR | t | win% | R | DD | R/DD | serie | top5% | pire | < -2R |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| AUSIDXAUD | VEILLE | 87 | 0.296 | 1.6 | 49 | 25.7 | 7.4 | 3.5 | 7 | 51% | -3.41 | 2 |
 | EURJPY | DEMO_PROV | 541 | 0.071 | 1.7 | 61 | 38.5 | 13.5 | 2.9 | 6 | 126% | -3.21 | 8 |
 | EURJPY | DEMO_PROV | 137 | 0.314 | 2.9 | 56 | 43.0 | 6.0 | 7.2 | 7 | 45% | -1.10 | 0 |
 | EURJPY | DEMO_PROV | 163 | 0.207 | 2.5 | 58 | 33.8 | 4.6 | 7.3 | 4 | 47% | -1.15 | 0 |
 | EURJPY | DEMO_PROV | 263 | 0.148 | 1.9 | 50 | 38.8 | 17.0 | 2.3 | 8 | 107% | -1.11 | 0 |
+| GBPJPY | DEMO | 144 | 0.629 | 4.3 | 50 | 90.6 | 5.0 | 18.1 | 6 | 35% | -3.00 | 6 |
+| GBPJPY | DEMO | 167 | 0.503 | 4.7 | 62 | 84.0 | 9.1 | 9.2 | 9 | 37% | -1.12 | 0 |
+| GBPJPY | VEILLE | 229 | 0.193 | 1.9 | 51 | 44.1 | 15.4 | 2.9 | 7 | 99% | -3.97 | 9 |
+| GBPJPY | DEMO | 160 | 0.520 | 7.7 | 76 | 83.2 | 2.3 | 36.0 | 3 | 25% | -2.23 | 1 |
+| GBPJPY | DEMO | 300 | 0.276 | 4.7 | 64 | 82.7 | 8.7 | 9.5 | 5 | 49% | -3.61 | 1 |
+| GBPUSD | VEILLE | 125 | 0.147 | 1.1 | 48 | 18.4 | 12.4 | 1.5 | 7 | 119% | -4.48 | 1 |
+| GBPUSD | VEILLE | 421 | 0.119 | 2.4 | 57 | 50.3 | 14.1 | 3.6 | 7 | 98% | -4.12 | 3 |
+| GBPUSD | DEMO | 184 | 0.399 | 3.8 | 59 | 73.4 | 8.4 | 8.8 | 4 | 46% | -4.04 | 1 |
+| GBPUSD | VEILLE | 195 | 0.275 | 2.7 | 48 | 53.6 | 7.9 | 6.8 | 8 | 67% | -1.57 | 0 |
 | NZDJPY | DEMO | 148 | 0.377 | 4.8 | 67 | 55.7 | 3.3 | 16.7 | 5 | 35% | -1.88 | 0 |
 | NZDUSD | DEMO | 388 | 0.190 | 4.0 | 54 | 73.9 | 9.7 | 7.6 | 8 | 72% | -5.00 | 1 |
+| USA30IDXUSD | VEILLE | 288 | 0.161 | 1.9 | 38 | 46.5 | 11.9 | 3.9 | 9 | 119% | -1.13 | 0 |
 | USDCAD | VEILLE | 115 | 0.179 | 2.4 | 56 | 20.6 | 6.0 | 3.4 | 5 | 47% | -1.09 | 0 |
 | USDJPY | DEMO | 314 | 0.269 | 2.9 | 54 | 84.5 | 16.1 | 5.2 | 9 | 71% | -8.10 | 10 |
 | USDJPY | DEMO | 225 | 0.257 | 3.7 | 63 | 57.9 | 6.1 | 9.5 | 4 | 30% | -2.55 | 1 |
 | USDJPY | VEILLE | 188 | 0.504 | 3.1 | 52 | 94.8 | 13.9 | 6.8 | 6 | 50% | -10.11 | 6 |
 
-**POOL** : n=2482, mean=0.218 R, t=8.7, win=57%, R=541, DD=18.4 R, R/DD=29.5, pire trade -10.11 R, < -2R : 26
+**POOL** : n=4782, mean=0.250 R, t=13.4, win=56%, R=1194, DD=18.4 R, R/DD=65.0, pire trade -10.11 R, < -2R : 50
 
 ## Regles de gestion (prop)
 
-- objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 10 trades/jour max
+- objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour max
 - **cap de perte par trade : 1.50 R** (le pire trade observe est -10.1 R)
 - **hedging : interdit** (aucune position opposee sur un meme symbole)
 - **spread** : cout = spread Upcomers de l'heure x 1.40 ; refuser si le spread live depasse
