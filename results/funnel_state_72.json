@@ -21996,6 +21996,66 @@
    "why": "",
    "fail": 0,
    "since": "2026-12-30 22:34"
+  },
+  "DEUIDXEUR|F55_L42_l3_T25_t10_R0_V0_S7_D1_A14_O0.50_X4_P3.00_Q8.00_TR1520_H144": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l3_T25_t10_R0_V0_S7_D1_A14_O0.50_X4_P3.00_Q8.00_TR1520_H144",
+   "tri": "42-3-4",
+   "fit": 1.6613,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 23:54"
+  },
+  "DEUIDXEUR|F55_L42_l11_T25_t25_R0_V0_S7_D1_A14_O0.50_X4_P3.00_Q8.00_TR1520_H144": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l11_T25_t25_R0_V0_S7_D1_A14_O0.50_X4_P3.00_Q8.00_TR1520_H144",
+   "tri": "42-11-4",
+   "fit": 1.3334,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 23:54"
+  },
+  "DEUIDXEUR|F55_L42_l0_T25_t10_R0_V0_S4_D1_A14_O0.50_X12_P3.00_Q8.00_TR1303_H288": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l0_T25_t10_R0_V0_S4_D1_A14_O0.50_X12_P3.00_Q8.00_TR1303_H288",
+   "tri": "42-0-12",
+   "fit": 1.2719,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 23:54"
+  },
+  "DEUIDXEUR|F55_L42_l0_T25_t10_R0_V0_S5_D1_A14_O0.50_X7_P2.00_Q8.00_TR1302_H144": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l0_T25_t10_R0_V0_S5_D1_A14_O0.50_X7_P2.00_Q8.00_TR1302_H144",
+   "tri": "42-0-7",
+   "fit": 1.0706,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 23:54"
+  },
+  "DEUIDXEUR|F55_L42_l0_T25_t10_R0_V0_S7_D1_A14_O0.50_X16_P2.00_Q8.00_TR1302_H96": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l0_T25_t10_R0_V0_S7_D1_A14_O0.50_X16_P2.00_Q8.00_TR1302_H96",
+   "tri": "42-0-16",
+   "fit": 1.035,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 23:54"
   }
  },
  "ledger": [
