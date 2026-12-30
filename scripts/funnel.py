@@ -48,9 +48,13 @@ class PodRunner:
         self.lab = os.environ.get("IMPLAB", "C:/EAFarm/MT5/IMPLAB")
 
     def sh(self, c, t=3600):
-        r = subprocess.run(["ssh", "-i", self.key, "-p", self.port, "-o", "StrictHostKeyChecking=no", self.host, c], capture_output=True, text=True, timeout=t)
-        if r.returncode: raise RuntimeError("ssh : " + r.stderr[-300:])
-        return r.stdout
+        last = None
+        for i in range(4):
+            r = subprocess.run(["ssh", "-i", self.key, "-p", self.port, "-o", "StrictHostKeyChecking=no", self.host, c], capture_output=True, text=True, timeout=t)
+            if r.returncode == 0: return r.stdout
+            last = r.stderr[-300:]
+            time.sleep(5 + 10 * i)
+        raise RuntimeError("ssh : " + (last or ""))
 
     def scp(self, a, b):
         subprocess.run(["scp", "-q", "-i", self.key, "-P", self.port, "-o", "StrictHostKeyChecking=no", a, self.host + ":" + b], check=True, timeout=300)
