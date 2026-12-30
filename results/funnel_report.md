@@ -1,11 +1,11 @@
-# Funnel F55 : 2026-12-30 22:31
+# Funnel F55 : 2026-12-30 23:06
 
 ## Pod 72
-55 candidats, 10 tests en C
+60 candidats, 10 tests en C
 
 | etape | nombre |
 |---|---|
-| A | 10 |
+| A | 15 |
 | DEMO | 3 |
 | DEMO_PROV | 4 |
 | REJET_A | 1 |
@@ -23,13 +23,13 @@
 - **VEILLE** GBPUSD `F55_L3_l3_T20_t25_R0_V0_S15_D2_A14_O0.50_X42_P2.00_Q8.00_TR2637_H48` : R=41.6 n=154 t=2.43 p=0.0075 seuil=0.0031 (test 8)
 
 ## Pod p2
-90 candidats, 17 tests en C
+95 candidats, 17 tests en C
 
 | etape | nombre |
 |---|---|
 | A | 5 |
 | DEMO | 6 |
-| REJET_A | 36 |
+| REJET_A | 41 |
 | REJET_B | 32 |
 | REJET_C | 7 |
 | REJET_D | 1 |
