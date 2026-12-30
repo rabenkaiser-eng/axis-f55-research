@@ -9,5 +9,6 @@
  "max_risk_pct": 0.35,
  "max_breach": 0.05,
  "horizon_days": 250,
- "sims": 2000
+ "sims": 2000,
+ "loss_cap_R": 1.5
 }

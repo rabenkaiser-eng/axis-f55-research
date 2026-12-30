@@ -8,7 +8,7 @@ import datetime as dt, json, math, os, random
 
 RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
 RULES = dict(target_pct=8.0, daily_loss_pct=3.0, max_dd_pct=5.0, trailing=True, max_trades_day=3, max_strats=18,
-             edge_kept=0.5, max_risk_pct=0.35, max_breach=0.05, horizon_days=250, sims=2000)
+             edge_kept=0.5, max_risk_pct=0.35, max_breach=0.05, horizon_days=250, sims=2000, loss_cap_R=0.0)
 WINDOWS = [("2018-03-01", "2019-01-01"), ("2021-01-01", "2023-01-01")]
 GRID = [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.5, 0.75, 1.0]
 
@@ -43,6 +43,7 @@ def merge(cs, R):
         d = t0 // 86400; sym = cs[i]["sym"]
         op = [x for x in live.get(sym, []) if x[0] > t0]; live[sym] = op
         if cnt.get(d, 0) >= R["max_trades_day"] or any(x[1] != s for x in op): continue
+        if R.get("loss_cap_R"): r = max(r, -R["loss_cap_R"])
         op.append((t1, s)); cnt[d] = cnt.get(d, 0) + 1; keep.append((d, r))
     return keep
 
