@@ -20,7 +20,8 @@ PERIOD = [("2018.03.01", "2019.01.01")]
 
 def main(n=5):
     os.environ.setdefault("FUNNEL_PARALLEL", "1")
-    out = {}
+    rp0 = os.path.join(F.RES, "multipair.json")
+    out = json.load(open(rp0)) if os.path.exists(rp0) else {}
     for pod in ("72", "p2"):
         st = F.load(pod)
         cands = [c for c in st["cands"].values() if c["stage"] in ("DEMO", "VEILLE")]
@@ -28,6 +29,7 @@ def main(n=5):
         r = F.PodRunner(pod)
         others = [s for s in SYMS[pod]]
         for c in cands:
+            if "%s|%s" % (pod, c["tag"]) in out: continue
             targets = [s for s in others if s != c["sym"]][:n]
             res = {}
             for s in targets:

@@ -1,0 +1,13 @@
+{
+ "target_pct": 8.0,
+ "daily_loss_pct": 3.0,
+ "max_dd_pct": 5.0,
+ "trailing": true,
+ "max_trades_day": 3,
+ "max_strats": 18,
+ "edge_kept": 0.5,
+ "max_risk_pct": 0.35,
+ "max_breach": 0.05,
+ "horizon_days": 250,
+ "sims": 2000
+}

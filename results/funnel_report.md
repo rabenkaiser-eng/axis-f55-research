@@ -1,14 +1,14 @@
-# Funnel F55 : 2026-12-30 03:52
+# Funnel F55 : 2026-12-30 10:03
 
 ## Pod 72
-26 candidats, 4 tests en C
+40 candidats, 4 tests en C
 
 | etape | nombre |
 |---|---|
-| A | 16 |
+| A | 20 |
 | C | 4 |
 | DEMO | 2 |
-| REJET_B | 2 |
+| REJET_B | 12 |
 | REJET_C | 1 |
 | VEILLE | 1 |
 
@@ -21,14 +21,19 @@
 - **C** EURJPY `F55_L2_l3_T40_t25_R0_V0_S5_D2_A14_O0.50_X48_P2.50_Q8.00_TR1302_H48` : aucun trade sur [('2012.03.01', '2015.01.01'), ('2015.01.01', '2018.01.01')]
 
 ## Pod p2
-23 candidats, 3 tests en C
+51 candidats, 6 tests en C
 
 | etape | nombre |
 |---|---|
-| A | 18 |
-| REJET_B | 2 |
+| A | 31 |
+| DEMO | 2 |
+| REJET_A | 5 |
+| REJET_B | 9 |
 | REJET_C | 2 |
+| REJET_D | 1 |
 | VEILLE | 1 |
 
+- **DEMO** NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` : corr max -0.05 avec USDJPY F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X8_P2.00_Q8.00_TR2057_H144
+- **DEMO** NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` : corr max 0.31 avec NZDUSD F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144
 - **VEILLE** USDCAD `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X28_P2.50_Q5.00_TR2631_H48` : R=16.6 n=89 t=2.33 p=0.0099 seuil=0.0072 (test 2)
 

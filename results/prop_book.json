@@ -1,29 +1,7 @@
 {
  "prouve": {
-  "risk": 0.3,
-  "p_pass": 0.4935,
-  "p_breach": 0.0275,
-  "strats": [
-   {
-    "sym": "NZDUSD",
-    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144",
-    "stage": "DEMO"
-   },
-   {
-    "sym": "NZDJPY",
-    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96",
-    "stage": "DEMO"
-   },
-   {
-    "sym": "EURJPY",
-    "tag": "F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48",
-    "stage": "DEMO_PROV"
-   }
-  ]
- },
- "elargi": {
-  "risk": 0.3,
-  "p_pass": 0.5655,
+  "risk": 0.25,
+  "p_pass": 0.668,
   "p_breach": 0.0475,
   "strats": [
    {
@@ -38,13 +16,50 @@
    },
    {
     "sym": "EURJPY",
-    "tag": "F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48",
+    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
     "stage": "DEMO_PROV"
    },
    {
-    "sym": "USDCAD",
-    "tag": "F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X28_P2.50_Q5.00_TR2631_H48",
-    "stage": "VEILLE"
+    "sym": "USDJPY",
+    "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "EURJPY",
+    "tag": "F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48",
+    "stage": "DEMO_PROV"
+   }
+  ]
+ },
+ "elargi": {
+  "risk": 0.25,
+  "p_pass": 0.668,
+  "p_breach": 0.0475,
+  "strats": [
+   {
+    "sym": "NZDUSD",
+    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "NZDJPY",
+    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "EURJPY",
+    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
+    "stage": "DEMO_PROV"
+   },
+   {
+    "sym": "USDJPY",
+    "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "EURJPY",
+    "tag": "F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48",
+    "stage": "DEMO_PROV"
    }
   ]
  }

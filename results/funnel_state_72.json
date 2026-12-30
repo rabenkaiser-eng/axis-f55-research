@@ -13151,6 +13151,42 @@
    "why": "aucun trade sur [('2025.01.01', '2026.09.30')]",
    "fail": 1,
    "since": "2026-12-30 09:20"
+  },
+  "USSC2000IDXUSD|F55_L10_l16_T25_t25_R0_V0_S4_D1_A14_O0.50_X32_P2.00_Q10.00_TR2150_H48": {
+   "sym": "USSC2000IDXUSD",
+   "tag": "F55_L10_l16_T25_t25_R0_V0_S4_D1_A14_O0.50_X32_P2.00_Q10.00_TR2150_H48",
+   "tri": "10-16-32",
+   "fit": 3.1136,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 10:30"
+  },
+  "USSC2000IDXUSD|F55_L9_l1_T25_t40_R0_V0_S15_D1_A14_O0.50_X18_P2.50_Q10.00_TR0_H96": {
+   "sym": "USSC2000IDXUSD",
+   "tag": "F55_L9_l1_T25_t40_R0_V0_S15_D1_A14_O0.50_X18_P2.50_Q10.00_TR0_H96",
+   "tri": "9-1-18",
+   "fit": 2.3595,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 10:30"
+  },
+  "USSC2000IDXUSD|F55_L10_l16_T25_t25_R0_V0_S0_D1_A14_O0.50_X45_P2.50_Q10.00_TR1127_H96": {
+   "sym": "USSC2000IDXUSD",
+   "tag": "F55_L10_l16_T25_t25_R0_V0_S0_D1_A14_O0.50_X45_P2.50_Q10.00_TR1127_H96",
+   "tri": "10-16-45",
+   "fit": 2.2446,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "",
+   "fail": 0,
+   "since": "2026-12-30 10:30"
   }
  },
  "ledger": [

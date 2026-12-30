@@ -1,34 +1,44 @@
 # PORTEFEUILLE PROP — AXIS F55
-2026-12-30 11:35
+2026-12-30 12:17
 
 ## Book demontre (DEMO + DEMO_PROV)
 
 | | |
 |---|---|
-| strategies | 3 |
-| risque/trade | 0.30 % |
-| P(+8 % en 250 j) | 49 % |
-| P(casse) | 2.8 % |
+| strategies | 5 |
+| risque/trade | 0.25 % |
+| P(+8 % en 250 j) | 67 % |
+| P(casse) | 4.8 % |
 
 - NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (DEMO)
 - NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
+- EURJPY `F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144` (DEMO_PROV)
+- USDJPY `F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144` (DEMO)
 - EURJPY `F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48` (DEMO_PROV)
 
 ## Book elargi (DEMO + VEILLE)
 
 | | |
 |---|---|
-| strategies | 4 |
-| risque/trade | 0.30 % |
-| P(+8 % en 250 j) | 57 % |
+| strategies | 5 |
+| risque/trade | 0.25 % |
+| P(+8 % en 250 j) | 67 % |
 | P(casse) | 4.8 % |
 
 - NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (DEMO)
 - NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
+- EURJPY `F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144` (DEMO_PROV)
+- USDJPY `F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144` (DEMO)
 - EURJPY `F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48` (DEMO_PROV)
-- USDCAD `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X28_P2.50_Q5.00_TR2631_H48` (VEILLE)
 
 ## Resilience annee par annee (MT5, R net)
+
+### EURJPY
+
+| an | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| R (n, t) | 22.8 (57, t3.02) | 36.9 (199, t2.67) | 23.5 (219, t1.60) | 13.2 (280, t0.89) | 5.5 (209, t0.42) | 31.5 (155, t2.02) | 72.1 (161, t4.71) | 32.6 (178, t2.34) | 38.5 (133, t3.30) |
+| R (n, t) | -3.1 (31, t-0.50) | 10.7 (48, t1.24) | 31.9 (50, t3.29) | 21.1 (57, t2.11) | 20.6 (54, t2.45) | 18.2 (62, t2.11) | 28.9 (57, t2.69) | 10.4 (51, t1.26) | 21.0 (35, t2.22) |
 
 ### NZDJPY
 
@@ -47,6 +57,13 @@
 | an | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|---|---|---|---|
 | R (n, t) | 4.0 (26, t1.08) | 8.0 (30, t1.46) | 6.0 (51, t1.05) | 7.2 (51, t1.23) | 9.4 (38, t2.31) | 26.3 (75, t3.01) | 5.3 (41, t0.73) | 32.1 (60, t4.38) | 21.7 (46, t3.12) |
+
+### USDJPY
+
+| an | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| R (n, t) | 9.0 (47, t0.98) | 20.2 (70, t1.78) | 29.1 (100, t2.07) | 50.5 (160, t2.81) | 24.6 (110, t1.10) | 41.1 (123, t2.67) | 45.4 (93, t3.25) | 20.1 (66, t1.72) | 21.2 (51, t2.23) |
+| R (n, t) | 19.2 (60, t2.59) | 15.8 (60, t2.16) | 24.0 (75, t2.77) | 18.5 (109, t1.77) | 19.9 (59, t2.43) | 20.2 (79, t1.57) | 30.3 (73, t3.97) | 17.6 (54, t2.41) | 15.6 (40, t2.62) |
 
 ## Distribution des trades (fenetres OOS 2018 + 2021-22)
 
@@ -67,7 +84,7 @@
 
 ## Regles de gestion (prop)
 
-- objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 3 trades/jour max
+- objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 10 trades/jour max
 - **cap de perte par trade : 1.50 R** (le pire trade observe est -10.1 R)
 - **hedging : interdit** (aucune position opposee sur un meme symbole)
 - **spread** : cout = spread Upcomers de l'heure x 1.40 ; refuser si le spread live depasse
