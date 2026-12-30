@@ -1,0 +1,14 @@
+groupes canoniques >1 tag : 30 (90 tags) ; stats differentes : 0
+tops CSV avec trades : 180 tags, 120 canoniques, 115 jeux de stats distincts
+USA500IDXUSD    top20: 19 canoniques,  3 triplets ; communs avec top10 CSV (3 cellules): 0
+USATECHIDXUSD   top20: 18 canoniques,  4 triplets ; communs avec top10 CSV (3 cellules): 0
+EURJPY          top20: 18 canoniques,  7 triplets ; communs avec top10 CSV (3 cellules): 9
+USA30IDXUSD     top20: 18 canoniques,  6 triplets ; communs avec top10 CSV (3 cellules): 0
+GBPUSD          top20: 16 canoniques,  5 triplets ; communs avec top10 CSV (3 cellules): 0
+USDJPY          top20: 20 canoniques, 15 triplets ; communs avec top10 CSV (3 cellules): 0
+XAUUSD          top20: 17 canoniques,  6 triplets ; communs avec top10 CSV (3 cellules): 0
+DEUIDXEUR       top20: 15 canoniques,  5 triplets ; communs avec top10 CSV (3 cellules): 0
+GBRIDXGBP       top20:  9 canoniques,  4 triplets ; communs avec top10 CSV (3 cellules): 6
+FRAIDXEUR       top20: 14 canoniques,  4 triplets ; communs avec top10 CSV (3 cellules): 0
+USSC2000IDXUSD  top20: 16 canoniques,  4 triplets ; communs avec top10 CSV (3 cellules): 0
+genes aleatoires dont thr est neutre : 87.9% ; thr2 neutre : 93.8%

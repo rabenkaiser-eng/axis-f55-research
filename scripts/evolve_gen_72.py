@@ -130,6 +130,35 @@ def tag_of(g):
                g["sess"], g["dirn"], g["atrp"], g["off"], g["rev"], g["sl"], g["tp"], g.get("trail", 0), g.get("hold", 96)))
 
 
+def canon(g):
+    """Forme canonique F55 : neutralise les genes sans effet dans AXIS_V5_OPT_TEMPLATE.mq5.
+    - off  : jamais lu par gCond() (parametre passe mais inutilise)
+    - thr  : lu seulement si cond H4 (look) ou M5 (rev) est dans 0..3 ; thr2 : idem cond M30 (look2)
+    - dirn : F55 met lng=sht=true, donc 0 (both) prend toujours long = 1 (sauf filtre trend=1)
+    - conditions 52 et 53 : code identique a 50 et 51
+    - trail 1000+k*100+a*10+q : q sans effet pour k = 4,5,6,7,9,11,14
+    """
+    if g.get("fam") != 55:
+        return g
+    c = dict(g)
+    c["off"] = 0.5
+    if c["dirn"] == 0 and c["trend"] != 1: c["dirn"] = 1
+    t = c.get("trail", 0)
+    _ema_look = 24 <= t <= 26 or (t >= 1000 and (t - 1000) // 100 in (4, 8))   # hMA1 = EMA(look)
+    for k in ("look", "look2", "rev"):
+        if c[k] in (52, 53) and not (k == "look" and _ema_look): c[k] -= 2
+    if c["look"] > 3 and c["rev"] > 3: c["thr"] = 25
+    if c["look2"] > 3: c["thr2"] = 25
+    if t >= 1000 and (t - 1000) // 100 in (4, 5, 6, 7, 9, 11, 14):
+        c["trail"] = t - t % 10
+    return c
+
+
+def canon_tag(tag):
+    g = parse_tag(tag)
+    return tag_of(canon(g)) if g else tag
+
+
 def rand_gene():
     f = random.choice(SPACE["fam"])
     if f == 54 or f == 55 or f == 56:
@@ -211,7 +240,13 @@ def fitness(min_k=2, symf=None):
                 _tw *= 0.5
         out.append((o["fitness"] * _capb * _tw, t, k, o.get("p25", 0), o.get("pos", 0), o.get("n", 0), o.get("capture", 0.0)))
     out.sort(reverse=True)
-    return out
+    # CANON : un seul representant (le mieux classe) par strategie reelle
+    _seen, _uniq = set(), []
+    for r in out:
+        k = canon_tag(r[1])
+        if k in _seen: continue
+        _seen.add(k); _uniq.append(r)
+    return _uniq
 
 
 def main():
@@ -314,7 +349,7 @@ def main():
     print("mode=%s history=%d parents=%d" % (mode, len(ranked), len(parents)), file=sys.stderr)
 
     genes = []
-    known = set(r[1] for r in ranked)               # tags deja evalues -> pas de doublons
+    known = set(canon_tag(r[1]) for r in ranked)               # tags deja evalues -> pas de doublons
     seen_t = set()
     if mode in ("semi", "deep") and parents:
         genes = parents[:ngen]                      # on re-teste les meilleurs, sans mutation
@@ -324,7 +359,7 @@ def main():
         # ELITISME: re-teste les top parents inchanges (preserve le meilleur genome du plateau)
         elite_n = max(1, ngen // 100)
         genes = [dict(g) for g in parents[:elite_n]]
-        seen_t = set(tag_of(g) for g in genes)
+        seen_t = set(tag_of(canon(g)) for g in genes)
         tries = 0
         while len(genes) < ngen and tries < ngen * 30:
             tries += 1
@@ -335,6 +370,7 @@ def main():
                 g = crossover(*random.choices(parents, weights=_pw, k=2))  # 15% crossover (rank-weighted)
             else:
                 g = rand_gene()                        # 25% explorateurs
+            g = canon(g)
             t = tag_of(g)
             if t in seen_t or t in known:
                 continue
@@ -350,7 +386,7 @@ def main():
                 _t = _l.strip()
                 if not _t: continue
                 _g = parse_tag(_t)
-                if _g and tag_of(_g) not in known:
+                if _g and tag_of(canon(_g)) not in known:
                     _inj.append(_g)
             if _inj and genes:
                 _k = min(len(_inj), max(1, ngen // 10), len(genes))
