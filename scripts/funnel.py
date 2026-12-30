@@ -63,7 +63,9 @@ class PodRunner:
 
     def run(self, sym, tags, periods):
         for _ in range(20):         # laisse finir les restes de la manche (5 min max)
-            if not self.sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true").strip(): break
+            _o = self.sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true")
+            _busy = [l for l in _o.splitlines() if ("stagger_run" in l or "opt_pod2" in l) and "pgrep" not in l]
+            if not _busy: break
             time.sleep(15)
         else: raise RuntimeError("manche en cours sur le pod")
         exp = self.lab + "/MQL5/Experts/eepeek/"

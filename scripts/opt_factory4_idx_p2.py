@@ -54,7 +54,9 @@ def survivors(tdir):
 def round_(rnd, n, mode):
     t0 = time.time()
     for k in range(40):         # restes d une manche interrompue ou d un test : 10 min max
-        if not sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true").strip(): break
+        _o = sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true")
+        _busy = [l for l in _o.splitlines() if ("stagger_run" in l or "opt_pod2" in l) and "pgrep" not in l]
+        if not _busy: break
         time.sleep(15)
     else: log("round %d: des testeurs tournent encore sur le pod" % rnd)
     if mode == "multi":
