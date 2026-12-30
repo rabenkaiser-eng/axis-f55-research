@@ -1,0 +1,31 @@
+{
+ "prouve": {
+  "risk": 0.35,
+  "p_pass": 0.0045,
+  "p_breach": 0.019,
+  "strats": [
+   {
+    "sym": "USDJPY",
+    "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
+    "stage": "DEMO"
+   }
+  ]
+ },
+ "elargi": {
+  "risk": 0.35,
+  "p_pass": 0.053,
+  "p_breach": 0.0345,
+  "strats": [
+   {
+    "sym": "USDJPY",
+    "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "USDCAD",
+    "tag": "F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X28_P2.50_Q5.00_TR2631_H48",
+    "stage": "VEILLE"
+   }
+  ]
+ }
+}
