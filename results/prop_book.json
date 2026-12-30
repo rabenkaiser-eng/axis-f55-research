@@ -1,9 +1,24 @@
 {
  "prouve": {
-  "risk": 0.35,
-  "p_pass": 0.0045,
-  "p_breach": 0.019,
+  "risk": 0.25,
+  "p_pass": 0.441,
+  "p_breach": 0.046,
   "strats": [
+   {
+    "sym": "NZDUSD",
+    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "NZDJPY",
+    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "EURJPY",
+    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
+    "stage": "DEMO_PROV"
+   },
    {
     "sym": "USDJPY",
     "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
@@ -12,10 +27,25 @@
   ]
  },
  "elargi": {
-  "risk": 0.35,
-  "p_pass": 0.053,
-  "p_breach": 0.0345,
+  "risk": 0.25,
+  "p_pass": 0.4965,
+  "p_breach": 0.0475,
   "strats": [
+   {
+    "sym": "NZDUSD",
+    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "NZDJPY",
+    "tag": "F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "EURJPY",
+    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
+    "stage": "DEMO_PROV"
+   },
    {
     "sym": "USDJPY",
     "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",

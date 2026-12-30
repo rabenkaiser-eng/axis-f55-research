@@ -23,7 +23,7 @@ def strategies(stages):
     for pod in ("72", "p2"):
         p = os.path.join(RES, "funnel_state_%s.json" % pod)
         if os.path.exists(p): out += [c for c in json.load(open(p))["cands"].values() if c["stage"] in stages and c.get("tr")]
-    return sorted(out, key=lambda c: -c["res"]["C"]["t"])
+    return sorted(out, key=lambda c: -((c["res"].get("C") or c["res"].get("B") or {}).get("t", 0.0)))
 
 def days(cs=()):
     out = []; st = [c.get("start") for c in cs]
@@ -104,8 +104,8 @@ def section(title, cs, R):
 
 def main():
     R = rules()
-    a, ja = section("Book prouve (DEMO)", strategies(("DEMO",)), R)
-    b, jb = section("Book elargi (DEMO + VEILLE), demo seulement", strategies(("DEMO", "VEILLE")), R)
+    a, ja = section("Book prouve (DEMO)", strategies(("DEMO", "DEMO_PROV")), R)
+    b, jb = section("Book elargi (DEMO + VEILLE), demo seulement", strategies(("DEMO", "DEMO_PROV", "VEILLE")), R)
     L = ["# Book prop", "", "Regles : objectif %.1f %%, perte jour %.1f %%, DD %.1f %% (%s), %d trades/jour max. Gain moyen reduit de %.0f %% par prudence. Pertes latentes non simulees." % (
         R["target_pct"], R["daily_loss_pct"], R["max_dd_pct"], "suiveur" if R["trailing"] else "fixe", R["max_trades_day"], 100 * (1 - R["edge_kept"])), ""] + a + b
     open(os.path.join(RES, "prop_report.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")

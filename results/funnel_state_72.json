@@ -32,7 +32,7 @@
    "tag": "F55_L6_l3_T25_t50_R0_V0_S4_D2_A14_O0.50_X42_P2.00_Q8.00_TR1730_H144",
    "tri": "6-3-42",
    "fit": null,
-   "stage": "C",
+   "stage": "DEMO_PROV",
    "seen": true,
    "res": {
     "A": {
@@ -50,7 +50,7 @@
      "t": 1.823
     }
    },
-   "why": "aucun trade sur [('2012.03.01', '2015.01.01'), ('2015.01.01', '2018.01.01')]",
+   "why": "C impossible (hcc 2012-2017) -> admis sur A+B",
    "fail": 1,
    "since": "2026-12-30 03:06",
    "day": {
@@ -3615,14 +3615,15 @@
      -1,
      -1.01
     ]
-   ]
+   ],
+   "prov": true
   },
   "EURJPY|F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144": {
    "sym": "EURJPY",
    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
    "tri": "22-3-42",
    "fit": null,
-   "stage": "C",
+   "stage": "DEMO_PROV",
    "seen": true,
    "res": {
     "A": {
@@ -3640,7 +3641,7 @@
      "t": 3.007
     }
    },
-   "why": "aucun trade sur [('2012.03.01', '2015.01.01'), ('2015.01.01', '2018.01.01')]",
+   "why": "C impossible (hcc 2012-2017) -> admis sur A+B",
    "fail": 1,
    "since": "2026-12-30 03:06",
    "day": {
@@ -4585,7 +4586,8 @@
      -1,
      -1.003
     ]
-   ]
+   ],
+   "prov": true
   },
   "FRAIDXEUR|F55_L3_l13_T50_t25_R0_V0_S5_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96": {
    "sym": "FRAIDXEUR",
@@ -4595,8 +4597,8 @@
    "stage": "A",
    "seen": true,
    "res": {},
-   "why": "",
-   "fail": 0,
+   "why": "aucun trade sur [('2025.01.01', '2026.09.30')]",
+   "fail": 1,
    "since": "2026-12-30 03:06"
   },
   "FRAIDXEUR|F55_L25_l29_T25_t25_R0_V0_S0_D2_A14_O0.50_X0_P1.50_Q8.00_TR2057_H96": {
@@ -4607,8 +4609,8 @@
    "stage": "A",
    "seen": true,
    "res": {},
-   "why": "",
-   "fail": 0,
+   "why": "aucun trade sur [('2025.01.01', '2026.09.30')]",
+   "fail": 1,
    "since": "2026-12-30 03:06"
   },
   "FRAIDXEUR|F55_L25_l4_T30_t25_R0_V0_S4_D2_A14_O0.50_X0_P1.50_Q8.00_TR1303_H48": {
@@ -4619,8 +4621,8 @@
    "stage": "A",
    "seen": true,
    "res": {},
-   "why": "",
-   "fail": 0,
+   "why": "aucun trade sur [('2025.01.01', '2026.09.30')]",
+   "fail": 1,
    "since": "2026-12-30 03:06"
   },
   "GBPUSD|F55_L22_l3_T25_t25_R0_V0_S15_D2_A14_O0.50_X42_P2.00_Q8.00_TR1302_H144": {
@@ -4664,10 +4666,25 @@
    "tag": "F55_L4_l4_T25_t25_R0_V0_S15_D2_A14_O0.50_X54_P2.50_Q8.00_TR2631_H144",
    "tri": "4-4-54",
    "fit": null,
-   "stage": "A",
+   "stage": "REJET_B",
    "seen": true,
-   "res": {},
-   "why": "",
+   "res": {
+    "A": {
+     "R": 80.59,
+     "R2": 55.93,
+     "n": 298,
+     "dd": 12.46,
+     "t": 2.961
+    },
+    "B": {
+     "R": 0.03,
+     "R2": -7.23,
+     "n": 100,
+     "dd": 8.79,
+     "t": 0.002
+    }
+   },
+   "why": "R=0.0 n=100 t=0.00",
    "fail": 0,
    "since": "2026-12-30 03:06"
   },
@@ -4676,10 +4693,25 @@
    "tag": "F55_L4_l4_T25_t25_R0_V0_S4_D2_A14_O0.50_X49_P3.00_Q8.00_TR1430_H144",
    "tri": "4-4-49",
    "fit": null,
-   "stage": "A",
+   "stage": "REJET_B",
    "seen": true,
-   "res": {},
-   "why": "",
+   "res": {
+    "A": {
+     "R": 48.13,
+     "R2": 14.08,
+     "n": 404,
+     "dd": 8.56,
+     "t": 2.048
+    },
+    "B": {
+     "R": -19.01,
+     "R2": -27.94,
+     "n": 133,
+     "dd": 19.61,
+     "t": -1.843
+    }
+   },
+   "why": "R=-19.0 n=133 t=-1.84",
    "fail": 0,
    "since": "2026-12-30 03:06"
   },
@@ -4688,10 +4720,25 @@
    "tag": "F55_L4_l29_T25_t25_R0_V0_S4_D2_A14_O0.50_X38_P2.50_Q8.00_TR1302_H144",
    "tri": "4-29-38",
    "fit": null,
-   "stage": "A",
+   "stage": "REJET_B",
    "seen": true,
-   "res": {},
-   "why": "",
+   "res": {
+    "A": {
+     "R": 70.83,
+     "R2": 32.94,
+     "n": 433,
+     "dd": 19.73,
+     "t": 2.42
+    },
+    "B": {
+     "R": -5.0,
+     "R2": -14.13,
+     "n": 127,
+     "dd": 9.04,
+     "t": -0.514
+    }
+   },
+   "why": "R=-5.0 n=127 t=-0.51",
    "fail": 0,
    "since": "2026-12-30 03:06"
   },
@@ -4784,7 +4831,7 @@
    "tag": "F55_L40_l3_T25_t50_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q5.00_TR1302_H48",
    "tri": "40-3-42",
    "fit": 6.4824,
-   "stage": "C",
+   "stage": "DEMO_PROV",
    "seen": false,
    "res": {
     "A": {
@@ -4802,7 +4849,7 @@
      "t": 2.862
     }
    },
-   "why": "aucun trade sur [('2012.03.01', '2015.01.01'), ('2015.01.01', '2018.01.01')]",
+   "why": "C impossible (hcc 2012-2017) -> admis sur A+B",
    "fail": 1,
    "since": "2026-12-30 03:07",
    "day": {
@@ -5926,14 +5973,15 @@
      -1,
      1.995
     ]
-   ]
+   ],
+   "prov": true
   },
   "EURJPY|F55_L2_l3_T40_t25_R0_V0_S5_D2_A14_O0.50_X48_P2.50_Q8.00_TR1302_H48": {
    "sym": "EURJPY",
    "tag": "F55_L2_l3_T40_t25_R0_V0_S5_D2_A14_O0.50_X48_P2.50_Q8.00_TR1302_H48",
    "tri": "2-3-48",
    "fit": 6.0171,
-   "stage": "C",
+   "stage": "DEMO_PROV",
    "seen": false,
    "res": {
     "A": {
@@ -5951,7 +5999,7 @@
      "t": 2.039
     }
    },
-   "why": "aucun trade sur [('2012.03.01', '2015.01.01'), ('2015.01.01', '2018.01.01')]",
+   "why": "C impossible (hcc 2012-2017) -> admis sur A+B",
    "fail": 1,
    "since": "2026-12-30 03:07",
    "day": {
@@ -7753,7 +7801,8 @@
      -1,
      0.343
     ]
-   ]
+   ],
+   "prov": true
   },
   "USDJPY|F55_L48_l3_T25_t50_R0_V0_S4_D2_A14_O0.50_X11_P2.00_Q10.00_TR1910_H96": {
    "sym": "USDJPY",
@@ -12829,6 +12878,279 @@
    "fail": 0,
    "since": "2026-12-30 03:36",
    "start": null
+  },
+  "XAUUSD|F55_L0_l46_T20_t25_R0_V0_S0_D1_A14_O0.50_X8_P1.00_Q10.00_TR1326_H96": {
+   "sym": "XAUUSD",
+   "tag": "F55_L0_l46_T20_t25_R0_V0_S0_D1_A14_O0.50_X8_P1.00_Q10.00_TR1326_H96",
+   "tri": "0-46-8",
+   "fit": 3.7871,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "ssh : Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.\nHave fun!\n",
+   "fail": 1,
+   "since": "2026-12-30 05:28"
+  },
+  "XAUUSD|F55_L0_l46_T20_t25_R0_V0_S0_D1_A14_O0.50_X41_P1.00_Q10.00_TR0_H96": {
+   "sym": "XAUUSD",
+   "tag": "F55_L0_l46_T20_t25_R0_V0_S0_D1_A14_O0.50_X41_P1.00_Q10.00_TR0_H96",
+   "tri": "0-46-41",
+   "fit": 2.5779,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "ssh : Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.\nHave fun!\n",
+   "fail": 1,
+   "since": "2026-12-30 05:28"
+  },
+  "XAUUSD|F55_L1_l60_T10_t25_R0_V0_S5_D1_A14_O0.50_X22_P2.00_Q10.00_TR1302_H96": {
+   "sym": "XAUUSD",
+   "tag": "F55_L1_l60_T10_t25_R0_V0_S5_D1_A14_O0.50_X22_P2.00_Q10.00_TR1302_H96",
+   "tri": "1-60-22",
+   "fit": 2.5606,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "ssh : Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.\nHave fun!\n",
+   "fail": 1,
+   "since": "2026-12-30 05:28"
+  },
+  "XAUUSD|F55_L5_l46_T25_t25_R0_V0_S5_D1_A14_O0.50_X4_P1.00_Q10.00_TR0_H288": {
+   "sym": "XAUUSD",
+   "tag": "F55_L5_l46_T25_t25_R0_V0_S5_D1_A14_O0.50_X4_P1.00_Q10.00_TR0_H288",
+   "tri": "5-46-4",
+   "fit": 2.0531,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "ssh : Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.\nHave fun!\n",
+   "fail": 1,
+   "since": "2026-12-30 05:28"
+  },
+  "XAUUSD|F55_L0_l30_T25_t25_R0_V0_S0_D1_A14_O0.50_X6_P2.50_Q10.00_TR1302_H288": {
+   "sym": "XAUUSD",
+   "tag": "F55_L0_l30_T25_t25_R0_V0_S0_D1_A14_O0.50_X6_P2.50_Q10.00_TR1302_H288",
+   "tri": "0-30-6",
+   "fit": 2.0216,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "ssh : Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.\nHave fun!\n",
+   "fail": 1,
+   "since": "2026-12-30 05:28"
+  },
+  "DEUIDXEUR|F55_L26_l0_T25_t20_R0_V0_S0_D1_A14_O0.50_X11_P2.00_Q10.00_TR2630_H96": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L26_l0_T25_t20_R0_V0_S0_D1_A14_O0.50_X11_P2.00_Q10.00_TR2630_H96",
+   "tri": "26-0-11",
+   "fit": 2.1691,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 50.86,
+     "R2": 10.98,
+     "n": 286,
+     "dd": 9.26,
+     "t": 1.971
+    },
+    "B": {
+     "R": -8.69,
+     "R2": -15.66,
+     "n": 38,
+     "dd": 10.8,
+     "t": -1.561
+    }
+   },
+   "why": "R=-8.7 n=38 t=-1.56",
+   "fail": 0,
+   "since": "2026-12-30 06:54"
+  },
+  "DEUIDXEUR|F55_L40_l0_T25_t20_R0_V0_S12_D1_A14_O0.50_X10_P1.50_Q10.00_TR2632_H288": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L40_l0_T25_t20_R0_V0_S12_D1_A14_O0.50_X10_P1.50_Q10.00_TR2632_H288",
+   "tri": "40-0-10",
+   "fit": 2.1619,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 83.21,
+     "R2": 17.2,
+     "n": 532,
+     "dd": 15.7,
+     "t": 2.042
+    },
+    "B": {
+     "R": -17.4,
+     "R2": -32.28,
+     "n": 93,
+     "dd": 27.96,
+     "t": -1.221
+    }
+   },
+   "why": "R=-17.4 n=93 t=-1.22",
+   "fail": 0,
+   "since": "2026-12-30 06:54"
+  },
+  "DEUIDXEUR|F55_L42_l0_T25_t10_R0_V0_S15_D1_A14_O0.50_X4_P2.00_Q10.00_TR0_H48": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l0_T25_t10_R0_V0_S15_D1_A14_O0.50_X4_P2.00_Q10.00_TR0_H48",
+   "tri": "42-0-4",
+   "fit": 2.125,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 70.08,
+     "R2": 23.57,
+     "n": 379,
+     "dd": 11.27,
+     "t": 2.061
+    },
+    "B": {
+     "R": 2.3,
+     "R2": -8.25,
+     "n": 47,
+     "dd": 11.17,
+     "t": 0.159
+    }
+   },
+   "why": "R=2.3 n=47 t=0.16",
+   "fail": 0,
+   "since": "2026-12-30 06:54"
+  },
+  "DEUIDXEUR|F55_L26_l0_T25_t25_R0_V0_S4_D1_A14_O0.50_X3_P1.50_Q8.00_TR0_H144": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L26_l0_T25_t25_R0_V0_S4_D1_A14_O0.50_X3_P1.50_Q8.00_TR0_H144",
+   "tri": "26-0-3",
+   "fit": 1.5315,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 66.02,
+     "R2": 23.5,
+     "n": 244,
+     "dd": 14.88,
+     "t": 2.025
+    },
+    "B": {
+     "R": -6.79,
+     "R2": -12.97,
+     "n": 27,
+     "dd": 10.89,
+     "t": -0.912
+    }
+   },
+   "why": "R=-6.8 n=27 t=-0.91",
+   "fail": 0,
+   "since": "2026-12-30 06:54"
+  },
+  "DEUIDXEUR|F55_L42_l0_T25_t10_R0_V0_S6_D1_A14_O0.50_X38_P2.00_Q8.00_TR1303_H144": {
+   "sym": "DEUIDXEUR",
+   "tag": "F55_L42_l0_T25_t10_R0_V0_S6_D1_A14_O0.50_X38_P2.00_Q8.00_TR1303_H144",
+   "tri": "42-0-38",
+   "fit": 1.2439,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 60.58,
+     "R2": 23.67,
+     "n": 296,
+     "dd": 15.88,
+     "t": 1.888
+    },
+    "B": {
+     "R": -12.37,
+     "R2": -19.74,
+     "n": 32,
+     "dd": 14.52,
+     "t": -1.21
+    }
+   },
+   "why": "R=-12.4 n=32 t=-1.21",
+   "fail": 0,
+   "since": "2026-12-30 06:54"
+  },
+  "GBRIDXGBP|F55_L4_l29_T25_t25_R0_V0_S4_D2_A14_O0.50_X31_P1.50_Q8.00_TR2631_H96": {
+   "sym": "GBRIDXGBP",
+   "tag": "F55_L4_l29_T25_t25_R0_V0_S4_D2_A14_O0.50_X31_P1.50_Q8.00_TR2631_H96",
+   "tri": "4-29-31",
+   "fit": 2.1878,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 85.08,
+     "R2": 36.44,
+     "n": 327,
+     "dd": 23.26,
+     "t": 2.242
+    },
+    "B": {
+     "R": -1.61,
+     "R2": -10.17,
+     "n": 66,
+     "dd": 10.37,
+     "t": -0.133
+    }
+   },
+   "why": "R=-1.6 n=66 t=-0.13",
+   "fail": 0,
+   "since": "2026-12-30 08:06"
+  },
+  "GBRIDXGBP|F55_L9_l0_T25_t15_R0_V0_S7_D2_A14_O0.50_X48_P2.50_Q10.00_TR1302_H144": {
+   "sym": "GBRIDXGBP",
+   "tag": "F55_L9_l0_T25_t15_R0_V0_S7_D2_A14_O0.50_X48_P2.50_Q10.00_TR1302_H144",
+   "tri": "9-0-48",
+   "fit": 2.1685,
+   "stage": "REJET_B",
+   "seen": false,
+   "res": {
+    "A": {
+     "R": 91.01,
+     "R2": 30.54,
+     "n": 622,
+     "dd": 19.49,
+     "t": 2.435
+    },
+    "B": {
+     "R": -4.61,
+     "R2": -12.11,
+     "n": 68,
+     "dd": 10.16,
+     "t": -0.338
+    }
+   },
+   "why": "R=-4.6 n=68 t=-0.34",
+   "fail": 0,
+   "since": "2026-12-30 08:06"
+  },
+  "FRAIDXEUR|F55_L25_l31_T20_t25_R0_V0_S4_D2_A14_O0.50_X0_P1.50_Q8.00_TR1151_H48": {
+   "sym": "FRAIDXEUR",
+   "tag": "F55_L25_l31_T20_t25_R0_V0_S4_D2_A14_O0.50_X0_P1.50_Q8.00_TR1151_H48",
+   "tri": "25-31-0",
+   "fit": 2.1096,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "aucun trade sur [('2025.01.01', '2026.09.30')]",
+   "fail": 1,
+   "since": "2026-12-30 09:20"
+  },
+  "FRAIDXEUR|F55_L0_l4_T10_t25_R0_V0_S3_D2_A14_O0.50_X0_P1.00_Q10.00_TR0_H96": {
+   "sym": "FRAIDXEUR",
+   "tag": "F55_L0_l4_T10_t25_R0_V0_S3_D2_A14_O0.50_X0_P1.00_Q10.00_TR0_H96",
+   "tri": "0-4-0",
+   "fit": 1.761,
+   "stage": "A",
+   "seen": false,
+   "res": {},
+   "why": "aucun trade sur [('2025.01.01', '2026.09.30')]",
+   "fail": 1,
+   "since": "2026-12-30 09:20"
   }
  },
  "ledger": [
