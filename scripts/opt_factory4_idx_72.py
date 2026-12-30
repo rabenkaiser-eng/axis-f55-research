@@ -89,11 +89,11 @@ def round_(rnd, n, mode):
         stags = sym_tags.get(sym, [])
         S0 = genes.index(stags[0]) if stags else 0
         Nc = len(stags) if stags else N
-        sh("cd /root/mt5 && rm -f /root/opt_pod_*.done && setsid nohup bash /root/stagger_run.sh %s %s %s %d %s %d > /dev/null 2>&1 < /dev/null & sleep 1; echo started" % (sym, d1, d2, Nc, tdir, S0))
+        sh("cd /root/mt5 && rm -f " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " && setsid nohup bash /root/stagger_run.sh %s %s %s %d %s %d > /dev/null 2>&1 < /dev/null & sleep 1; echo started" % (sym, d1, d2, Nc, tdir, S0))
         ok = 0
         for k in range(800):
             time.sleep(3)
-            out = sh("cat /root/opt_pod_*.done 2>/dev/null")
+            out = sh("cat " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " 2>/dev/null")
             if out.count("OPTPOD_DONE") >= 3:
                 ok = 3; break
         log("  cell %s %s-%s : %d/3 chunks done" % (sym, d1, d2, ok))

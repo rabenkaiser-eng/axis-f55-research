@@ -62,12 +62,13 @@ class PodRunner:
     def intake(self, sym): return self.pod_py("intake", sym)
 
     def run(self, sym, tags, periods):
-        for _ in range(20):         # laisse finir les restes de la manche (5 min max)
-            _o = self.sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true")
-            _busy = [l for l in _o.splitlines() if ("stagger_run" in l or "opt_pod2" in l) and "pgrep" not in l]
-            if not _busy: break
-            time.sleep(15)
-        else: raise RuntimeError("manche en cours sur le pod")
+        if os.environ.get("FUNNEL_PARALLEL") != "1":   # en parallele (i1503 separe) : ne pas attendre la factory
+            for _ in range(20):         # laisse finir les restes de la manche (5 min max)
+                _o = self.sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true")
+                _busy = [l for l in _o.splitlines() if ("stagger_run" in l or "opt_pod2" in l) and "pgrep" not in l]
+                if not _busy: break
+                time.sleep(15)
+            else: raise RuntimeError("manche en cours sur le pod")
         exp = self.lab + "/MQL5/Experts/eepeek/"
         tpl = open(exp + "AXIS_V5_OPT_TEMPLATE.mq5", encoding="utf-8", errors="ignore").read()
         i = tpl.index("string GENES[]={"); j = tpl.index("};", i)
