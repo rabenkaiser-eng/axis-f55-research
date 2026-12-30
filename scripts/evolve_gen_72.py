@@ -74,7 +74,7 @@ SPACE55 = dict(
     trend=[0], volf=[0], sess=[0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], atrp=[14],
     off=[0.25,0.5,1.0], dirn=[1,2],
     sl=[1.0,1.5,2.0,2.5,3.0], tp=[4.0,5.0,8.0,10.0],
-    trail=[0]*20 + [0] + list(range(1,48)) + [1000 + k*100 + a*10 + q for k in range(1,17) for a in range(6) for q in range(8)],
+    trail=[0]*20 + [0] + [t for t in range(1,48) if t not in (24,25,26)] + [1000 + k*100 + a*10 + q for k in range(1,17) if k not in (4,8) for a in range(6) for q in range(8)],
     hold=[48,96,144,288],
 )
 
@@ -256,7 +256,7 @@ def main():
     genomes = load_state()
 
     spec_sym = mode[5:] if mode.startswith("wide_") else None
-    min_k = TIER_MIN_K.get(mode, 1)
+    min_k = TIER_MIN_K.get(mode, 3 if spec_sym else 1)   # par symbole : seulement les scores a 3 cellules
     ranked = fitness(min_k, spec_sym)
     # INTERDIT : unidirectionnel (D1 long-only / D2 short-only) -> on ne garde que D0 (both)
     # les parents doivent avoir TRADE : un genome sans trade n'apprend rien

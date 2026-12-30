@@ -43,3 +43,10 @@
   b. lancement : symbole non selectionnable dans l'instance (deja vu dans oos_fill) ;
   c. `.done` d'un test lance par opt_pod2.sh compte comme un chunk de la factory.
 - Controle : 1 tag XAUUSD qui a trade en cells=1, relance seul sur les 3 cellules. Trades presents -> a ou c. Aucun trade -> b ou donnees.
+
+## 2026-12-30 02:45 -- historique 2012-2017
+- Symboles listes dans results/history_start.json ({symbole: premiere annee}) : C = cette annee -> 2017, B = 2018 + 2021-2022. Les autres gardent C = 2021-2022.
+- N'y mettre que les symboles passes par check_old_data.py, importes, puis testes sur le pod.
+- 2012-2017 ne doit JAMAIS entrer dans la fitness.
+- p2 : i1503 (i1504 n'a que 30 symboles sur 42). Risque par trade plafonne a 0.35 %.
+- Simulation avec 2012-2017 : edge +0.20 R/jour 55 % trouves (9 % avant), +0.30 : 98 % (38 % avant), 7 faux sur 10 000 sans edge.
