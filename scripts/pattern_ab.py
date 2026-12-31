@@ -50,13 +50,18 @@ def main():
         for sym in ("USATECHIDXUSD", "USA500IDXUSD", "FRAIDXEUR", "GBRIDXGBP", "ITAIDXEUR"):
             try:
                 d = {}
-                for att in range(3):                    # panne intermittente du terminal (parse vide) : rejoue le symbole
+                for att in range(4):                    # panne intermittente du terminal (parse vide) : rejoue le symbole
                     per = r.run(sym, lst + [F.CONTROL], [(d1, d2)], tdir="patab")
                     d = per.get(0) or {}
                     if d:
                         break
-                    print("   [%s] parse vide (panne terminal), retry %d/3" % (sym, att + 1), flush=True)
-                    time.sleep(20)
+                    n = r.collected(F.INST["p2"][0])  # 0 => terminal en panne ; >0 => aucun trade ; None => muet
+                    if n is not None and n > 0:        # des trades ont ete collectes mais parse vide : pas une panne
+                        print("   [%s] aucun trade (collector=%d) — retry inutile" % (sym, n), flush=True)
+                        break
+                    print("   [%s] parse vide (att %d/4) : %s" % (sym, att + 1,
+                          "terminal en panne" if n == 0 else "collector muet"), flush=True)
+                    time.sleep(20 + 20 * att)          # backoff croissant : laisse le dispatcher wine/IPC se relancer
                 rows = sorted([(v["R"], v["n"], tags.get(t, "other")) for t, v in d.items()], reverse=True)
                 print("== %s" % sym, flush=True)
                 for R, n, lab in rows[:6]:
