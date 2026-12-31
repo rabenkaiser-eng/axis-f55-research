@@ -1,15 +1,17 @@
-# Funnel F55 : 2026-12-31 10:23
+# Funnel F55 : 2026-12-31 11:45
 
 ## Pod 72
-175 candidats, 28 tests en C
+205 candidats, 30 tests en C
 
 | etape | nombre |
 |---|---|
+| A | 10 |
+| B | 5 |
 | DEMO | 3 |
 | DEMO_PROV | 4 |
-| REJET_A | 22 |
-| REJET_B | 121 |
-| REJET_C | 20 |
+| REJET_A | 27 |
+| REJET_B | 129 |
+| REJET_C | 22 |
 | VEILLE | 5 |
 
 - **DEMO** USDJPY `F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X8_P2.00_Q8.00_TR2057_H144` : corr max 0.41 avec USDJPY F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144
@@ -20,6 +22,11 @@
 - **VEILLE** USDJPY `F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X29_P1.50_Q8.00_TR0_H144` : R=64.2 n=160 t=2.25 p=0.0121 seuil=0.0075 (test 3)
 - **VEILLE** USA30IDXUSD `F55_L10_l38_T25_t25_R0_V0_S4_D2_A14_O0.50_X25_P2.00_Q8.00_TR1302_H288` : R=32.7 n=185 t=1.69 p=0.0452 seuil=0.0050 (test 5)
 - **VEILLE** GBPUSD `F55_L3_l3_T20_t25_R0_V0_S15_D2_A14_O0.50_X42_P2.00_Q8.00_TR2637_H48` : R=41.6 n=154 t=2.43 p=0.0075 seuil=0.0031 (test 8)
+- **B** FRAIDXEUR `F55_L25_l6_T25_t25_R0_V0_S10_D2_A14_O0.50_X32_P1.50_Q10.00_TR0_H96` : aucun trade sur [('2018.03.01', '2019.01.01'), ('2021.01.01', '2023.01.01')]
+- **B** FRAIDXEUR `F55_L25_l6_T25_t25_R0_V0_S3_D2_A14_O0.50_X8_P2.00_Q10.00_TR0_H96` : aucun trade sur [('2018.03.01', '2019.01.01'), ('2021.01.01', '2023.01.01')]
+- **B** FRAIDXEUR `F55_L25_l6_T25_t25_R0_V0_S9_D2_A14_O0.50_X31_P1.50_Q10.00_TR2631_H96` : aucun trade sur [('2018.03.01', '2019.01.01'), ('2021.01.01', '2023.01.01')]
+- **B** FRAIDXEUR `F55_L40_l10_T25_t25_R0_V0_S0_D1_A14_O0.50_X15_P2.00_Q8.00_TR1302_H288` : aucun trade sur [('2018.03.01', '2019.01.01'), ('2021.01.01', '2023.01.01')]
+- **B** FRAIDXEUR `F55_L24_l5_T25_t25_R0_V0_S13_D1_A14_O0.50_X24_P2.00_Q10.00_TR2253_H48` : aucun trade sur [('2018.03.01', '2019.01.01'), ('2021.01.01', '2023.01.01')]
 
 ## Pod p2
 225 candidats, 50 tests en C

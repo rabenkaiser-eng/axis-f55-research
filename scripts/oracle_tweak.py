@@ -32,7 +32,7 @@ def mutants(tag):
 
 
 def parse(r):
-    txt = r.sh("cat /root/mt5/traces_funnel/*.txt 2>/dev/null | grep '^V5TRADE'")
+    txt = r.sh("cat /root/mt5/traces_funnel/*.txt 2>/dev/null | grep '^V5TRADE' || true")
     per = {}
     for line in txt.splitlines():
         p = line.split()
