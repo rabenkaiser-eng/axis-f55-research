@@ -67,9 +67,9 @@ SPACE54 = dict(
 
 SPACE55 = dict(
     fam=[55],
-    look=list(range(0,64)),        # H4 cond id
-    look2=list(range(0,64)),       # M30 cond id
-    rev=list(range(0,64)),         # M5 cond id
+    look=list(range(0,72)),        # H4 cond id (0..63 + 64..71 nouveaux)
+    look2=list(range(0,72)),       # M30 cond id
+    rev=list(range(0,72)),         # M5 cond id
     thr=[10,15,20,25,30,40,50], thr2=[10,15,20,25,30,40,50],
     trend=[0], volf=[0], sess=[0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], atrp=[14],
     off=[0.25,0.5,1.0], dirn=[1,2],
@@ -149,8 +149,9 @@ def canon(g):
     _ema_look = 24 <= t <= 26 or (t >= 1000 and (t - 1000) // 100 in (4, 8))   # hMA1 = EMA(look)
     for k in ("look", "look2", "rev"):
         if c[k] in (52, 53) and not (k == "look" and _ema_look): c[k] -= 2
-    if c["look"] > 3 and c["rev"] > 3: c["thr"] = 25
-    if c["look2"] > 3: c["thr2"] = 25
+    _thr = lambda x: x in (0, 1, 2, 3, 64, 65)     # ids qui lisent thr (ATR-exp / rng_atr)
+    if not (_thr(c["look"]) or _thr(c["rev"])): c["thr"] = 25
+    if not _thr(c["look2"]): c["thr2"] = 25
     if t >= 1000 and (t - 1000) // 100 in (4, 5, 6, 7, 9, 11, 14):
         c["trail"] = t - t % 10
     return c
