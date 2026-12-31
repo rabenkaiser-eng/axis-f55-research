@@ -104,7 +104,9 @@ def round_(rnd, n, mode):
             if not seen:
                 log("round %d SANS TRACE sur %s : pas de score ecrit" % (rnd, d1)); return False
             log("  prune : %d vivants / %d" % (len(alive), Nc))
-            if not alive: break
+            if len(alive) < 3:                       # symbole mort : <3 survivants -> cellules restantes sautees (gain ~50-70%% du round)
+                log("  round %d : symbole mort (%d vivants) — cellules restantes sautees" % (rnd, len(alive)))
+                break
             if ic < len(cells) - 1 and len(alive) < Nc:
                 keep = [g for g in genes if g in alive]
                 keep += [g for g in genes if g not in alive][:max(0, 60 - len(keep))]   # assez de genes pour 3 chunks
