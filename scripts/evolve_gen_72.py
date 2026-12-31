@@ -78,6 +78,8 @@ SPACE55 = dict(
     hold=[48,96,144,288],
 )
 
+SPACE57 = dict(SPACE55, fam=[57])   # F57 = F55 avec slot H1 (look)
+
 SPACE56 = dict(
     fam=[56],
     look=[0,1,2,3,4,5], look2=[10], thr=[25], thr2=[25],
@@ -138,7 +140,7 @@ def canon(g):
     - conditions 52 et 53 : code identique a 50 et 51
     - trail 1000+k*100+a*10+q : q sans effet pour k = 4,5,6,7,9,11,14
     """
-    if g.get("fam") != 55:
+    if g.get("fam") not in (55, 57):
         return g
     c = dict(g)
     c["off"] = 0.5
@@ -161,8 +163,8 @@ def canon_tag(tag):
 
 def rand_gene():
     f = random.choice(SPACE["fam"])
-    if f == 54 or f == 55 or f == 56:
-        sp = SPACE54 if f == 54 else (SPACE55 if f == 55 else SPACE56)
+    if f in (54, 55, 56, 57):
+        sp = SPACE54 if f == 54 else (SPACE55 if f == 55 else (SPACE57 if f == 57 else SPACE56))
         g = {k: random.choice(SPACE[k]) for k in KEYS}
         for k in sp: g[k] = random.choice(sp[k])
         return g
@@ -171,8 +173,8 @@ def rand_gene():
 
 def mutate(g):
     c = dict(g)
-    if c["fam"] in (54, 55, 56):
-        sp = SPACE54 if c["fam"] == 54 else (SPACE55 if c["fam"] == 55 else SPACE56)
+    if c["fam"] in (54, 55, 56, 57):
+        sp = SPACE54 if c["fam"] == 54 else (SPACE55 if c["fam"] == 55 else (SPACE57 if c["fam"] == 57 else SPACE56))
         keys = list(sp.keys())
     else:
         sp = SPACE
