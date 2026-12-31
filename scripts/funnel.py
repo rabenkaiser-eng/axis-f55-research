@@ -114,7 +114,12 @@ class PodRunner:
                     print("   [%s %s] aucun trade (collector=%d) — retry inutile" % (tdir, sym, n), flush=True)
                     down = False
                     break
-                down = True                        # collector None/0 : aucune passe jouee -> terminal en panne
+                if n is None and att == 0:         # aucune ligne 'collected' des le 1er essai :
+                    # le collector n'a pas tourne (terminal mort, pas un blip 3 s) -> reessayer est inutile
+                    print("   [%s %s] terminal mort (collector absent des le 1er essai) — abandon" % (tdir, sym), flush=True)
+                    down = True
+                    break
+                down = True                        # collector 0 : aucune passe jouee -> terminal en panne
                 print("   [%s %s] parse vide (att %d/3) : collector=%s (%s)" % (tdir, sym, att + 1, n,
                       "terminal en panne" if n == 0 else "aucun signal"), flush=True)
                 time.sleep(15 + 15 * att)          # backoff croissant : laisse le dispatcher wine/IPC se relancer
