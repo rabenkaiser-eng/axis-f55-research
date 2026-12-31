@@ -40,6 +40,11 @@ CONTROL = "F55_L6_l3_T25_t50_R0_V0_S4_D2_A14_O0.25_X28_P2.50_Q5.00_TR2631_H48"
 OPEN = ("A", "B", "C", "D")
 
 
+class TerminalDown(RuntimeError):
+    """Le terminal MT5 n'a joue aucune passe (collector absent ou 0).
+    Distinct d'un 'aucun trade' reel (collector>0 mais parse vide)."""
+
+
 class PodRunner:
     def __init__(self, pod):
         try: self.host, self.key, self.port = "root@" + os.environ["POD_HOST"], os.path.expanduser(os.environ["POD_KEY"]), os.environ["PORT_" + pod.upper()]
@@ -95,19 +100,30 @@ class PodRunner:
         out = {}
         for k, (d1, d2) in enumerate(periods):      # un dossier par periode : une periode vide est visible
             r = {}
+            n = None
+            down = False
             for att in range(3):                    # le terminal sort parfois en 3 s (charge du pod) : on reessaie
                 self.sh("rm -rf /root/mt5/traces_%s && mkdir -p /root/mt5/traces_%s" % (tdir, tdir))
                 self.sh("TDIR=%s bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (tdir, sym, d1, d2, len(tags) - 1, inst, wpi, disp))
                 r = self.pod_py("parse", "traces_" + tdir)
-                if any(bool(x) for x in r.values()): break
+                if any(bool(x) for x in r.values()):
+                    down = False
+                    break
                 n = self.collected(inst)
                 if n is not None and n > 0:        # passes jouees mais aucun trade : resultat reel, retry inutile
                     print("   [%s %s] aucun trade (collector=%d) — retry inutile" % (tdir, sym, n), flush=True)
+                    down = False
                     break
+                down = True                        # collector None/0 : aucune passe jouee -> terminal en panne
                 print("   [%s %s] parse vide (att %d/3) : collector=%s (%s)" % (tdir, sym, att + 1, n,
                       "terminal en panne" if n == 0 else "aucun signal"), flush=True)
                 time.sleep(15 + 15 * att)          # backoff croissant : laisse le dispatcher wine/IPC se relancer
             out[k] = r
+            if down:
+                # Ne pas confondre panne infra (0 passe) avec 'aucun trade' reel :
+                # lever permet a step()/go() d'incrementer fail et de requalifier en PANNE,
+                # au lieu de laisser le symbole bloque dans A/B sur un terminal mort.
+                raise TerminalDown("%s : terminal en panne (collector=%s, 0 passe jouee) sur %s" % (sym, n, d1))
         return out
 
 
