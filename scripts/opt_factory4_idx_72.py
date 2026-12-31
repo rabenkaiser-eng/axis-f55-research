@@ -92,7 +92,7 @@ def round_(rnd, n, mode):
         sh("cd /root/mt5 && rm -f " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " && setsid nohup bash /root/stagger_run.sh %s %s %s %d %s %d > /dev/null 2>&1 < /dev/null & sleep 1; echo started" % (sym, d1, d2, Nc, tdir, S0))
         ok = 0
         for k in range(800):
-            time.sleep(3)
+            time.sleep(5)                    # polling espace (3 s -> 5 s) : moins de churn SSH, detection < 5 s
             out = sh("cat " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " 2>/dev/null")
             if out.count("OPTPOD_DONE") >= 3:
                 ok = 3; break
@@ -106,7 +106,7 @@ def round_(rnd, n, mode):
                 sh("cd /root/mt5 && rm -f " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " && setsid nohup bash /root/stagger_run.sh %s %s %s %d %s %d > /dev/null 2>&1 < /dev/null & sleep 1; echo started" % (sym, d1, d2, Nc, tdir, S0))
                 ok = 0
                 for k in range(800):
-                    time.sleep(3)
+                    time.sleep(5)            # idem : retry de cellule, polling espace
                     out = sh("cat " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " 2>/dev/null")
                     if out.count("OPTPOD_DONE") >= 3:
                         ok = 3; break
