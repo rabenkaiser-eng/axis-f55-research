@@ -101,9 +101,12 @@ class PodRunner:
                 r = self.pod_py("parse", "traces_" + tdir)
                 if any(bool(x) for x in r.values()): break
                 n = self.collected(inst)
+                if n is not None and n > 0:        # passes jouees mais aucun trade : resultat reel, retry inutile
+                    print("   [%s %s] aucun trade (collector=%d) — retry inutile" % (tdir, sym, n), flush=True)
+                    break
                 print("   [%s %s] parse vide (att %d/3) : collector=%s (%s)" % (tdir, sym, att + 1, n,
-                      "terminal en panne" if n == 0 else "aucun trade/parse anormal"), flush=True)
-                time.sleep(15)
+                      "terminal en panne" if n == 0 else "aucun signal"), flush=True)
+                time.sleep(15 + 15 * att)          # backoff croissant : laisse le dispatcher wine/IPC se relancer
             out[k] = r
         return out
 
