@@ -234,7 +234,10 @@ def step(pod, sym, runner, st, store=save, other=None, hist=None):
         except Exception as e: err = str(e)[-200:]
         if not err: return per
         print("PANNE %s : %s" % (sym, err), flush=True)
-        if "manche en cours" not in err and "aucun trade" not in err:
+        # panne d'infra (terminal mort / 0 passe jouee = collector 0) et 'manche en cours'
+        # ne consomment pas `fail` : ce sont des pannes retryables, pas un verdict candidat.
+        # Sinon une coupure du terminal i1503 parkerait tout le book en PANNE (cf panne_fra.md).
+        if "manche en cours" not in err and "aucun trade" not in err and "terminal en panne" not in err:
             for c in cs:
                 c["fail"] += 1; c["why"] = err
                 if c["fail"] >= MAX_FAIL: c["why"] = "PANNE " + c["stage"] + " : " + err; c["stage"] = "PANNE"
@@ -351,7 +354,7 @@ def selftest():
     st = dict(cands={}, ledger=[]); r = FakeRunner(lambda t: 0.3, 1); r.down = True
     with contextlib.redirect_stdout(io.StringIO()):
         step("x", "SIM", r, st, store=lambda *a: None, hist=HIST)
-        assert all(c["stage"] == "A" and c["fail"] == 1 for c in st["cands"].values())
+        assert all(c["stage"] == "A" and c["fail"] == 0 for c in st["cands"].values())
         r.down = False; step("x", "SIM", r, st, store=lambda *a: None, hist=HIST)
     assert any(c["stage"] == "DEMO" for c in st["cands"].values())
     print("panne puis reprise : OK")
