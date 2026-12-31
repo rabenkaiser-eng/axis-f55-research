@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """A/B : cadre F55 gagnant + swap du gene M5 (X = InpRev) sur les patterns."""
-import json, os, sys
+import json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import funnel as F
 from evolve_gen_72 import canon, parse_tag, tag_of
@@ -24,8 +24,14 @@ def main():
     out = {}
     for sym in ("USATECHIDXUSD", "USA500IDXUSD", "FRAIDXEUR", "GBRIDXGBP", "ITAIDXEUR"):
         try:
-            per = r.run(sym, lst + [F.CONTROL], [(d1, d2)])
-            d = per.get(0) or {}
+            d = {}
+            for att in range(3):                    # panne intermittente du terminal (parse vide) : rejoue le symbole
+                per = r.run(sym, lst + [F.CONTROL], [(d1, d2)])
+                d = per.get(0) or {}
+                if d:
+                    break
+                print("   [%s] parse vide (panne terminal), retry %d/3" % (sym, att + 1), flush=True)
+                time.sleep(20)
             rows = sorted([(v["R"], v["n"], tags.get(t, "other")) for t, v in d.items()], reverse=True)
             print("== %s" % sym, flush=True)
             for R, n, lab in rows[:6]:
