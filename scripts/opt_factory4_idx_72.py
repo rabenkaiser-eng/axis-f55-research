@@ -101,6 +101,17 @@ def round_(rnd, n, mode):
             log("round %d INCOMPLET : pas de score ecrit" % rnd); return False
         if prune:
             seen, alive = survivors(tdir)
+            if not seen:                          # terminal en panne (0 trace) : rejoue la cellule une fois (parse_vide.md)
+                log("  cell %s %s : 0 trace — retry (terminal en panne ?)" % (sym, d1))
+                sh("cd /root/mt5 && rm -f " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " && setsid nohup bash /root/stagger_run.sh %s %s %s %d %s %d > /dev/null 2>&1 < /dev/null & sleep 1; echo started" % (sym, d1, d2, Nc, tdir, S0))
+                ok = 0
+                for k in range(800):
+                    time.sleep(3)
+                    out = sh("cat " + " ".join("/root/opt_pod_%s.done" % i for i in INSTS) + " 2>/dev/null")
+                    if out.count("OPTPOD_DONE") >= 3:
+                        ok = 3; break
+                if ok >= 3:
+                    seen, alive = survivors(tdir)
             if not seen:
                 log("round %d SANS TRACE sur %s : pas de score ecrit" % (rnd, d1)); return False
             log("  prune : %d vivants / %d" % (len(alive), Nc))
