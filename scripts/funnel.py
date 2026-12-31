@@ -181,7 +181,7 @@ def step(pod, sym, runner, st, store=save, other=None, hist=None):
         except Exception as e: err = str(e)[-200:]
         if not err: return per
         print("PANNE %s : %s" % (sym, err), flush=True)
-        if "manche en cours" not in err:
+        if "manche en cours" not in err and "aucun trade" not in err:
             for c in cs:
                 c["fail"] += 1; c["why"] = err
                 if c["fail"] >= MAX_FAIL: c["why"] = "PANNE " + c["stage"] + " : " + err; c["stage"] = "PANNE"
