@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""A/B : cadre F55 gagnant + swap du gene M5 (X = InpRev) sur les patterns."""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import funnel as F
+from evolve_gen_72 import canon, parse_tag, tag_of
+
+RES = F.RES
+BASE = "F55_L3_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X0_P2.50_Q8.00_TR0_H144"  # cadre gagnant X0 (rev=0, TR0), pas X42
+PAT = {0: "atr-exp", 17: "turtle17", 19: "turtle19", 23: "fvg23", 25: "fvg25", 43: "choch43",
+       35: "engulf35", 33: "pin33", 55: "kelt55", 59: "stochZ59", 57: "stochZ57", 61: "stochZ61"}
+
+
+def main():
+    d1, d2 = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 else ("2019.01.01", "2026.09.30")  # fitness, pas 2012-2018 (.hcc)
+    g0 = canon(parse_tag(BASE))
+    tags = {}
+    for v, lab in PAT.items():
+        tags[tag_of(canon(dict(g0, rev=v)))] = lab
+    tags[tag_of(g0)] = "base(X0)"  # controle = cadre gagnant (rev=0 = ATR expansion)
+    lst = list(tags)
+    while len(lst) < 24: lst.append(lst[len(lst) % 12])
+    r = F.PodRunner("p2")
+    out = {}
+    for sym in ("USATECHIDXUSD", "USA500IDXUSD", "FRAIDXEUR", "GBRIDXGBP", "ITAIDXEUR"):
+        try:
+            per = r.run(sym, lst + [F.CONTROL], [(d1, d2)])
+            d = per.get(0) or {}
+            rows = sorted([(v["R"], v["n"], tags.get(t, "other")) for t, v in d.items()], reverse=True)
+            print("== %s" % sym, flush=True)
+            for R, n, lab in rows[:6]:
+                print("   %-10s R=%7.1f n=%d" % (lab, R, n), flush=True)
+            out[sym] = [dict(lab=l, R=round(a, 1), n=n) for a, n, l in rows]
+            json.dump(out, open(os.path.join(RES, "pattern_ab.json"), "w"), indent=1)
+        except Exception as e:
+            print("ERREUR", sym, str(e)[-120:], flush=True)
+
+
+if __name__ == "__main__":
+    main()
