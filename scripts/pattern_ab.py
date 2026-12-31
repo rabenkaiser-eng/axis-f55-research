@@ -47,7 +47,16 @@ def main():
         # et doublait le temps de run opt (InpIdx=0||0||1||N||Y = un sweep, pas un GA).
         r = F.PodRunner("p2")
         out = {}
+        pj = os.path.join(RES, "pattern_ab.json")
+        try:
+            prev = json.load(open(pj)) if os.path.exists(pj) else {}
+        except Exception:
+            prev = {}
         for sym in ("USATECHIDXUSD", "USA500IDXUSD", "FRAIDXEUR", "GBRIDXGBP", "ITAIDXEUR"):
+            if sym in prev and prev[sym]:          # resume : symbole deja score (non vide) -> on ne le refait pas
+                print("== %s (resume, skip)" % sym, flush=True)
+                out[sym] = prev[sym]
+                continue
             try:
                 d = {}
                 for att in range(4):                    # panne intermittente du terminal (parse vide) : rejoue le symbole
