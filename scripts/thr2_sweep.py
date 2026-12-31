@@ -67,6 +67,8 @@ def main():
                 continue
             try:
                 d = {}
+                n = None
+                long_panne = 0
                 for att in range(4):                    # panne intermittente du terminal : rejoue
                     per = r.run(sym, lst, [(d1, d2)], tdir="thr2")
                     d = per.get(0) or {}
@@ -75,6 +77,14 @@ def main():
                     n = r.collected(F.INST["p2"][0])
                     if n is not None and n > 0:
                         print("   [%s] aucun trade (collector=%d) — retry inutile" % (sym, n), flush=True)
+                        break
+                    if n is None and att == 0:          # collector absent des le 1er essai : terminal mort
+                        print("   [%s] terminal mort (collector absent) — abandon" % (sym,), flush=True)
+                        break
+                    if n == 0:
+                        long_panne += 1                 # run complet a 0 passe : vraie panne dispatcher/wine
+                    if long_panne >= 2:
+                        print("   [%s] terminal en panne confirmee (2 runs a 0 passe) — abandon" % (sym,), flush=True)
                         break
                     print("   [%s] parse vide (att %d/4) : %s" % (sym, att + 1,
                           "terminal en panne" if n == 0 else "collector muet"), flush=True)
