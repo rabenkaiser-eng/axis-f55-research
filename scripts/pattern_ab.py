@@ -42,8 +42,9 @@ def main():
         for v, lab in PAT.items():
             tags[tag_of(canon(dict(g0, rev=v)))] = lab
         tags[tag_of(g0)] = "base(X0)"  # controle = cadre gagnant (rev=0 = ATR expansion)
-        lst = list(tags)
-        while len(lst) < 24: lst.append(lst[len(lst) % 12])
+        lst = list(tags)   # 12 tags uniques (11 patterns + base X0) ; pas de pad : InpIdx 0..12 = 13 passes
+        # NB: l'ancien pad `while len(lst) < 24` dupliquait chaque tag (25 passes dont 12 en double)
+        # et doublait le temps de run opt (InpIdx=0||0||1||N||Y = un sweep, pas un GA).
         r = F.PodRunner("p2")
         out = {}
         for sym in ("USATECHIDXUSD", "USA500IDXUSD", "FRAIDXEUR", "GBRIDXGBP", "ITAIDXEUR"):
