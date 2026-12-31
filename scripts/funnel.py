@@ -28,7 +28,7 @@ INST = {p: tuple(os.environ.get("FUNNEL_INST_" + p.upper(), "i1503 .wpi33 97").s
 SEL = [("2019.01.01", "2021.01.01"), ("2023.01.01", "2025.01.01"), ("2025.01.01", "2026.09.30")]
 Y2018 = [("2018.03.01", "2019.01.01")]     # donnees a partir de 2018 : 2 mois laisses aux EMA200 H4
 Y2122 = [("2021.01.01", "2023.01.01")]
-NEW_PER_STEP = 5        # nouveaux candidats par symbole et par passe
+NEW_PER_STEP = 10       # nouveaux candidats par symbole et par passe
 NEIGH_POS = 0.70        # part minimale de voisins positifs
 NEIGH_KEEP = 0.50       # R/trade median des voisins >= 50 % de celui du candidat
 B_T = 0.5
@@ -109,10 +109,10 @@ def triplet(tag):
 def neighbours(tag):
     """un seul gene change a la fois, d'un cran ; sans trailing en plus."""
     g = canon(parse_tag(tag)); out = []
-    for k in ("sl", "tp", "hold", "thr", "thr2"):
+    for k in ("sl", "tp"):
         vals = sorted(set(SPACE55[k])); i = min(range(len(vals)), key=lambda q: abs(vals[q] - g[k]))
         out += [dict(g, **{k: vals[q]}) for q in (i - 1, i + 1) if 0 <= q < len(vals)]
-    out += [dict(g, trail=0)] + [dict(g, sess=s) for s in (0, 4, 5)]
+    out += [dict(g, trail=0)]
     me = tag_of(g)
     return sorted({tag_of(canon(x)) for x in out} - {me})
 
