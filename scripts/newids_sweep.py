@@ -17,7 +17,8 @@ import funnel as F
 from evolve_gen_72 import canon, parse_tag, tag_of
 
 RES = F.RES
-LOCK = "C:/EAFarm/funnel_p2.lock"
+POD = sys.argv[1] if len(sys.argv) > 1 else "p2"
+LOCK = "C:/EAFarm/funnel_%s.lock" % POD
 BASE = "F55_L3_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X0_P2.50_Q8.00_TR0_H144"
 NEW = [64, 65, 66, 67, 68, 69, 70, 71]
 SYMS = ("USDCHF", "GBPJPY", "USDJPY", "NZDUSD")
@@ -60,8 +61,8 @@ def main():
         tags = build()
         lst = list(tags)
         print("== %d tags" % len(lst), flush=True)
-        r = F.PodRunner("p2")
-        pj = os.path.join(RES, "newids_sweep.json")
+        r = F.PodRunner(POD)
+        pj = os.path.join(RES, "newids_sweep_%s.json" % POD)
         try:
             prev = json.load(open(pj)) if os.path.exists(pj) else {}
         except Exception:
@@ -79,7 +80,7 @@ def main():
                     d = per.get(0) or {}
                     if d:
                         break
-                    n = r.collected(F.INST["p2"][0])
+                    n = r.collected(F.INST[POD][0])
                     if n is not None and n > 0:
                         print("   [%s] aucun trade (collector=%d) — retry inutile" % (sym, n), flush=True)
                         break
