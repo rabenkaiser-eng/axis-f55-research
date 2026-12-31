@@ -93,7 +93,11 @@ class PodRunner:
         mq5 = exp + "AXIS_V5_FUNNEL_%s.mq5" % self.pod; ex5 = mq5[:-4] + ".ex5"
         open(mq5, "w", encoding="utf-8").write(tpl[:i] + "string GENES[]={" + ",".join('"%s"' % t for t in tags) + "}" + tpl[j+1:])
         if os.path.exists(ex5): os.remove(ex5)
-        subprocess.run(["cmd", "/c", (self.lab + "/MetaEditor64.exe").replace("/", "\\") + " /compile:" + mq5.replace("/", "\\") + " /log"], capture_output=True, timeout=180)
+        for att in range(3):                      # compile transitoirement en echec (MetaEditor partage par 2 run concurrents) : on reessaie
+            subprocess.run(["cmd", "/c", (self.lab + "/MetaEditor64.exe").replace("/", "\\") + " /compile:" + mq5.replace("/", "\\") + " /log"], capture_output=True, timeout=180)
+            if os.path.exists(ex5): break
+            print("   compile %s vide (att %d/3) — retry" % (self.pod, att + 1), flush=True)
+            time.sleep(5 + 10 * att)
         if not os.path.exists(ex5): raise RuntimeError("compilation echouee")
         inst, wpi, disp = INST[self.pod]
         self.scp(ex5, "/root/mt5/inst/%s/MQL5/Experts/eepeek/AXIS_V5_OPT.ex5" % inst)
