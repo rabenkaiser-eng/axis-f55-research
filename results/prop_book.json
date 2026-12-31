@@ -1,12 +1,17 @@
 {
  "prouve": {
-  "risk": 0.2,
-  "p_pass": 0.892,
-  "p_breach": 0.0335,
+  "risk": 0.15,
+  "p_pass": 0.9645,
+  "p_breach": 0.0115,
   "strats": [
    {
     "sym": "GBPJPY",
     "tag": "F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "USDCHF",
+    "tag": "F55_L40_l3_T25_t70_R0_V0_S2_D2_A21_O0.50_X11_P3.00_Q8.00_TR2556_H144",
     "stage": "DEMO"
    },
    {
@@ -25,30 +30,40 @@
     "stage": "DEMO"
    },
    {
-    "sym": "GBPUSD",
-    "tag": "F55_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48",
+    "sym": "USDCHF",
+    "tag": "F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.00_Q8.00_TR11_H144",
     "stage": "DEMO"
    },
    {
-    "sym": "EURJPY",
-    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
-    "stage": "DEMO_PROV"
+    "sym": "USDCHF",
+    "tag": "F55_L11_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P2.50_Q8.00_TR1306_H288",
+    "stage": "DEMO"
    },
    {
-    "sym": "USDJPY",
-    "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
+    "sym": "GBPJPY",
+    "tag": "F55_L3_l3_T15_t25_R0_V0_S7_D1_A14_O0.50_X51_P2.00_Q10.00_TR2604_H96",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "GBPUSD",
+    "tag": "F55_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48",
     "stage": "DEMO"
    }
   ]
  },
  "elargi": {
-  "risk": 0.2,
-  "p_pass": 0.9315,
-  "p_breach": 0.045,
+  "risk": 0.15,
+  "p_pass": 0.9795,
+  "p_breach": 0.013,
   "strats": [
    {
     "sym": "GBPJPY",
     "tag": "F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "USDCHF",
+    "tag": "F55_L40_l3_T25_t70_R0_V0_S2_D2_A21_O0.50_X11_P3.00_Q8.00_TR2556_H144",
     "stage": "DEMO"
    },
    {
@@ -67,33 +82,28 @@
     "stage": "DEMO"
    },
    {
+    "sym": "USDCHF",
+    "tag": "F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.00_Q8.00_TR11_H144",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "USDCHF",
+    "tag": "F55_L11_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P2.50_Q8.00_TR1306_H288",
+    "stage": "DEMO"
+   },
+   {
+    "sym": "GBPJPY",
+    "tag": "F55_L3_l3_T15_t25_R0_V0_S7_D1_A14_O0.50_X51_P2.00_Q10.00_TR2604_H96",
+    "stage": "DEMO"
+   },
+   {
     "sym": "GBPUSD",
     "tag": "F55_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48",
     "stage": "DEMO"
    },
    {
-    "sym": "EURJPY",
-    "tag": "F55_L22_l3_T25_t20_R0_V0_S15_D2_A14_O0.50_X42_P2.50_Q8.00_TR1302_H144",
-    "stage": "DEMO_PROV"
-   },
-   {
-    "sym": "USDJPY",
-    "tag": "F55_L3_l3_T50_t25_R0_V0_S4_D1_A14_O0.50_X10_P2.50_Q4.00_TR0_H144",
-    "stage": "DEMO"
-   },
-   {
-    "sym": "USDCAD",
-    "tag": "F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X28_P2.50_Q5.00_TR2631_H48",
-    "stage": "VEILLE"
-   },
-   {
-    "sym": "USA30IDXUSD",
-    "tag": "F55_L10_l38_T25_t25_R0_V0_S4_D2_A14_O0.50_X25_P2.00_Q8.00_TR1302_H288",
-    "stage": "VEILLE"
-   },
-   {
-    "sym": "AUSIDXAUD",
-    "tag": "F55_L7_l10_T25_t25_R0_V0_S15_D1_A14_O0.50_X15_P3.00_Q10.00_TR0_H288",
+    "sym": "USDCHF",
+    "tag": "F55_L40_l3_T25_t50_R0_V0_S7_D2_A21_O0.50_X22_P3.00_Q10.00_TR1150_H96",
     "stage": "VEILLE"
    }
   ]
