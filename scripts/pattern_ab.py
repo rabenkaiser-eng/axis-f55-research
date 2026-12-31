@@ -26,7 +26,7 @@ def main():
         try:
             d = {}
             for att in range(3):                    # panne intermittente du terminal (parse vide) : rejoue le symbole
-                per = r.run(sym, lst + [F.CONTROL], [(d1, d2)])
+                per = r.run(sym, lst + [F.CONTROL], [(d1, d2)], tdir="patab")
                 d = per.get(0) or {}
                 if d:
                     break

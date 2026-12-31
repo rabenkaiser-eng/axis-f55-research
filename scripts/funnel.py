@@ -65,7 +65,7 @@ class PodRunner:
 
     def intake(self, sym): return self.pod_py("intake", sym)
 
-    def run(self, sym, tags, periods):
+    def run(self, sym, tags, periods, tdir="funnel"):
         if os.environ.get("FUNNEL_PARALLEL") != "1":   # en parallele (i1503 separe) : ne pas attendre la factory
             for _ in range(20):         # laisse finir les restes de la manche (5 min max)
                 _o = self.sh("pgrep -f '[s]tagger_run|[o]pt_pod2' || true")
@@ -87,9 +87,9 @@ class PodRunner:
         for k, (d1, d2) in enumerate(periods):      # un dossier par periode : une periode vide est visible
             r = {}
             for att in range(3):                    # le terminal sort parfois en 3 s (charge du pod) : on reessaie
-                self.sh("rm -rf /root/mt5/traces_funnel && mkdir -p /root/mt5/traces_funnel")
-                self.sh("TDIR=funnel bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (sym, d1, d2, len(tags) - 1, inst, wpi, disp))
-                r = self.pod_py("parse", "traces_funnel")
+                self.sh("rm -rf /root/mt5/traces_%s && mkdir -p /root/mt5/traces_%s" % (tdir, tdir))
+                self.sh("TDIR=%s bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (tdir, sym, d1, d2, len(tags) - 1, inst, wpi, disp))
+                r = self.pod_py("parse", "traces_" + tdir)
                 if any(bool(x) for x in r.values()): break
                 time.sleep(15)
             out[k] = r
