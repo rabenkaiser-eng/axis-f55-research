@@ -65,6 +65,15 @@ class PodRunner:
 
     def intake(self, sym): return self.pod_py("intake", sym)
 
+    def collected(self, inst):
+        """Dernier compteur du collector 'collected <inst> N res <tdir>' -> N, ou None si absent.
+        Distingue 'terminal en panne (0 res)' d'un 'aucun trade' (N>0 mais parse vide)."""
+        out = self.sh("grep '^collected %s ' /root/opt_pod.log | tail -1" % inst).strip()
+        try:
+            return int(out.split()[1])
+        except (IndexError, ValueError):
+            return None
+
     def run(self, sym, tags, periods, tdir="funnel"):
         if os.environ.get("FUNNEL_PARALLEL") != "1":   # en parallele (i1503 separe) : ne pas attendre la factory
             for _ in range(20):         # laisse finir les restes de la manche (5 min max)
@@ -91,6 +100,9 @@ class PodRunner:
                 self.sh("TDIR=%s bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (tdir, sym, d1, d2, len(tags) - 1, inst, wpi, disp))
                 r = self.pod_py("parse", "traces_" + tdir)
                 if any(bool(x) for x in r.values()): break
+                n = self.collected(inst)
+                print("   [%s %s] parse vide (att %d/3) : collector=%s (%s)" % (tdir, sym, att + 1, n,
+                      "terminal en panne" if n == 0 else "aucun trade/parse anormal"), flush=True)
                 time.sleep(15)
             out[k] = r
         return out
