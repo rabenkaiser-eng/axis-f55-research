@@ -70,7 +70,7 @@ class PodRunner:
         Distingue 'terminal en panne (0 res)' d'un 'aucun trade' (N>0 mais parse vide)."""
         out = self.sh("grep '^collected %s ' /root/opt_pod.log | tail -1" % inst).strip()
         try:
-            return int(out.split()[1])
+            return int(out.split()[2])   # 'collected <inst> <N> res <tdir>' : N est au champ [2]
         except (IndexError, ValueError):
             return None
 
