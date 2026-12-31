@@ -8,7 +8,7 @@ import datetime as dt, json, math, os, random
 
 RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
 RULES = dict(target_pct=8.0, daily_loss_pct=3.0, max_dd_pct=5.0, trailing=True, max_trades_day=3, max_strats=18,
-             edge_kept=0.5, max_risk_pct=0.35, max_breach=0.05, horizon_days=250, sims=2000, loss_cap_R=0.0)
+             edge_kept=1.0, max_risk_pct=0.35, max_breach=0.05, horizon_days=250, sims=2000, loss_cap_R=0.0)
 WINDOWS = [("2018-03-01", "2019-01-01"), ("2021-01-01", "2023-01-01")]
 GRID = [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.5, 0.75, 1.0]
 
@@ -107,8 +107,8 @@ def main():
     R = rules()
     a, ja = section("Book prouve (DEMO)", strategies(("DEMO", "DEMO_PROV")), R)
     b, jb = section("Book elargi (DEMO + VEILLE), demo seulement", strategies(("DEMO", "DEMO_PROV", "VEILLE")), R)
-    L = ["# Book prop", "", "Regles : objectif %.1f %%, perte jour %.1f %%, DD %.1f %% (%s), %d trades/jour max. Gain moyen reduit de %.0f %% par prudence. Pertes latentes non simulees." % (
-        R["target_pct"], R["daily_loss_pct"], R["max_dd_pct"], "suiveur" if R["trailing"] else "fixe", R["max_trades_day"], 100 * (1 - R["edge_kept"])), ""] + a + b
+    L = ["# Book prop", "", "Regles : objectif %.1f %%, perte jour %.1f %%, DD %.1f %% (%s), %d trades/jour max. Aucun haircut (edge_kept=%.0f%%). Pertes latentes non simulees." % (
+        R["target_pct"], R["daily_loss_pct"], R["max_dd_pct"], "suiveur" if R["trailing"] else "fixe", R["max_trades_day"], 100 * R["edge_kept"]), ""] + a + b
     open(os.path.join(RES, "prop_report.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     json.dump(dict(prouve=ja, elargi=jb), open(os.path.join(RES, "prop_book.json"), "w"), indent=1)
     print("\n".join(L))
