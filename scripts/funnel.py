@@ -102,9 +102,12 @@ class PodRunner:
             r = {}
             n = None
             down = False
+            long_panne = 0                         # essais 'longs' a collector==0 : vraie panne, pas un blip 3 s
             for att in range(3):                    # le terminal sort parfois en 3 s (charge du pod) : on reessaie
                 self.sh("rm -rf /root/mt5/traces_%s && mkdir -p /root/mt5/traces_%s" % (tdir, tdir))
+                _t = time.time()
                 self.sh("TDIR=%s bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (tdir, sym, d1, d2, len(tags) - 1, inst, wpi, disp))
+                _dur = time.time() - _t
                 r = self.pod_py("parse", "traces_" + tdir)
                 if any(bool(x) for x in r.values()):
                     down = False
@@ -119,9 +122,14 @@ class PodRunner:
                     print("   [%s %s] terminal mort (collector absent des le 1er essai) — abandon" % (tdir, sym), flush=True)
                     down = True
                     break
+                if _dur > 90:                      # run complet (>= 90 s) mais 0 passe : vraie panne dispatcher/wine
+                    long_panne += 1
                 down = True                        # collector 0 : aucune passe jouee -> terminal en panne
-                print("   [%s %s] parse vide (att %d/3) : collector=%s (%s)" % (tdir, sym, att + 1, n,
-                      "terminal en panne" if n == 0 else "aucun signal"), flush=True)
+                print("   [%s %s] parse vide (att %d/3) : collector=%s (%s, %.0fs)" % (tdir, sym, att + 1, n,
+                      "terminal en panne" if n == 0 else "aucun signal", _dur), flush=True)
+                if long_panne >= 2:                # 2 vraies pannes longues consecutives : la 3e ne reussira pas
+                    print("   [%s %s] terminal en panne confirmee (2 runs longs a 0 passe) — abandon" % (tdir, sym), flush=True)
+                    break
                 time.sleep(15 + 15 * att)          # backoff croissant : laisse le dispatcher wine/IPC se relancer
             out[k] = r
             if down:
