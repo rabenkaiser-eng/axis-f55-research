@@ -1,41 +1,29 @@
 # PORTEFEUILLE PROP — AXIS F55
-2026-12-31 23:44
+2027-01-01 00:58
 
 ## Book demontre (DEMO + DEMO_PROV)
 
 | | |
 |---|---|
-| strategies | 7 |
-| risque/trade | 0.15 % |
-| P(+8 % en 250 j) | 95 % |
-| P(casse) | 3.6 % |
+| strategies | 2 |
+| risque/trade | 0.20 % |
+| P(+8 % en 250 j) | 100 % |
+| P(casse) | 0.1 % |
 
 - GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96` (DEMO)
 - USDCHF `F57_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48` (DEMO)
-- NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (DEMO)
-- USDCHF `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
-- NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
-- USDCHF `F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.00_Q8.00_TR11_H144` (DEMO)
-- GBPJPY `F55_L40_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P2.00_Q10.00_TR1303_H48` (DEMO)
 
 ## Book elargi (DEMO + VEILLE)
 
 | | |
 |---|---|
-| strategies | 9 |
-| risque/trade | 0.10 % |
-| P(+8 % en 250 j) | 97 % |
-| P(casse) | 1.4 % |
+| strategies | 2 |
+| risque/trade | 0.20 % |
+| P(+8 % en 250 j) | 100 % |
+| P(casse) | 0.1 % |
 
 - GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96` (DEMO)
 - USDCHF `F57_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48` (DEMO)
-- NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (DEMO)
-- USDCHF `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
-- NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96` (DEMO)
-- USDCHF `F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.00_Q8.00_TR11_H144` (DEMO)
-- GBPJPY `F55_L40_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P2.00_Q10.00_TR1303_H48` (DEMO)
-- USDCHF `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144` (VEILLE)
-- USDCHF `F55_L40_l3_T50_t50_R0_V0_S15_D2_A14_O0.50_X3_P3.00_Q8.00_TR1301_H288` (VEILLE)
 
 ## Resilience annee par annee (MT5, R net)
 
@@ -85,12 +73,28 @@
 | GBPJPY | VEILLE | 229 | 0.193 | 1.9 | 51 | 44.1 | 15.4 | 2.9 | 7 | 99% | -3.97 | 9 |
 | GBPJPY | DEMO | 160 | 0.520 | 7.7 | 76 | 83.2 | 2.3 | 36.0 | 3 | 25% | -2.23 | 1 |
 | GBPJPY | DEMO | 300 | 0.276 | 4.7 | 64 | 82.7 | 8.7 | 9.5 | 5 | 49% | -3.61 | 1 |
+| GBPJPY | VEILLE | 495 | 0.154 | 3.6 | 58 | 76.2 | 16.5 | 4.6 | 6 | 71% | -3.76 | 6 |
+| GBPJPY | VEILLE | 730 | 0.124 | 5.0 | 71 | 90.9 | 5.5 | 16.6 | 5 | 50% | -3.29 | 5 |
 | GBPUSD | VEILLE | 125 | 0.147 | 1.1 | 48 | 18.4 | 12.4 | 1.5 | 7 | 119% | -4.48 | 1 |
 | GBPUSD | VEILLE | 421 | 0.119 | 2.4 | 57 | 50.3 | 14.1 | 3.6 | 7 | 98% | -4.12 | 3 |
 | GBPUSD | DEMO | 184 | 0.399 | 3.8 | 59 | 73.4 | 8.4 | 8.8 | 4 | 46% | -4.04 | 1 |
 | GBPUSD | VEILLE | 195 | 0.275 | 2.7 | 48 | 53.6 | 7.9 | 6.8 | 8 | 67% | -1.57 | 0 |
 | NZDJPY | DEMO | 148 | 0.377 | 4.8 | 67 | 55.7 | 3.3 | 16.7 | 5 | 35% | -1.88 | 0 |
+| NZDUSD | VEILLE | 695 | 0.254 | 5.3 | 53 | 176.8 | 33.0 | 5.4 | 8 | 61% | -5.00 | 2 |
+| NZDUSD | VEILLE | 576 | 0.322 | 5.9 | 56 | 185.4 | 30.9 | 6.0 | 14 | 48% | -4.10 | 2 |
+| NZDUSD | VEILLE | 174 | 0.463 | 4.5 | 60 | 80.5 | 11.7 | 6.9 | 6 | 32% | -1.59 | 0 |
+| NZDUSD | VEILLE | 147 | 0.587 | 5.1 | 65 | 86.3 | 10.7 | 8.0 | 9 | 26% | -1.32 | 0 |
+| NZDUSD | VEILLE | 327 | 0.409 | 5.6 | 59 | 133.9 | 18.1 | 7.4 | 7 | 38% | -1.81 | 0 |
 | NZDUSD | DEMO | 388 | 0.190 | 4.0 | 54 | 73.9 | 9.7 | 7.6 | 8 | 72% | -5.00 | 1 |
+| NZDUSD | DEMO | 2170 | 0.127 | 5.5 | 53 | 275.7 | 19.6 | 14.0 | 10 | 97% | -2.75 | 4 |
+| NZDUSD | VEILLE | 1767 | 0.191 | 5.2 | 46 | 338.2 | 58.2 | 5.8 | 18 | 103% | -10.35 | 5 |
+| NZDUSD | DEMO | 1532 | 0.117 | 5.1 | 66 | 178.7 | 12.8 | 13.9 | 6 | 100% | -6.90 | 2 |
+| NZDUSD | VEILLE | 311 | 0.193 | 3.2 | 65 | 59.9 | 10.1 | 5.9 | 5 | 68% | -8.39 | 1 |
+| NZDUSD | VEILLE | 819 | 0.101 | 3.1 | 59 | 82.6 | 15.7 | 5.3 | 6 | 111% | -2.57 | 3 |
+| NZDUSD | VEILLE | 704 | 0.175 | 3.3 | 46 | 122.9 | 20.8 | 5.9 | 8 | 112% | -5.07 | 2 |
+| NZDUSD | DEMO | 734 | 0.132 | 4.6 | 69 | 97.0 | 7.4 | 13.1 | 6 | 68% | -5.57 | 1 |
+| NZDUSD | DEMO | 496 | 0.117 | 2.6 | 61 | 58.1 | 12.1 | 4.8 | 7 | 87% | -8.98 | 1 |
+| NZDUSD | VEILLE | 681 | 0.412 | 3.9 | 34 | 280.5 | 29.5 | 9.5 | 13 | 96% | -21.08 | 9 |
 | USA30IDXUSD | VEILLE | 288 | 0.161 | 1.9 | 38 | 46.5 | 11.9 | 3.9 | 9 | 119% | -1.13 | 0 |
 | USDCAD | VEILLE | 115 | 0.179 | 2.4 | 56 | 20.6 | 6.0 | 3.4 | 5 | 47% | -1.09 | 0 |
 | USDCHF | DEMO | 797 | 0.240 | 6.8 | 62 | 191.3 | 23.8 | 8.0 | 8 | 51% | -4.18 | 5 |
@@ -116,8 +120,10 @@
 | USDJPY | DEMO | 314 | 0.269 | 2.9 | 54 | 84.5 | 16.1 | 5.2 | 9 | 71% | -8.10 | 10 |
 | USDJPY | DEMO | 225 | 0.257 | 3.7 | 63 | 57.9 | 6.1 | 9.5 | 4 | 30% | -2.55 | 1 |
 | USDJPY | VEILLE | 188 | 0.504 | 3.1 | 52 | 94.8 | 13.9 | 6.8 | 6 | 50% | -10.11 | 6 |
+| USDJPY | VEILLE | 287 | 0.367 | 3.5 | 48 | 105.4 | 13.4 | 7.9 | 6 | 35% | -4.88 | 11 |
+| USDJPY | VEILLE | 434 | 0.301 | 4.4 | 55 | 130.5 | 13.4 | 9.7 | 14 | 60% | -8.10 | 9 |
 
-**POOL** : n=25595, mean=0.181 R, t=27.5, win=58%, R=4621, DD=55.9 R, R/DD=82.7, pire trade -11.75 R, < -2R : 133
+**POOL** : n=38674, mean=0.186 R, t=31.9, win=57%, R=7181, DD=58.2 R, R/DD=123.4, pire trade -21.08 R, < -2R : 196
 
 ## Regles de gestion (prop)
 
@@ -125,5 +131,5 @@
 - **cap de perte par trade : 1.50 R** (le pire trade observe est -10.1 R)
 - **hedging : interdit** (aucune position opposee sur un meme symbole)
 - **spread** : cout = spread Upcomers de l'heure x 1.40 ; refuser si le spread live depasse
-- gain moyen reduit de 50 % dans la simu (prudence)
+- gain moyen reduit de 100 % dans la simu (prudence)
 

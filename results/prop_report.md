@@ -6,7 +6,7 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 
 | | |
 |---|---|
-| strategies retenues | 2 sur 22 |
+| strategies retenues | 2 sur 26 |
 | risque par trade | 0.20 % |
 | P(objectif +8 % en 250 jours) | 100 % |
 | P(casse) | 0.1 % |
@@ -22,7 +22,7 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 
 | | |
 |---|---|
-| strategies retenues | 2 sur 41 |
+| strategies retenues | 2 sur 59 |
 | risque par trade | 0.20 % |
 | P(objectif +8 % en 250 jours) | 100 % |
 | P(casse) | 0.1 % |
