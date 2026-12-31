@@ -85,9 +85,14 @@ class PodRunner:
         self.scp(ex5, "/root/mt5/inst/%s/MQL5/Experts/eepeek/AXIS_V5_OPT.ex5" % inst)
         out = {}
         for k, (d1, d2) in enumerate(periods):      # un dossier par periode : une periode vide est visible
-            self.sh("rm -rf /root/mt5/traces_funnel && mkdir -p /root/mt5/traces_funnel")
-            self.sh("TDIR=funnel bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (sym, d1, d2, len(tags) - 1, inst, wpi, disp))
-            out[k] = self.pod_py("parse", "traces_funnel")
+            r = {}
+            for att in range(3):                    # le terminal sort parfois en 3 s (charge du pod) : on reessaie
+                self.sh("rm -rf /root/mt5/traces_funnel && mkdir -p /root/mt5/traces_funnel")
+                self.sh("TDIR=funnel bash /root/mt5/opt_pod2.sh AXBM5%s %s %s 0 %d %s %s %s 2>&1 | tail -1" % (sym, d1, d2, len(tags) - 1, inst, wpi, disp))
+                r = self.pod_py("parse", "traces_funnel")
+                if any(bool(x) for x in r.values()): break
+                time.sleep(15)
+            out[k] = r
         return out
 
 
