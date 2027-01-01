@@ -62,7 +62,13 @@ class PodRunner:
         raise RuntimeError("ssh : " + (last or ""))
 
     def scp(self, a, b):
-        subprocess.run(["scp", "-q", "-i", self.key, "-P", self.port, "-o", "StrictHostKeyChecking=no", a, self.host + ":" + b], check=True, timeout=300)
+        last = None                                  # scp: Connection closed (transitoire, pods charges) -> retry 4x
+        for i in range(4):
+            r = subprocess.run(["scp", "-q", "-i", self.key, "-P", self.port, "-o", "StrictHostKeyChecking=no", a, self.host + ":" + b], capture_output=True, text=True, timeout=300)
+            if r.returncode == 0: return
+            last = (r.stderr or "")[-200:]
+            time.sleep(3 + 6 * i)
+        raise RuntimeError("scp : " + (last or ""))
 
     def pod_py(self, *a):
         if not self.sent: self.scp(os.path.join(HERE, "funnel_pod.py"), "/root/mt5/funnel_pod.py"); self.sent = True
