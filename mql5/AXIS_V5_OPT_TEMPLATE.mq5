@@ -435,6 +435,48 @@ bool gCond(int id, ENUM_TIMEFRAMES tf, int e20h, int e50h, int e200h, int adxhh,
       if(sd<=0.0) return false;
       return ((c1-e)/(2.0*sd)) < -0.4064;
    }
+
+   // ---- M3 : patterns M5 (ids remappes 130..150 = M3 80..100) ----
+   if(id==130) return true;                              // porte neutre (look/look2)
+   {
+      MqlDateTime dm3; TimeToStruct(iTime(_Symbol,tf,1),dm3);
+      int hm3=dm3.hour; int dow3=(dm3.day_of_week+6)%7;
+      double rng3=h1-l1;
+      double cp3=(rng3>0)? (c1-l1)/rng3 : 0.5;
+      double uw3=(rng3>0)? (h1-MathMax(o1,c1))/rng3 : 0.0;
+      double uwA3=h1-MathMax(o1,c1);
+      double s3=0,s23=0; for(int k=1;k<=20;k++){ double x=iClose(_Symbol,tf,k); s3+=x; s23+=x*x; }
+      double m3=s3/20.0, sd3=MathSqrt(MathMax(s23/20.0-m3*m3,1e-18));
+      double bbw3=(m3>0)? 4.0*sd3/m3 : 1.0;
+      double sa3=0; for(int k=1;k<=50;k++) sa3+=gAtrS(tf,14,k);
+      double ar3=atr/MathMax(sa3/50.0,1e-12);
+      double e200_3=B(e200h,1);
+      double hiD3=-1e9, loD3=1e9;
+      for(int k=1;k<=400;k++){ MqlDateTime dk; TimeToStruct(iTime(_Symbol,tf,k),dk);
+         if(dk.day!=dm3.day) break;
+         hiD3=MathMax(hiD3,iHigh(_Symbol,tf,k)); loD3=MathMin(loD3,iLow(_Symbol,tf,k)); }
+      double dp3=(c1-loD3)/MathMax(hiD3-loD3,1e-12);
+      if(id==131) return (bbw3<0.00143 && dow3==4);
+      if(id==132) return (c1>e200_3+0.5*atr && bbw3<0.00143 && dow3==4);
+      if(id==133) return (bbw3<0.00143 && ar3<0.8 && dow3==4);
+      if(id==134) return (c1>e200_3+0.5*atr && c1<c4 && c1<o1 && dow3==4);
+      if(id==135) return (c1>e200_3+1.0*atr && dow3==0 && (hm3==7||hm3==8));
+      if(id==136) return (bbw3>0.0028 && dow3==0 && (hm3==7||hm3==8));
+      if(id==137) return (c1<e200_3-0.5*atr && dow3==0);
+      if(id==138) return (c1<e200_3-1.0*atr && dow3==0);
+      if(id==139) return (c1<e200_3-1.0*atr && ar3>1.2 && dow3==0);
+      if(id==140) return (c1>e200_3+0.5*atr && bbw3<0.00143);
+      if(id==141) return (cp3<0.20 && c1>e200_3+0.5*atr);
+      if(id==142) return (cp3<0.10);
+      if(id==143) return (uw3>=0.50 && cp3<0.50);
+      if(id==144) return (uwA3>0.5*atr && cp3<0.50);
+      if(id==145) return ((c1-o1) < -0.5*atr);
+      if(id==146) return (c1<o1 && (rng3>0) && ((o1-c1)/rng3) > 0.8);
+      if(id==147) return ((c1-o1) < -1.0*atr);
+      if(id==148) return (bbw3<0.00143 && hm3==0);
+      if(id==149) return (c1>e200_3+0.5*atr && ar3<0.8 && hm3==17);
+      if(id==150) return (dp3>0.85 && ar3<0.8 && (hm3==4||hm3==5));
+   }
    return false;
 }
 double gEma34(ENUM_TIMEFRAMES tf, int shift)
