@@ -1,0 +1,5006 @@
+{
+ "meta": {
+  "symbols": [
+   "USA500IDXUSD",
+   "USATECHIDXUSD",
+   "DEUIDXEUR",
+   "FRAIDXEUR",
+   "XAUUSD"
+  ],
+  "window": "2013-2017 (fenetre C seulement)",
+  "bars_note": "barres plates h==l supprimees; warmup 210 barres; entree open[i+1] apres signal close[i]",
+  "exit_note": "SL/TP ATR (ATR Wilder14), SL teste avant TP, hold max, crossed (jour), sameDayClose 21h UTC",
+  "per_year": [
+   2013,
+   2014,
+   2015,
+   2016,
+   2017
+  ],
+  "n_stage1": 92,
+  "n_stage2": 2196,
+  "elapsed_s": 743.2
+ },
+ "stage1_top": [
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 12,
+   "n": 25214,
+   "fwd12": 1.7741,
+   "t_fwd12": 2.7,
+   "per_sym": {
+    "USA500IDXUSD": 8248,
+    "USATECHIDXUSD": 6155,
+    "DEUIDXEUR": 5892,
+    "FRAIDXEUR": 4919
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "n": 37285,
+   "fwd12": 1.2764,
+   "t_fwd12": 2.87,
+   "per_sym": {
+    "USA500IDXUSD": 12451,
+    "USATECHIDXUSD": 9276,
+    "DEUIDXEUR": 8376,
+    "FRAIDXEUR": 7182
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "n": 50272,
+   "fwd12": 0.9921,
+   "t_fwd12": 3.0,
+   "per_sym": {
+    "USA500IDXUSD": 16667,
+    "USATECHIDXUSD": 12610,
+    "DEUIDXEUR": 11095,
+    "FRAIDXEUR": 9900
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "n": 19207,
+   "fwd12": 0.9462,
+   "t_fwd12": 2.0,
+   "per_sym": {
+    "USA500IDXUSD": 6280,
+    "USATECHIDXUSD": 4617,
+    "DEUIDXEUR": 4514,
+    "FRAIDXEUR": 3796
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 40,
+   "bbw": 12,
+   "n": 343,
+   "fwd12": 0.8072,
+   "t_fwd12": 2.49,
+   "per_sym": {
+    "USA500IDXUSD": 49,
+    "USATECHIDXUSD": 49,
+    "DEUIDXEUR": 137,
+    "FRAIDXEUR": 108
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 22,
+   "n": 67570,
+   "fwd12": 0.7789,
+   "t_fwd12": 3.17,
+   "per_sym": {
+    "USA500IDXUSD": 22084,
+    "USATECHIDXUSD": 16815,
+    "DEUIDXEUR": 14900,
+    "FRAIDXEUR": 13771
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 50,
+   "bbw": 12,
+   "n": 4755,
+   "fwd12": 0.7411,
+   "t_fwd12": 6.6,
+   "per_sym": {
+    "USA500IDXUSD": 1056,
+    "USATECHIDXUSD": 716,
+    "DEUIDXEUR": 1487,
+    "FRAIDXEUR": 1496
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 45,
+   "bbw": 12,
+   "n": 530,
+   "fwd12": 0.7277,
+   "t_fwd12": 3.02,
+   "per_sym": {
+    "USA500IDXUSD": 76,
+    "USATECHIDXUSD": 83,
+    "DEUIDXEUR": 208,
+    "FRAIDXEUR": 163
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 45,
+   "bbw": 12,
+   "n": 3561,
+   "fwd12": 0.7183,
+   "t_fwd12": 7.08,
+   "per_sym": {
+    "USA500IDXUSD": 757,
+    "USATECHIDXUSD": 507,
+    "DEUIDXEUR": 1147,
+    "FRAIDXEUR": 1150
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "n": 28755,
+   "fwd12": 0.7147,
+   "t_fwd12": 2.26,
+   "per_sym": {
+    "USA500IDXUSD": 9665,
+    "USATECHIDXUSD": 7095,
+    "DEUIDXEUR": 6442,
+    "FRAIDXEUR": 5553
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 40,
+   "bbw": 12,
+   "n": 2260,
+   "fwd12": 0.661,
+   "t_fwd12": 5.52,
+   "per_sym": {
+    "USA500IDXUSD": 438,
+    "USATECHIDXUSD": 298,
+    "DEUIDXEUR": 772,
+    "FRAIDXEUR": 752
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 50,
+   "bbw": 15,
+   "n": 7197,
+   "fwd12": 0.5892,
+   "t_fwd12": 7.42,
+   "per_sym": {
+    "USA500IDXUSD": 1809,
+    "USATECHIDXUSD": 1259,
+    "DEUIDXEUR": 2035,
+    "FRAIDXEUR": 2094
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "n": 39251,
+   "fwd12": 0.5667,
+   "t_fwd12": 2.45,
+   "per_sym": {
+    "USA500IDXUSD": 13159,
+    "USATECHIDXUSD": 9842,
+    "DEUIDXEUR": 8633,
+    "FRAIDXEUR": 7617
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 50,
+   "bbw": 12,
+   "n": 711,
+   "fwd12": 0.5533,
+   "t_fwd12": 2.6,
+   "per_sym": {
+    "USA500IDXUSD": 117,
+    "USATECHIDXUSD": 118,
+    "DEUIDXEUR": 259,
+    "FRAIDXEUR": 217
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 45,
+   "bbw": 15,
+   "n": 5424,
+   "fwd12": 0.5527,
+   "t_fwd12": 7.37,
+   "per_sym": {
+    "USA500IDXUSD": 1320,
+    "USATECHIDXUSD": 916,
+    "DEUIDXEUR": 1573,
+    "FRAIDXEUR": 1615
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 40,
+   "bbw": 15,
+   "n": 3539,
+   "fwd12": 0.5081,
+   "t_fwd12": 5.76,
+   "per_sym": {
+    "USA500IDXUSD": 810,
+    "USATECHIDXUSD": 575,
+    "DEUIDXEUR": 1064,
+    "FRAIDXEUR": 1090
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 50,
+   "bbw": 18,
+   "n": 10024,
+   "fwd12": 0.5034,
+   "t_fwd12": 8.27,
+   "per_sym": {
+    "USA500IDXUSD": 2665,
+    "USATECHIDXUSD": 1897,
+    "DEUIDXEUR": 2659,
+    "FRAIDXEUR": 2803
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 40,
+   "bbw": 15,
+   "n": 606,
+   "fwd12": 0.4623,
+   "t_fwd12": 2.15,
+   "per_sym": {
+    "USA500IDXUSD": 127,
+    "USATECHIDXUSD": 112,
+    "DEUIDXEUR": 189,
+    "FRAIDXEUR": 178
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 22,
+   "n": 53489,
+   "fwd12": 0.4598,
+   "t_fwd12": 2.7,
+   "per_sym": {
+    "USA500IDXUSD": 17695,
+    "USATECHIDXUSD": 13351,
+    "DEUIDXEUR": 11706,
+    "FRAIDXEUR": 10737
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 45,
+   "bbw": 18,
+   "n": 7619,
+   "fwd12": 0.4579,
+   "t_fwd12": 7.75,
+   "per_sym": {
+    "USA500IDXUSD": 1991,
+    "USATECHIDXUSD": 1413,
+    "DEUIDXEUR": 2073,
+    "FRAIDXEUR": 2142
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 35,
+   "bbw": 12,
+   "n": 1310,
+   "fwd12": 0.4488,
+   "t_fwd12": 2.78,
+   "per_sym": {
+    "USA500IDXUSD": 226,
+    "USATECHIDXUSD": 151,
+    "DEUIDXEUR": 469,
+    "FRAIDXEUR": 464
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 35,
+   "bbw": 15,
+   "n": 357,
+   "fwd12": 0.4437,
+   "t_fwd12": 1.59,
+   "per_sym": {
+    "USA500IDXUSD": 69,
+    "USATECHIDXUSD": 63,
+    "DEUIDXEUR": 118,
+    "FRAIDXEUR": 107
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 40,
+   "bbw": 18,
+   "n": 5029,
+   "fwd12": 0.4418,
+   "t_fwd12": 6.25,
+   "per_sym": {
+    "USA500IDXUSD": 1291,
+    "USATECHIDXUSD": 918,
+    "DEUIDXEUR": 1389,
+    "FRAIDXEUR": 1431
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 35,
+   "bbw": 12,
+   "n": 204,
+   "fwd12": 0.4339,
+   "t_fwd12": 1.05,
+   "per_sym": {
+    "USA500IDXUSD": 25,
+    "USATECHIDXUSD": 30,
+    "DEUIDXEUR": 80,
+    "FRAIDXEUR": 69
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 35,
+   "bbw": 15,
+   "n": 2020,
+   "fwd12": 0.4333,
+   "t_fwd12": 3.64,
+   "per_sym": {
+    "USA500IDXUSD": 418,
+    "USATECHIDXUSD": 308,
+    "DEUIDXEUR": 645,
+    "FRAIDXEUR": 649
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 35,
+   "bbw": 18,
+   "n": 2899,
+   "fwd12": 0.4296,
+   "t_fwd12": 4.55,
+   "per_sym": {
+    "USA500IDXUSD": 700,
+    "USATECHIDXUSD": 501,
+    "DEUIDXEUR": 831,
+    "FRAIDXEUR": 867
+   }
+  },
+  {
+   "v": 2,
+   "rsi": 50,
+   "bbw": 15,
+   "n": 107126,
+   "fwd12": 0.4275,
+   "t_fwd12": 3.05,
+   "per_sym": {
+    "USA500IDXUSD": 26328,
+    "USATECHIDXUSD": 24844,
+    "DEUIDXEUR": 26743,
+    "FRAIDXEUR": 29211
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 45,
+   "bbw": 15,
+   "n": 879,
+   "fwd12": 0.4264,
+   "t_fwd12": 2.54,
+   "per_sym": {
+    "USA500IDXUSD": 185,
+    "USATECHIDXUSD": 168,
+    "DEUIDXEUR": 280,
+    "FRAIDXEUR": 246
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 50,
+   "bbw": 22,
+   "n": 14369,
+   "fwd12": 0.4053,
+   "t_fwd12": 8.69,
+   "per_sym": {
+    "USA500IDXUSD": 4020,
+    "USATECHIDXUSD": 2820,
+    "DEUIDXEUR": 3670,
+    "FRAIDXEUR": 3859
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 45,
+   "bbw": 22,
+   "n": 11042,
+   "fwd12": 0.3628,
+   "t_fwd12": 7.84,
+   "per_sym": {
+    "USA500IDXUSD": 3072,
+    "USATECHIDXUSD": 2144,
+    "DEUIDXEUR": 2840,
+    "FRAIDXEUR": 2986
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 35,
+   "bbw": 22,
+   "n": 4309,
+   "fwd12": 0.3509,
+   "t_fwd12": 4.73,
+   "per_sym": {
+    "USA500IDXUSD": 1176,
+    "USATECHIDXUSD": 814,
+    "DEUIDXEUR": 1130,
+    "FRAIDXEUR": 1189
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 45,
+   "bbw": 18,
+   "n": 1296,
+   "fwd12": 0.3503,
+   "t_fwd12": 2.61,
+   "per_sym": {
+    "USA500IDXUSD": 303,
+    "USATECHIDXUSD": 269,
+    "DEUIDXEUR": 390,
+    "FRAIDXEUR": 334
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 50,
+   "bbw": 15,
+   "n": 1153,
+   "fwd12": 0.3493,
+   "t_fwd12": 2.34,
+   "per_sym": {
+    "USA500IDXUSD": 251,
+    "USATECHIDXUSD": 226,
+    "DEUIDXEUR": 350,
+    "FRAIDXEUR": 326
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 35,
+   "bbw": 18,
+   "n": 520,
+   "fwd12": 0.3468,
+   "t_fwd12": 1.49,
+   "per_sym": {
+    "USA500IDXUSD": 119,
+    "USATECHIDXUSD": 101,
+    "DEUIDXEUR": 156,
+    "FRAIDXEUR": 144
+   }
+  },
+  {
+   "v": 6,
+   "rsi": 40,
+   "bbw": 22,
+   "n": 7375,
+   "fwd12": 0.3467,
+   "t_fwd12": 6.16,
+   "per_sym": {
+    "USA500IDXUSD": 2043,
+    "USATECHIDXUSD": 1427,
+    "DEUIDXEUR": 1900,
+    "FRAIDXEUR": 2005
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 40,
+   "bbw": 18,
+   "n": 874,
+   "fwd12": 0.3378,
+   "t_fwd12": 1.93,
+   "per_sym": {
+    "USA500IDXUSD": 211,
+    "USATECHIDXUSD": 177,
+    "DEUIDXEUR": 256,
+    "FRAIDXEUR": 230
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 50,
+   "bbw": 18,
+   "n": 1677,
+   "fwd12": 0.3161,
+   "t_fwd12": 2.67,
+   "per_sym": {
+    "USA500IDXUSD": 402,
+    "USATECHIDXUSD": 349,
+    "DEUIDXEUR": 478,
+    "FRAIDXEUR": 448
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 40,
+   "bbw": 22,
+   "n": 1327,
+   "fwd12": 0.303,
+   "t_fwd12": 2.31,
+   "per_sym": {
+    "USA500IDXUSD": 368,
+    "USATECHIDXUSD": 279,
+    "DEUIDXEUR": 346,
+    "FRAIDXEUR": 334
+   }
+  },
+  {
+   "v": 7,
+   "rsi": 35,
+   "bbw": 22,
+   "n": 805,
+   "fwd12": 0.3004,
+   "t_fwd12": 1.77,
+   "per_sym": {
+    "USA500IDXUSD": 223,
+    "USATECHIDXUSD": 165,
+    "DEUIDXEUR": 207,
+    "FRAIDXEUR": 210
+   }
+  },
+  {
+   "v": 4,
+   "rsi": 40,
+   "bbw": 15,
+   "n": 3205,
+   "fwd12": 0.2796,
+   "t_fwd12": 3.79,
+   "per_sym": {
+    "USA500IDXUSD": 896,
+    "USATECHIDXUSD": 929,
+    "DEUIDXEUR": 757,
+    "FRAIDXEUR": 623
+   }
+  }
+ ],
+ "results_top": [
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6822,
+   "R": 1878.1682,
+   "mean": 0.2753,
+   "dd": 42.8613,
+   "rdd": 43.82,
+   "t": 9.49,
+   "pos": 1879,
+   "per_sym_n": {
+    "USA500IDXUSD": 2278,
+    "USATECHIDXUSD": 1662,
+    "DEUIDXEUR": 1519,
+    "FRAIDXEUR": 1363
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 9030,
+   "R": 1719.9754,
+   "mean": 0.1905,
+   "dd": 39.6812,
+   "rdd": 43.345,
+   "t": 8.804,
+   "pos": 2694,
+   "per_sym_n": {
+    "USA500IDXUSD": 2928,
+    "USATECHIDXUSD": 2155,
+    "DEUIDXEUR": 2073,
+    "FRAIDXEUR": 1874
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7961,
+   "R": 1839.6057,
+   "mean": 0.2311,
+   "dd": 43.2502,
+   "rdd": 42.534,
+   "t": 8.785,
+   "pos": 2159,
+   "per_sym_n": {
+    "USA500IDXUSD": 2583,
+    "USATECHIDXUSD": 1906,
+    "DEUIDXEUR": 1841,
+    "FRAIDXEUR": 1631
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 8662,
+   "R": 1963.9963,
+   "mean": 0.2267,
+   "dd": 46.8442,
+   "rdd": 41.926,
+   "t": 9.028,
+   "pos": 2371,
+   "per_sym_n": {
+    "USA500IDXUSD": 2777,
+    "USATECHIDXUSD": 2062,
+    "DEUIDXEUR": 2018,
+    "FRAIDXEUR": 1805
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5942,
+   "R": 1353.0008,
+   "mean": 0.2277,
+   "dd": 32.9764,
+   "rdd": 41.029,
+   "t": 8.791,
+   "pos": 1954,
+   "per_sym_n": {
+    "USA500IDXUSD": 1962,
+    "USATECHIDXUSD": 1447,
+    "DEUIDXEUR": 1327,
+    "FRAIDXEUR": 1206
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 22,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 9048,
+   "R": 2031.5704,
+   "mean": 0.2245,
+   "dd": 50.5788,
+   "rdd": 40.166,
+   "t": 9.121,
+   "pos": 2438,
+   "per_sym_n": {
+    "USA500IDXUSD": 2928,
+    "USATECHIDXUSD": 2217,
+    "DEUIDXEUR": 2023,
+    "FRAIDXEUR": 1880
+   },
+   "cfg_n_fwd": 37037,
+   "fwd12": 0.2024
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3858,
+   "R": 921.0454,
+   "mean": 0.2387,
+   "dd": 23.1459,
+   "rdd": 39.793,
+   "t": 8.289,
+   "pos": 1419,
+   "per_sym_n": {
+    "USA500IDXUSD": 1263,
+    "USATECHIDXUSD": 921,
+    "DEUIDXEUR": 891,
+    "FRAIDXEUR": 783
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 5763,
+   "R": 1060.6277,
+   "mean": 0.184,
+   "dd": 26.9462,
+   "rdd": 39.361,
+   "t": 8.771,
+   "pos": 2413,
+   "per_sym_n": {
+    "USA500IDXUSD": 1913,
+    "USATECHIDXUSD": 1397,
+    "DEUIDXEUR": 1298,
+    "FRAIDXEUR": 1155
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5174,
+   "R": 1128.547,
+   "mean": 0.2181,
+   "dd": 28.7787,
+   "rdd": 39.215,
+   "t": 9.029,
+   "pos": 1979,
+   "per_sym_n": {
+    "USA500IDXUSD": 1686,
+    "USATECHIDXUSD": 1211,
+    "DEUIDXEUR": 1203,
+    "FRAIDXEUR": 1074
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 9691,
+   "R": 1636.5599,
+   "mean": 0.1689,
+   "dd": 42.2147,
+   "rdd": 38.768,
+   "t": 8.464,
+   "pos": 3085,
+   "per_sym_n": {
+    "USA500IDXUSD": 3174,
+    "USATECHIDXUSD": 2360,
+    "DEUIDXEUR": 2194,
+    "FRAIDXEUR": 1963
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7649,
+   "R": 1236.8976,
+   "mean": 0.1617,
+   "dd": 32.2254,
+   "rdd": 38.383,
+   "t": 8.169,
+   "pos": 2714,
+   "per_sym_n": {
+    "USA500IDXUSD": 2460,
+    "USATECHIDXUSD": 1838,
+    "DEUIDXEUR": 1753,
+    "FRAIDXEUR": 1598
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4451,
+   "R": 900.4576,
+   "mean": 0.2023,
+   "dd": 24.2092,
+   "rdd": 37.195,
+   "t": 8.282,
+   "pos": 1843,
+   "per_sym_n": {
+    "USA500IDXUSD": 1500,
+    "USATECHIDXUSD": 1081,
+    "DEUIDXEUR": 1000,
+    "FRAIDXEUR": 870
+   },
+   "cfg_n_fwd": 19298,
+   "fwd12": 0.2417
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 9514,
+   "R": 1853.3076,
+   "mean": 0.1948,
+   "dd": 49.999,
+   "rdd": 37.067,
+   "t": 8.744,
+   "pos": 2890,
+   "per_sym_n": {
+    "USA500IDXUSD": 3098,
+    "USATECHIDXUSD": 2327,
+    "DEUIDXEUR": 2164,
+    "FRAIDXEUR": 1925
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3399,
+   "R": 919.1782,
+   "mean": 0.2704,
+   "dd": 24.8848,
+   "rdd": 36.937,
+   "t": 8.874,
+   "pos": 1307,
+   "per_sym_n": {
+    "USA500IDXUSD": 1105,
+    "USATECHIDXUSD": 803,
+    "DEUIDXEUR": 795,
+    "FRAIDXEUR": 696
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5254,
+   "R": 1257.9766,
+   "mean": 0.2394,
+   "dd": 34.5923,
+   "rdd": 36.366,
+   "t": 8.603,
+   "pos": 1743,
+   "per_sym_n": {
+    "USA500IDXUSD": 1717,
+    "USATECHIDXUSD": 1270,
+    "DEUIDXEUR": 1208,
+    "FRAIDXEUR": 1059
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6691,
+   "R": 1774.1542,
+   "mean": 0.2652,
+   "dd": 48.8079,
+   "rdd": 36.35,
+   "t": 9.1,
+   "pos": 1867,
+   "per_sym_n": {
+    "USA500IDXUSD": 2199,
+    "USATECHIDXUSD": 1593,
+    "DEUIDXEUR": 1551,
+    "FRAIDXEUR": 1348
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 6606,
+   "R": 1627.6678,
+   "mean": 0.2464,
+   "dd": 44.8299,
+   "rdd": 36.308,
+   "t": 8.932,
+   "pos": 2033,
+   "per_sym_n": {
+    "USA500IDXUSD": 2204,
+    "USATECHIDXUSD": 1628,
+    "DEUIDXEUR": 1489,
+    "FRAIDXEUR": 1285
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 5843,
+   "R": 1006.3706,
+   "mean": 0.1722,
+   "dd": 27.7755,
+   "rdd": 36.232,
+   "t": 9.077,
+   "pos": 2569,
+   "per_sym_n": {
+    "USA500IDXUSD": 1945,
+    "USATECHIDXUSD": 1413,
+    "DEUIDXEUR": 1314,
+    "FRAIDXEUR": 1171
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 7297,
+   "R": 1720.7087,
+   "mean": 0.2358,
+   "dd": 47.7426,
+   "rdd": 36.041,
+   "t": 9.069,
+   "pos": 2260,
+   "per_sym_n": {
+    "USA500IDXUSD": 2430,
+    "USATECHIDXUSD": 1788,
+    "DEUIDXEUR": 1645,
+    "FRAIDXEUR": 1434
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5731,
+   "R": 1337.566,
+   "mean": 0.2334,
+   "dd": 37.1335,
+   "rdd": 36.02,
+   "t": 8.823,
+   "pos": 1923,
+   "per_sym_n": {
+    "USA500IDXUSD": 1875,
+    "USATECHIDXUSD": 1355,
+    "DEUIDXEUR": 1330,
+    "FRAIDXEUR": 1171
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5360,
+   "R": 1042.4124,
+   "mean": 0.1945,
+   "dd": 29.0513,
+   "rdd": 35.882,
+   "t": 9.289,
+   "pos": 2232,
+   "per_sym_n": {
+    "USA500IDXUSD": 1759,
+    "USATECHIDXUSD": 1265,
+    "DEUIDXEUR": 1233,
+    "FRAIDXEUR": 1103
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3517,
+   "R": 787.4603,
+   "mean": 0.2239,
+   "dd": 21.9657,
+   "rdd": 35.85,
+   "t": 8.578,
+   "pos": 1467,
+   "per_sym_n": {
+    "USA500IDXUSD": 1153,
+    "USATECHIDXUSD": 834,
+    "DEUIDXEUR": 816,
+    "FRAIDXEUR": 714
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6151,
+   "R": 1148.6082,
+   "mean": 0.1867,
+   "dd": 32.1426,
+   "rdd": 35.735,
+   "t": 8.364,
+   "pos": 2200,
+   "per_sym_n": {
+    "USA500IDXUSD": 2048,
+    "USATECHIDXUSD": 1514,
+    "DEUIDXEUR": 1359,
+    "FRAIDXEUR": 1230
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7073,
+   "R": 1617.7444,
+   "mean": 0.2287,
+   "dd": 45.5457,
+   "rdd": 35.519,
+   "t": 9.193,
+   "pos": 2134,
+   "per_sym_n": {
+    "USA500IDXUSD": 2394,
+    "USATECHIDXUSD": 1733,
+    "DEUIDXEUR": 1556,
+    "FRAIDXEUR": 1390
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 8266,
+   "R": 1619.5991,
+   "mean": 0.1959,
+   "dd": 45.625,
+   "rdd": 35.498,
+   "t": 8.641,
+   "pos": 2456,
+   "per_sym_n": {
+    "USA500IDXUSD": 2712,
+    "USATECHIDXUSD": 1985,
+    "DEUIDXEUR": 1887,
+    "FRAIDXEUR": 1682
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 7557,
+   "R": 1217.6719,
+   "mean": 0.1611,
+   "dd": 34.3374,
+   "rdd": 35.462,
+   "t": 7.726,
+   "pos": 2721,
+   "per_sym_n": {
+    "USA500IDXUSD": 2483,
+    "USATECHIDXUSD": 1849,
+    "DEUIDXEUR": 1712,
+    "FRAIDXEUR": 1513
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3834,
+   "R": 823.4464,
+   "mean": 0.2148,
+   "dd": 23.2391,
+   "rdd": 35.434,
+   "t": 8.616,
+   "pos": 1596,
+   "per_sym_n": {
+    "USA500IDXUSD": 1261,
+    "USATECHIDXUSD": 890,
+    "DEUIDXEUR": 891,
+    "FRAIDXEUR": 792
+   },
+   "cfg_n_fwd": 25214,
+   "fwd12": 1.7741
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 6461,
+   "R": 1229.5455,
+   "mean": 0.1903,
+   "dd": 34.7595,
+   "rdd": 35.373,
+   "t": 8.305,
+   "pos": 2343,
+   "per_sym_n": {
+    "USA500IDXUSD": 2171,
+    "USATECHIDXUSD": 1603,
+    "DEUIDXEUR": 1415,
+    "FRAIDXEUR": 1272
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 4094,
+   "R": 971.265,
+   "mean": 0.2372,
+   "dd": 27.4913,
+   "rdd": 35.33,
+   "t": 8.581,
+   "pos": 1555,
+   "per_sym_n": {
+    "USA500IDXUSD": 1353,
+    "USATECHIDXUSD": 980,
+    "DEUIDXEUR": 944,
+    "FRAIDXEUR": 817
+   },
+   "cfg_n_fwd": 19298,
+   "fwd12": 0.2417
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6095,
+   "R": 1691.0421,
+   "mean": 0.2774,
+   "dd": 48.2142,
+   "rdd": 35.074,
+   "t": 9.011,
+   "pos": 1687,
+   "per_sym_n": {
+    "USA500IDXUSD": 2001,
+    "USATECHIDXUSD": 1473,
+    "DEUIDXEUR": 1408,
+    "FRAIDXEUR": 1213
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 5252,
+   "R": 1006.6409,
+   "mean": 0.1917,
+   "dd": 28.7707,
+   "rdd": 34.988,
+   "t": 8.651,
+   "pos": 2182,
+   "per_sym_n": {
+    "USA500IDXUSD": 1732,
+    "USATECHIDXUSD": 1301,
+    "DEUIDXEUR": 1184,
+    "FRAIDXEUR": 1035
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 4.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 9870,
+   "R": 1453.8895,
+   "mean": 0.1473,
+   "dd": 42.7521,
+   "rdd": 34.007,
+   "t": 8.638,
+   "pos": 3439,
+   "per_sym_n": {
+    "USA500IDXUSD": 3271,
+    "USATECHIDXUSD": 2384,
+    "DEUIDXEUR": 2211,
+    "FRAIDXEUR": 2004
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 7455,
+   "R": 1570.8046,
+   "mean": 0.2107,
+   "dd": 46.3326,
+   "rdd": 33.903,
+   "t": 9.072,
+   "pos": 2403,
+   "per_sym_n": {
+    "USA500IDXUSD": 2535,
+    "USATECHIDXUSD": 1850,
+    "DEUIDXEUR": 1627,
+    "FRAIDXEUR": 1443
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 4,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4773,
+   "R": 1111.5477,
+   "mean": 0.2329,
+   "dd": 33.112,
+   "rdd": 33.569,
+   "t": 7.306,
+   "pos": 1497,
+   "per_sym_n": {
+    "USA500IDXUSD": 1414,
+    "USATECHIDXUSD": 1296,
+    "DEUIDXEUR": 1108,
+    "FRAIDXEUR": 955
+   },
+   "cfg_n_fwd": 8262,
+   "fwd12": 0.2229
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 5748,
+   "R": 1176.4826,
+   "mean": 0.2047,
+   "dd": 35.0811,
+   "rdd": 33.536,
+   "t": 8.32,
+   "pos": 2107,
+   "per_sym_n": {
+    "USA500IDXUSD": 1906,
+    "USATECHIDXUSD": 1424,
+    "DEUIDXEUR": 1292,
+    "FRAIDXEUR": 1126
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 14,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 2032,
+   "R": 488.0954,
+   "mean": 0.2402,
+   "dd": 14.5546,
+   "rdd": 33.535,
+   "t": 6.947,
+   "pos": 948,
+   "per_sym_n": {
+    "USA500IDXUSD": 519,
+    "USATECHIDXUSD": 363,
+    "DEUIDXEUR": 603,
+    "FRAIDXEUR": 547
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4092,
+   "R": 860.0825,
+   "mean": 0.2102,
+   "dd": 25.7789,
+   "rdd": 33.364,
+   "t": 8.305,
+   "pos": 1710,
+   "per_sym_n": {
+    "USA500IDXUSD": 1357,
+    "USATECHIDXUSD": 973,
+    "DEUIDXEUR": 929,
+    "FRAIDXEUR": 833
+   },
+   "cfg_n_fwd": 25214,
+   "fwd12": 1.7741
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 7343,
+   "R": 1747.1245,
+   "mean": 0.2379,
+   "dd": 52.3943,
+   "rdd": 33.346,
+   "t": 9.17,
+   "pos": 2247,
+   "per_sym_n": {
+    "USA500IDXUSD": 2490,
+    "USATECHIDXUSD": 1820,
+    "DEUIDXEUR": 1606,
+    "FRAIDXEUR": 1427
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3698,
+   "R": 948.7348,
+   "mean": 0.2566,
+   "dd": 28.6201,
+   "rdd": 33.149,
+   "t": 8.842,
+   "pos": 1422,
+   "per_sym_n": {
+    "USA500IDXUSD": 1203,
+    "USATECHIDXUSD": 857,
+    "DEUIDXEUR": 868,
+    "FRAIDXEUR": 770
+   },
+   "cfg_n_fwd": 25214,
+   "fwd12": 1.7741
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 22,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 9380,
+   "R": 1692.4075,
+   "mean": 0.1804,
+   "dd": 51.0834,
+   "rdd": 33.13,
+   "t": 8.505,
+   "pos": 2750,
+   "per_sym_n": {
+    "USA500IDXUSD": 3082,
+    "USATECHIDXUSD": 2302,
+    "DEUIDXEUR": 2078,
+    "FRAIDXEUR": 1918
+   },
+   "cfg_n_fwd": 37037,
+   "fwd12": 0.2024
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 7433,
+   "R": 1601.7912,
+   "mean": 0.2155,
+   "dd": 48.4373,
+   "rdd": 33.069,
+   "t": 9.269,
+   "pos": 2433,
+   "per_sym_n": {
+    "USA500IDXUSD": 2485,
+    "USATECHIDXUSD": 1811,
+    "DEUIDXEUR": 1674,
+    "FRAIDXEUR": 1463
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 8820,
+   "R": 1533.9453,
+   "mean": 0.1739,
+   "dd": 46.5744,
+   "rdd": 32.935,
+   "t": 8.296,
+   "pos": 2794,
+   "per_sym_n": {
+    "USA500IDXUSD": 2917,
+    "USATECHIDXUSD": 2158,
+    "DEUIDXEUR": 1988,
+    "FRAIDXEUR": 1757
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 4,
+   "rsi": 40,
+   "bbw": 22,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 4290,
+   "R": 1140.6739,
+   "mean": 0.2659,
+   "dd": 34.7214,
+   "rdd": 32.852,
+   "t": 7.193,
+   "pos": 1179,
+   "per_sym_n": {
+    "USA500IDXUSD": 1293,
+    "USATECHIDXUSD": 1170,
+    "DEUIDXEUR": 985,
+    "FRAIDXEUR": 842
+   },
+   "cfg_n_fwd": 6499,
+   "fwd12": 0.222
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4156,
+   "R": 768.7671,
+   "mean": 0.185,
+   "dd": 23.4576,
+   "rdd": 32.773,
+   "t": 8.159,
+   "pos": 1816,
+   "per_sym_n": {
+    "USA500IDXUSD": 1384,
+    "USATECHIDXUSD": 985,
+    "DEUIDXEUR": 944,
+    "FRAIDXEUR": 843
+   },
+   "cfg_n_fwd": 25214,
+   "fwd12": 1.7741
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7361,
+   "R": 1411.8246,
+   "mean": 0.1918,
+   "dd": 43.3542,
+   "rdd": 32.565,
+   "t": 8.402,
+   "pos": 2414,
+   "per_sym_n": {
+    "USA500IDXUSD": 2347,
+    "USATECHIDXUSD": 1757,
+    "DEUIDXEUR": 1713,
+    "FRAIDXEUR": 1544
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 8689,
+   "R": 1741.6285,
+   "mean": 0.2004,
+   "dd": 53.6046,
+   "rdd": 32.49,
+   "t": 8.571,
+   "pos": 2622,
+   "per_sym_n": {
+    "USA500IDXUSD": 2863,
+    "USATECHIDXUSD": 2133,
+    "DEUIDXEUR": 1963,
+    "FRAIDXEUR": 1730
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3737,
+   "R": 1066.3144,
+   "mean": 0.2853,
+   "dd": 33.0281,
+   "rdd": 32.285,
+   "t": 8.489,
+   "pos": 1255,
+   "per_sym_n": {
+    "USA500IDXUSD": 1210,
+    "USATECHIDXUSD": 890,
+    "DEUIDXEUR": 872,
+    "FRAIDXEUR": 765
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6967,
+   "R": 1630.3633,
+   "mean": 0.234,
+   "dd": 51.3775,
+   "rdd": 31.733,
+   "t": 9.334,
+   "pos": 2143,
+   "per_sym_n": {
+    "USA500IDXUSD": 2313,
+    "USATECHIDXUSD": 1660,
+    "DEUIDXEUR": 1599,
+    "FRAIDXEUR": 1395
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6827,
+   "R": 1331.6833,
+   "mean": 0.1951,
+   "dd": 42.3532,
+   "rdd": 31.442,
+   "t": 8.181,
+   "pos": 2223,
+   "per_sym_n": {
+    "USA500IDXUSD": 2197,
+    "USATECHIDXUSD": 1633,
+    "DEUIDXEUR": 1584,
+    "FRAIDXEUR": 1413
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 4214,
+   "R": 944.5763,
+   "mean": 0.2242,
+   "dd": 30.1944,
+   "rdd": 31.283,
+   "t": 8.174,
+   "pos": 1540,
+   "per_sym_n": {
+    "USA500IDXUSD": 1396,
+    "USATECHIDXUSD": 989,
+    "DEUIDXEUR": 963,
+    "FRAIDXEUR": 866
+   },
+   "cfg_n_fwd": 25214,
+   "fwd12": 1.7741
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 4747,
+   "R": 1037.1398,
+   "mean": 0.2185,
+   "dd": 33.326,
+   "rdd": 31.121,
+   "t": 8.626,
+   "pos": 1790,
+   "per_sym_n": {
+    "USA500IDXUSD": 1537,
+    "USATECHIDXUSD": 1141,
+    "DEUIDXEUR": 1101,
+    "FRAIDXEUR": 968
+   },
+   "cfg_n_fwd": 28755,
+   "fwd12": 0.7147
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 3769,
+   "R": 742.3385,
+   "mean": 0.197,
+   "dd": 23.8767,
+   "rdd": 31.09,
+   "t": 8.226,
+   "pos": 1649,
+   "per_sym_n": {
+    "USA500IDXUSD": 1253,
+    "USATECHIDXUSD": 907,
+    "DEUIDXEUR": 857,
+    "FRAIDXEUR": 752
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4096,
+   "R": 882.3403,
+   "mean": 0.2154,
+   "dd": 28.632,
+   "rdd": 30.817,
+   "t": 8.056,
+   "pos": 1591,
+   "per_sym_n": {
+    "USA500IDXUSD": 1359,
+    "USATECHIDXUSD": 991,
+    "DEUIDXEUR": 929,
+    "FRAIDXEUR": 817
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5942,
+   "R": 1225.9636,
+   "mean": 0.2063,
+   "dd": 39.8107,
+   "rdd": 30.795,
+   "t": 9.016,
+   "pos": 2181,
+   "per_sym_n": {
+    "USA500IDXUSD": 1958,
+    "USATECHIDXUSD": 1415,
+    "DEUIDXEUR": 1362,
+    "FRAIDXEUR": 1207
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3565,
+   "R": 1148.1985,
+   "mean": 0.3221,
+   "dd": 37.4645,
+   "rdd": 30.648,
+   "t": 7.777,
+   "pos": 1005,
+   "per_sym_n": {
+    "USA500IDXUSD": 1169,
+    "USATECHIDXUSD": 846,
+    "DEUIDXEUR": 839,
+    "FRAIDXEUR": 711
+   },
+   "cfg_n_fwd": 12637,
+   "fwd12": 0.2326
+  },
+  {
+   "v": 4,
+   "rsi": 40,
+   "bbw": 22,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4441,
+   "R": 1134.5369,
+   "mean": 0.2555,
+   "dd": 37.0325,
+   "rdd": 30.636,
+   "t": 7.532,
+   "pos": 1396,
+   "per_sym_n": {
+    "USA500IDXUSD": 1334,
+    "USATECHIDXUSD": 1223,
+    "DEUIDXEUR": 1017,
+    "FRAIDXEUR": 867
+   },
+   "cfg_n_fwd": 6499,
+   "fwd12": 0.222
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7078,
+   "R": 1154.417,
+   "mean": 0.1631,
+   "dd": 37.8909,
+   "rdd": 30.467,
+   "t": 7.899,
+   "pos": 2505,
+   "per_sym_n": {
+    "USA500IDXUSD": 2299,
+    "USATECHIDXUSD": 1703,
+    "DEUIDXEUR": 1621,
+    "FRAIDXEUR": 1455
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 22,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 9806,
+   "R": 1880.904,
+   "mean": 0.1918,
+   "dd": 61.7465,
+   "rdd": 30.462,
+   "t": 8.741,
+   "pos": 2957,
+   "per_sym_n": {
+    "USA500IDXUSD": 3224,
+    "USATECHIDXUSD": 2441,
+    "DEUIDXEUR": 2156,
+    "FRAIDXEUR": 1985
+   },
+   "cfg_n_fwd": 37037,
+   "fwd12": 0.2024
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 6421,
+   "R": 1191.2818,
+   "mean": 0.1855,
+   "dd": 39.1078,
+   "rdd": 30.461,
+   "t": 8.869,
+   "pos": 2499,
+   "per_sym_n": {
+    "USA500IDXUSD": 2147,
+    "USATECHIDXUSD": 1555,
+    "DEUIDXEUR": 1445,
+    "FRAIDXEUR": 1274
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 4292,
+   "R": 1311.6994,
+   "mean": 0.3056,
+   "dd": 43.1724,
+   "rdd": 30.383,
+   "t": 8.166,
+   "pos": 1194,
+   "per_sym_n": {
+    "USA500IDXUSD": 1400,
+    "USATECHIDXUSD": 1023,
+    "DEUIDXEUR": 1002,
+    "FRAIDXEUR": 867
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462
+  }
+ ],
+ "detailed": [
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 6822,
+   "R": 1878.1682,
+   "mean": 0.2753,
+   "dd": 42.8613,
+   "rdd": 43.82,
+   "t": 9.49,
+   "pos": 1879,
+   "per_sym_n": {
+    "USA500IDXUSD": 2278,
+    "USATECHIDXUSD": 1662,
+    "DEUIDXEUR": 1519,
+    "FRAIDXEUR": 1363
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204,
+   "pooled_check": {
+    "n": 6822,
+    "R": 1878.1682,
+    "mean": 0.2753,
+    "dd": 42.8613,
+    "rdd": 43.82,
+    "t": 9.49,
+    "pos": 1879
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1451,
+     "R": 495.521,
+     "mean": 0.3415
+    },
+    "2014": {
+     "n": 2567,
+     "R": 918.526,
+     "mean": 0.3578
+    },
+    "2015": {
+     "n": 658,
+     "R": 143.438,
+     "mean": 0.218
+    },
+    "2016": {
+     "n": 659,
+     "R": 29.502,
+     "mean": 0.0448
+    },
+    "2017": {
+     "n": 1487,
+     "R": 291.182,
+     "mean": 0.1958
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 2278,
+     "R": 483.2558,
+     "mean": 0.2121,
+     "dd": 42.8613,
+     "rdd": 11.275,
+     "t": 4.296,
+     "pos": 573,
+     "per_year": {
+      "2013": {
+       "n": 467,
+       "R": 204.274,
+       "mean": 0.4374
+      },
+      "2014": {
+       "n": 715,
+       "R": 166.495,
+       "mean": 0.2329
+      },
+      "2015": {
+       "n": 284,
+       "R": 56.821,
+       "mean": 0.2001
+      },
+      "2016": {
+       "n": 265,
+       "R": -16.448,
+       "mean": -0.0621
+      },
+      "2017": {
+       "n": 547,
+       "R": 72.114,
+       "mean": 0.1318
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1662,
+     "R": 459.1663,
+     "mean": 0.2763,
+     "dd": 31.4771,
+     "rdd": 14.587,
+     "t": 4.664,
+     "pos": 428,
+     "per_year": {
+      "2013": {
+       "n": 357,
+       "R": 107.539,
+       "mean": 0.3012
+      },
+      "2014": {
+       "n": 580,
+       "R": 213.611,
+       "mean": 0.3683
+      },
+      "2015": {
+       "n": 201,
+       "R": -6.555,
+       "mean": -0.0326
+      },
+      "2016": {
+       "n": 198,
+       "R": 32.224,
+       "mean": 0.1627
+      },
+      "2017": {
+       "n": 326,
+       "R": 112.348,
+       "mean": 0.3446
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1519,
+     "R": 451.0845,
+     "mean": 0.297,
+     "dd": 34.7899,
+     "rdd": 12.966,
+     "t": 4.788,
+     "pos": 456,
+     "per_year": {
+      "2013": {
+       "n": 362,
+       "R": 83.449,
+       "mean": 0.2305
+      },
+      "2014": {
+       "n": 632,
+       "R": 289.245,
+       "mean": 0.4577
+      },
+      "2015": {
+       "n": 87,
+       "R": 21.614,
+       "mean": 0.2484
+      },
+      "2016": {
+       "n": 103,
+       "R": 11.022,
+       "mean": 0.107
+      },
+      "2017": {
+       "n": 335,
+       "R": 45.754,
+       "mean": 0.1366
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1363,
+     "R": 484.6614,
+     "mean": 0.3556,
+     "dd": 29.0421,
+     "rdd": 16.688,
+     "t": 5.438,
+     "pos": 422,
+     "per_year": {
+      "2013": {
+       "n": 265,
+       "R": 100.259,
+       "mean": 0.3783
+      },
+      "2014": {
+       "n": 640,
+       "R": 249.174,
+       "mean": 0.3893
+      },
+      "2015": {
+       "n": 86,
+       "R": 71.558,
+       "mean": 0.8321
+      },
+      "2016": {
+       "n": 93,
+       "R": 2.704,
+       "mean": 0.0291
+      },
+      "2017": {
+       "n": 279,
+       "R": 60.966,
+       "mean": 0.2185
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 4049,
+     "R": 5.7717,
+     "mean": 0.0014,
+     "dd": 106.6168,
+     "rdd": 0.054,
+     "t": 0.045,
+     "pos": 1014,
+     "per_year": {
+      "2013": {
+       "n": 575,
+       "R": -16.661,
+       "mean": -0.029
+      },
+      "2014": {
+       "n": 864,
+       "R": 26.579,
+       "mean": 0.0308
+      },
+      "2015": {
+       "n": 901,
+       "R": -6.128,
+       "mean": -0.0068
+      },
+      "2016": {
+       "n": 659,
+       "R": 5.491,
+       "mean": 0.0083
+      },
+      "2017": {
+       "n": 1050,
+       "R": -3.509,
+       "mean": -0.0033
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 9030,
+   "R": 1719.9754,
+   "mean": 0.1905,
+   "dd": 39.6812,
+   "rdd": 43.345,
+   "t": 8.804,
+   "pos": 2694,
+   "per_sym_n": {
+    "USA500IDXUSD": 2928,
+    "USATECHIDXUSD": 2155,
+    "DEUIDXEUR": 2073,
+    "FRAIDXEUR": 1874
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921,
+   "pooled_check": {
+    "n": 9030,
+    "R": 1719.9754,
+    "mean": 0.1905,
+    "dd": 39.6812,
+    "rdd": 43.345,
+    "t": 8.804,
+    "pos": 2694
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1906,
+     "R": 510.993,
+     "mean": 0.2681
+    },
+    "2014": {
+     "n": 3321,
+     "R": 802.64,
+     "mean": 0.2417
+    },
+    "2015": {
+     "n": 940,
+     "R": 110.162,
+     "mean": 0.1172
+    },
+    "2016": {
+     "n": 955,
+     "R": 89.109,
+     "mean": 0.0933
+    },
+    "2017": {
+     "n": 1908,
+     "R": 207.072,
+     "mean": 0.1085
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 2928,
+     "R": 469.8121,
+     "mean": 0.1605,
+     "dd": 39.6812,
+     "rdd": 11.84,
+     "t": 4.274,
+     "pos": 818,
+     "per_year": {
+      "2013": {
+       "n": 607,
+       "R": 201.071,
+       "mean": 0.3313
+      },
+      "2014": {
+       "n": 909,
+       "R": 167.749,
+       "mean": 0.1845
+      },
+      "2015": {
+       "n": 384,
+       "R": 39.354,
+       "mean": 0.1025
+      },
+      "2016": {
+       "n": 373,
+       "R": 14.503,
+       "mean": 0.0389
+      },
+      "2017": {
+       "n": 655,
+       "R": 47.136,
+       "mean": 0.072
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 2155,
+     "R": 529.736,
+     "mean": 0.2458,
+     "dd": 27.0102,
+     "rdd": 19.612,
+     "t": 5.458,
+     "pos": 636,
+     "per_year": {
+      "2013": {
+       "n": 462,
+       "R": 148.383,
+       "mean": 0.3212
+      },
+      "2014": {
+       "n": 730,
+       "R": 209.169,
+       "mean": 0.2865
+      },
+      "2015": {
+       "n": 287,
+       "R": 7.397,
+       "mean": 0.0258
+      },
+      "2016": {
+       "n": 269,
+       "R": 47.626,
+       "mean": 0.177
+      },
+      "2017": {
+       "n": 407,
+       "R": 117.162,
+       "mean": 0.2879
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 2073,
+     "R": 334.9381,
+     "mean": 0.1616,
+     "dd": 35.9609,
+     "rdd": 9.314,
+     "t": 3.567,
+     "pos": 640,
+     "per_year": {
+      "2013": {
+       "n": 482,
+       "R": 71.984,
+       "mean": 0.1493
+      },
+      "2014": {
+       "n": 840,
+       "R": 223.725,
+       "mean": 0.2663
+      },
+      "2015": {
+       "n": 129,
+       "R": 24.959,
+       "mean": 0.1935
+      },
+      "2016": {
+       "n": 172,
+       "R": 20.893,
+       "mean": 0.1215
+      },
+      "2017": {
+       "n": 450,
+       "R": -6.623,
+       "mean": -0.0147
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1874,
+     "R": 385.4892,
+     "mean": 0.2057,
+     "dd": 39.42,
+     "rdd": 9.779,
+     "t": 4.351,
+     "pos": 600,
+     "per_year": {
+      "2013": {
+       "n": 355,
+       "R": 89.555,
+       "mean": 0.2523
+      },
+      "2014": {
+       "n": 842,
+       "R": 201.997,
+       "mean": 0.2399
+      },
+      "2015": {
+       "n": 140,
+       "R": 38.451,
+       "mean": 0.2747
+      },
+      "2016": {
+       "n": 141,
+       "R": 6.088,
+       "mean": 0.0432
+      },
+      "2017": {
+       "n": 396,
+       "R": 49.398,
+       "mean": 0.1247
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 5346,
+     "R": 44.0554,
+     "mean": 0.0082,
+     "dd": 165.8864,
+     "rdd": 0.266,
+     "t": 0.335,
+     "pos": 1482,
+     "per_year": {
+      "2013": {
+       "n": 775,
+       "R": -0.234,
+       "mean": -0.0003
+      },
+      "2014": {
+       "n": 1135,
+       "R": 54.452,
+       "mean": 0.048
+      },
+      "2015": {
+       "n": 1212,
+       "R": 4.802,
+       "mean": 0.004
+      },
+      "2016": {
+       "n": 908,
+       "R": 14.395,
+       "mean": 0.0159
+      },
+      "2017": {
+       "n": 1316,
+       "R": -29.36,
+       "mean": -0.0223
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7961,
+   "R": 1839.6057,
+   "mean": 0.2311,
+   "dd": 43.2502,
+   "rdd": 42.534,
+   "t": 8.785,
+   "pos": 2159,
+   "per_sym_n": {
+    "USA500IDXUSD": 2583,
+    "USATECHIDXUSD": 1906,
+    "DEUIDXEUR": 1841,
+    "FRAIDXEUR": 1631
+   },
+   "cfg_n_fwd": 39251,
+   "fwd12": 0.5667,
+   "pooled_check": {
+    "n": 7961,
+    "R": 1839.6057,
+    "mean": 0.2311,
+    "dd": 43.2502,
+    "rdd": 42.534,
+    "t": 8.785,
+    "pos": 2159
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1678,
+     "R": 507.868,
+     "mean": 0.3027
+    },
+    "2014": {
+     "n": 2909,
+     "R": 894.96,
+     "mean": 0.3077
+    },
+    "2015": {
+     "n": 818,
+     "R": 111.535,
+     "mean": 0.1364
+    },
+    "2016": {
+     "n": 837,
+     "R": 55.465,
+     "mean": 0.0663
+    },
+    "2017": {
+     "n": 1719,
+     "R": 269.779,
+     "mean": 0.1569
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 2583,
+     "R": 403.576,
+     "mean": 0.1562,
+     "dd": 43.2502,
+     "rdd": 9.331,
+     "t": 3.469,
+     "pos": 637,
+     "per_year": {
+      "2013": {
+       "n": 523,
+       "R": 188.925,
+       "mean": 0.3612
+      },
+      "2014": {
+       "n": 803,
+       "R": 152.315,
+       "mean": 0.1897
+      },
+      "2015": {
+       "n": 337,
+       "R": 20.36,
+       "mean": 0.0604
+      },
+      "2016": {
+       "n": 316,
+       "R": -14.684,
+       "mean": -0.0465
+      },
+      "2017": {
+       "n": 604,
+       "R": 56.66,
+       "mean": 0.0938
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1906,
+     "R": 500.3773,
+     "mean": 0.2625,
+     "dd": 28.2801,
+     "rdd": 17.694,
+     "t": 4.79,
+     "pos": 491,
+     "per_year": {
+      "2013": {
+       "n": 397,
+       "R": 136.958,
+       "mean": 0.345
+      },
+      "2014": {
+       "n": 644,
+       "R": 231.208,
+       "mean": 0.359
+      },
+      "2015": {
+       "n": 251,
+       "R": 4.66,
+       "mean": 0.0186
+      },
+      "2016": {
+       "n": 240,
+       "R": 35.111,
+       "mean": 0.1463
+      },
+      "2017": {
+       "n": 374,
+       "R": 92.44,
+       "mean": 0.2472
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1841,
+     "R": 477.2276,
+     "mean": 0.2592,
+     "dd": 31.5114,
+     "rdd": 15.145,
+     "t": 4.701,
+     "pos": 541,
+     "per_year": {
+      "2013": {
+       "n": 442,
+       "R": 77.748,
+       "mean": 0.1759
+      },
+      "2014": {
+       "n": 735,
+       "R": 266.926,
+       "mean": 0.3632
+      },
+      "2015": {
+       "n": 111,
+       "R": 34.718,
+       "mean": 0.3128
+      },
+      "2016": {
+       "n": 153,
+       "R": 30.646,
+       "mean": 0.2003
+      },
+      "2017": {
+       "n": 400,
+       "R": 67.191,
+       "mean": 0.168
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1631,
+     "R": 458.4248,
+     "mean": 0.2811,
+     "dd": 40.5478,
+     "rdd": 11.306,
+     "t": 4.808,
+     "pos": 490,
+     "per_year": {
+      "2013": {
+       "n": 316,
+       "R": 104.237,
+       "mean": 0.3299
+      },
+      "2014": {
+       "n": 727,
+       "R": 244.511,
+       "mean": 0.3363
+      },
+      "2015": {
+       "n": 119,
+       "R": 51.796,
+       "mean": 0.4353
+      },
+      "2016": {
+       "n": 128,
+       "R": 4.392,
+       "mean": 0.0343
+      },
+      "2017": {
+       "n": 341,
+       "R": 53.488,
+       "mean": 0.1569
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 4807,
+     "R": -30.1582,
+     "mean": -0.0063,
+     "dd": 159.0834,
+     "rdd": -0.19,
+     "t": -0.218,
+     "pos": 1206,
+     "per_year": {
+      "2013": {
+       "n": 691,
+       "R": -7.137,
+       "mean": -0.0103
+      },
+      "2014": {
+       "n": 1010,
+       "R": 33.991,
+       "mean": 0.0337
+      },
+      "2015": {
+       "n": 1098,
+       "R": -15.677,
+       "mean": -0.0143
+      },
+      "2016": {
+       "n": 798,
+       "R": -19.007,
+       "mean": -0.0238
+      },
+      "2017": {
+       "n": 1210,
+       "R": -22.328,
+       "mean": -0.0185
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 8662,
+   "R": 1963.9963,
+   "mean": 0.2267,
+   "dd": 46.8442,
+   "rdd": 41.926,
+   "t": 9.028,
+   "pos": 2371,
+   "per_sym_n": {
+    "USA500IDXUSD": 2777,
+    "USATECHIDXUSD": 2062,
+    "DEUIDXEUR": 2018,
+    "FRAIDXEUR": 1805
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921,
+   "pooled_check": {
+    "n": 8662,
+    "R": 1963.9963,
+    "mean": 0.2267,
+    "dd": 46.8442,
+    "rdd": 41.926,
+    "t": 9.028,
+    "pos": 2371
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1804,
+     "R": 540.054,
+     "mean": 0.2994
+    },
+    "2014": {
+     "n": 3147,
+     "R": 899.695,
+     "mean": 0.2859
+    },
+    "2015": {
+     "n": 918,
+     "R": 115.021,
+     "mean": 0.1253
+    },
+    "2016": {
+     "n": 933,
+     "R": 136.757,
+     "mean": 0.1466
+    },
+    "2017": {
+     "n": 1860,
+     "R": 272.47,
+     "mean": 0.1465
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 2777,
+     "R": 472.5606,
+     "mean": 0.1702,
+     "dd": 43.8391,
+     "rdd": 10.779,
+     "t": 3.913,
+     "pos": 697,
+     "per_year": {
+      "2013": {
+       "n": 559,
+       "R": 200.891,
+       "mean": 0.3594
+      },
+      "2014": {
+       "n": 858,
+       "R": 180.493,
+       "mean": 0.2104
+      },
+      "2015": {
+       "n": 370,
+       "R": 6.151,
+       "mean": 0.0166
+      },
+      "2016": {
+       "n": 357,
+       "R": 17.992,
+       "mean": 0.0504
+      },
+      "2017": {
+       "n": 633,
+       "R": 67.034,
+       "mean": 0.1059
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 2062,
+     "R": 544.1822,
+     "mean": 0.2639,
+     "dd": 29.5361,
+     "rdd": 18.424,
+     "t": 5.012,
+     "pos": 537,
+     "per_year": {
+      "2013": {
+       "n": 433,
+       "R": 122.231,
+       "mean": 0.2823
+      },
+      "2014": {
+       "n": 690,
+       "R": 232.169,
+       "mean": 0.3365
+      },
+      "2015": {
+       "n": 280,
+       "R": 20.381,
+       "mean": 0.0728
+      },
+      "2016": {
+       "n": 263,
+       "R": 56.149,
+       "mean": 0.2135
+      },
+      "2017": {
+       "n": 396,
+       "R": 113.252,
+       "mean": 0.286
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 2018,
+     "R": 490.8573,
+     "mean": 0.2432,
+     "dd": 32.2942,
+     "rdd": 15.2,
+     "t": 4.641,
+     "pos": 595,
+     "per_year": {
+      "2013": {
+       "n": 472,
+       "R": 98.963,
+       "mean": 0.2097
+      },
+      "2014": {
+       "n": 801,
+       "R": 269.309,
+       "mean": 0.3362
+      },
+      "2015": {
+       "n": 129,
+       "R": 36.923,
+       "mean": 0.2862
+      },
+      "2016": {
+       "n": 172,
+       "R": 44.56,
+       "mean": 0.2591
+      },
+      "2017": {
+       "n": 444,
+       "R": 41.103,
+       "mean": 0.0926
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1805,
+     "R": 456.3962,
+     "mean": 0.2529,
+     "dd": 46.8442,
+     "rdd": 9.743,
+     "t": 4.617,
+     "pos": 542,
+     "per_year": {
+      "2013": {
+       "n": 340,
+       "R": 117.969,
+       "mean": 0.347
+      },
+      "2014": {
+       "n": 798,
+       "R": 217.724,
+       "mean": 0.2728
+      },
+      "2015": {
+       "n": 139,
+       "R": 51.567,
+       "mean": 0.371
+      },
+      "2016": {
+       "n": 141,
+       "R": 18.056,
+       "mean": 0.1281
+      },
+      "2017": {
+       "n": 387,
+       "R": 51.081,
+       "mean": 0.132
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 5203,
+     "R": -25.8115,
+     "mean": -0.005,
+     "dd": 159.6811,
+     "rdd": -0.162,
+     "t": -0.18,
+     "pos": 1323,
+     "per_year": {
+      "2013": {
+       "n": 757,
+       "R": -23.618,
+       "mean": -0.0312
+      },
+      "2014": {
+       "n": 1103,
+       "R": 36.389,
+       "mean": 0.033
+      },
+      "2015": {
+       "n": 1186,
+       "R": 12.711,
+       "mean": 0.0107
+      },
+      "2016": {
+       "n": 884,
+       "R": -30.757,
+       "mean": -0.0348
+      },
+      "2017": {
+       "n": 1273,
+       "R": -20.537,
+       "mean": -0.0161
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5942,
+   "R": 1353.0008,
+   "mean": 0.2277,
+   "dd": 32.9764,
+   "rdd": 41.029,
+   "t": 8.791,
+   "pos": 1954,
+   "per_sym_n": {
+    "USA500IDXUSD": 1962,
+    "USATECHIDXUSD": 1447,
+    "DEUIDXEUR": 1327,
+    "FRAIDXEUR": 1206
+   },
+   "cfg_n_fwd": 26792,
+   "fwd12": 0.2204,
+   "pooled_check": {
+    "n": 5942,
+    "R": 1353.0008,
+    "mean": 0.2277,
+    "dd": 32.9764,
+    "rdd": 41.029,
+    "t": 8.791,
+    "pos": 1954
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1268,
+     "R": 360.012,
+     "mean": 0.2839
+    },
+    "2014": {
+     "n": 2218,
+     "R": 646.199,
+     "mean": 0.2913
+    },
+    "2015": {
+     "n": 584,
+     "R": 77.142,
+     "mean": 0.1321
+    },
+    "2016": {
+     "n": 596,
+     "R": 28.61,
+     "mean": 0.048
+    },
+    "2017": {
+     "n": 1276,
+     "R": 241.037,
+     "mean": 0.1889
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 1962,
+     "R": 358.0492,
+     "mean": 0.1825,
+     "dd": 32.9764,
+     "rdd": 10.858,
+     "t": 4.092,
+     "pos": 603,
+     "per_year": {
+      "2013": {
+       "n": 401,
+       "R": 135.39,
+       "mean": 0.3376
+      },
+      "2014": {
+       "n": 613,
+       "R": 149.435,
+       "mean": 0.2438
+      },
+      "2015": {
+       "n": 254,
+       "R": 13.031,
+       "mean": 0.0513
+      },
+      "2016": {
+       "n": 233,
+       "R": -3.206,
+       "mean": -0.0138
+      },
+      "2017": {
+       "n": 461,
+       "R": 63.398,
+       "mean": 0.1375
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1447,
+     "R": 308.9666,
+     "mean": 0.2135,
+     "dd": 29.6553,
+     "rdd": 10.419,
+     "t": 4.041,
+     "pos": 443,
+     "per_year": {
+      "2013": {
+       "n": 317,
+       "R": 76.125,
+       "mean": 0.2401
+      },
+      "2014": {
+       "n": 493,
+       "R": 137.006,
+       "mean": 0.2779
+      },
+      "2015": {
+       "n": 176,
+       "R": -1.058,
+       "mean": -0.006
+      },
+      "2016": {
+       "n": 184,
+       "R": 16.587,
+       "mean": 0.0901
+      },
+      "2017": {
+       "n": 277,
+       "R": 80.307,
+       "mean": 0.2899
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1327,
+     "R": 328.2973,
+     "mean": 0.2474,
+     "dd": 25.7494,
+     "rdd": 12.75,
+     "t": 4.47,
+     "pos": 473,
+     "per_year": {
+      "2013": {
+       "n": 316,
+       "R": 64.164,
+       "mean": 0.2031
+      },
+      "2014": {
+       "n": 544,
+       "R": 195.841,
+       "mean": 0.36
+      },
+      "2015": {
+       "n": 79,
+       "R": 18.561,
+       "mean": 0.235
+      },
+      "2016": {
+       "n": 96,
+       "R": 13.909,
+       "mean": 0.1449
+      },
+      "2017": {
+       "n": 292,
+       "R": 35.823,
+       "mean": 0.1227
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1206,
+     "R": 357.6877,
+     "mean": 0.2966,
+     "dd": 27.0195,
+     "rdd": 13.238,
+     "t": 5.166,
+     "pos": 435,
+     "per_year": {
+      "2013": {
+       "n": 234,
+       "R": 84.333,
+       "mean": 0.3604
+      },
+      "2014": {
+       "n": 568,
+       "R": 163.917,
+       "mean": 0.2886
+      },
+      "2015": {
+       "n": 75,
+       "R": 46.608,
+       "mean": 0.6214
+      },
+      "2016": {
+       "n": 83,
+       "R": 1.32,
+       "mean": 0.0159
+      },
+      "2017": {
+       "n": 246,
+       "R": 61.51,
+       "mean": 0.25
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 3487,
+     "R": -56.0817,
+     "mean": -0.0161,
+     "dd": 91.3575,
+     "rdd": -0.614,
+     "t": -0.557,
+     "pos": 1038,
+     "per_year": {
+      "2013": {
+       "n": 492,
+       "R": -24.276,
+       "mean": -0.0493
+      },
+      "2014": {
+       "n": 746,
+       "R": 11.37,
+       "mean": 0.0152
+      },
+      "2015": {
+       "n": 784,
+       "R": -16.657,
+       "mean": -0.0212
+      },
+      "2016": {
+       "n": 569,
+       "R": -9.1,
+       "mean": -0.016
+      },
+      "2017": {
+       "n": 896,
+       "R": -17.419,
+       "mean": -0.0194
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 22,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 9048,
+   "R": 2031.5704,
+   "mean": 0.2245,
+   "dd": 50.5788,
+   "rdd": 40.166,
+   "t": 9.121,
+   "pos": 2438,
+   "per_sym_n": {
+    "USA500IDXUSD": 2928,
+    "USATECHIDXUSD": 2217,
+    "DEUIDXEUR": 2023,
+    "FRAIDXEUR": 1880
+   },
+   "cfg_n_fwd": 37037,
+   "fwd12": 0.2024,
+   "pooled_check": {
+    "n": 9048,
+    "R": 2031.5704,
+    "mean": 0.2245,
+    "dd": 50.5788,
+    "rdd": 40.166,
+    "t": 9.121,
+    "pos": 2438
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1898,
+     "R": 531.961,
+     "mean": 0.2803
+    },
+    "2014": {
+     "n": 3206,
+     "R": 955.669,
+     "mean": 0.2981
+    },
+    "2015": {
+     "n": 962,
+     "R": 131.263,
+     "mean": 0.1364
+    },
+    "2016": {
+     "n": 1005,
+     "R": 70.723,
+     "mean": 0.0704
+    },
+    "2017": {
+     "n": 1977,
+     "R": 341.956,
+     "mean": 0.173
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 2928,
+     "R": 577.914,
+     "mean": 0.1974,
+     "dd": 50.5788,
+     "rdd": 11.426,
+     "t": 4.557,
+     "pos": 741,
+     "per_year": {
+      "2013": {
+       "n": 594,
+       "R": 200.491,
+       "mean": 0.3375
+      },
+      "2014": {
+       "n": 889,
+       "R": 225.943,
+       "mean": 0.2542
+      },
+      "2015": {
+       "n": 401,
+       "R": 43.93,
+       "mean": 0.1096
+      },
+      "2016": {
+       "n": 392,
+       "R": 16.906,
+       "mean": 0.0431
+      },
+      "2017": {
+       "n": 652,
+       "R": 90.644,
+       "mean": 0.139
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 2217,
+     "R": 435.1458,
+     "mean": 0.1963,
+     "dd": 49.9568,
+     "rdd": 8.71,
+     "t": 3.944,
+     "pos": 554,
+     "per_year": {
+      "2013": {
+       "n": 449,
+       "R": 126.809,
+       "mean": 0.2824
+      },
+      "2014": {
+       "n": 751,
+       "R": 191.923,
+       "mean": 0.2556
+      },
+      "2015": {
+       "n": 295,
+       "R": -23.134,
+       "mean": -0.0784
+      },
+      "2016": {
+       "n": 288,
+       "R": 17.296,
+       "mean": 0.0601
+      },
+      "2017": {
+       "n": 434,
+       "R": 122.251,
+       "mean": 0.2817
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 2023,
+     "R": 484.5339,
+     "mean": 0.2395,
+     "dd": 31.7272,
+     "rdd": 15.272,
+     "t": 4.584,
+     "pos": 587,
+     "per_year": {
+      "2013": {
+       "n": 473,
+       "R": 74.948,
+       "mean": 0.1585
+      },
+      "2014": {
+       "n": 776,
+       "R": 297.594,
+       "mean": 0.3835
+      },
+      "2015": {
+       "n": 132,
+       "R": 40.16,
+       "mean": 0.3042
+      },
+      "2016": {
+       "n": 164,
+       "R": 17.389,
+       "mean": 0.106
+      },
+      "2017": {
+       "n": 478,
+       "R": 54.443,
+       "mean": 0.1139
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1880,
+     "R": 533.9767,
+     "mean": 0.284,
+     "dd": 31.237,
+     "rdd": 17.094,
+     "t": 5.29,
+     "pos": 556,
+     "per_year": {
+      "2013": {
+       "n": 382,
+       "R": 129.712,
+       "mean": 0.3396
+      },
+      "2014": {
+       "n": 790,
+       "R": 240.209,
+       "mean": 0.3041
+      },
+      "2015": {
+       "n": 134,
+       "R": 70.307,
+       "mean": 0.5247
+      },
+      "2016": {
+       "n": 161,
+       "R": 19.131,
+       "mean": 0.1188
+      },
+      "2017": {
+       "n": 413,
+       "R": 74.617,
+       "mean": 0.1807
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 5191,
+     "R": -36.9446,
+     "mean": -0.0071,
+     "dd": 154.8706,
+     "rdd": -0.239,
+     "t": -0.257,
+     "pos": 1284,
+     "per_year": {
+      "2013": {
+       "n": 797,
+       "R": -44.301,
+       "mean": -0.0556
+      },
+      "2014": {
+       "n": 1096,
+       "R": 86.008,
+       "mean": 0.0785
+      },
+      "2015": {
+       "n": 1136,
+       "R": -37.586,
+       "mean": -0.0331
+      },
+      "2016": {
+       "n": 916,
+       "R": -26.266,
+       "mean": -0.0287
+      },
+      "2017": {
+       "n": 1246,
+       "R": -14.8,
+       "mean": -0.0119
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 45,
+   "bbw": 12,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 3858,
+   "R": 921.0454,
+   "mean": 0.2387,
+   "dd": 23.1459,
+   "rdd": 39.793,
+   "t": 8.289,
+   "pos": 1419,
+   "per_sym_n": {
+    "USA500IDXUSD": 1263,
+    "USATECHIDXUSD": 921,
+    "DEUIDXEUR": 891,
+    "FRAIDXEUR": 783
+   },
+   "cfg_n_fwd": 19207,
+   "fwd12": 0.9462,
+   "pooled_check": {
+    "n": 3858,
+    "R": 921.0454,
+    "mean": 0.2387,
+    "dd": 23.1459,
+    "rdd": 39.793,
+    "t": 8.289,
+    "pos": 1419
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 868,
+     "R": 218.908,
+     "mean": 0.2522
+    },
+    "2014": {
+     "n": 1626,
+     "R": 516.795,
+     "mean": 0.3178
+    },
+    "2015": {
+     "n": 336,
+     "R": 92.481,
+     "mean": 0.2752
+    },
+    "2016": {
+     "n": 260,
+     "R": 50.303,
+     "mean": 0.1935
+    },
+    "2017": {
+     "n": 768,
+     "R": 42.559,
+     "mean": 0.0554
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 1263,
+     "R": 219.3463,
+     "mean": 0.1737,
+     "dd": 21.0465,
+     "rdd": 10.422,
+     "t": 3.563,
+     "pos": 428,
+     "per_year": {
+      "2013": {
+       "n": 287,
+       "R": 84.51,
+       "mean": 0.2945
+      },
+      "2014": {
+       "n": 419,
+       "R": 86.896,
+       "mean": 0.2074
+      },
+      "2015": {
+       "n": 148,
+       "R": 10.245,
+       "mean": 0.0692
+      },
+      "2016": {
+       "n": 99,
+       "R": 9.031,
+       "mean": 0.0912
+      },
+      "2017": {
+       "n": 310,
+       "R": 28.664,
+       "mean": 0.0925
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 921,
+     "R": 219.2096,
+     "mean": 0.238,
+     "dd": 15.6601,
+     "rdd": 13.998,
+     "t": 4.006,
+     "pos": 324,
+     "per_year": {
+      "2013": {
+       "n": 215,
+       "R": 44.398,
+       "mean": 0.2065
+      },
+      "2014": {
+       "n": 355,
+       "R": 104.833,
+       "mean": 0.2953
+      },
+      "2015": {
+       "n": 107,
+       "R": 17.736,
+       "mean": 0.1658
+      },
+      "2016": {
+       "n": 83,
+       "R": 26.122,
+       "mean": 0.3147
+      },
+      "2017": {
+       "n": 161,
+       "R": 26.121,
+       "mean": 0.1622
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 891,
+     "R": 235.0948,
+     "mean": 0.2639,
+     "dd": 20.9261,
+     "rdd": 11.235,
+     "t": 4.27,
+     "pos": 347,
+     "per_year": {
+      "2013": {
+       "n": 223,
+       "R": 47.347,
+       "mean": 0.2123
+      },
+      "2014": {
+       "n": 430,
+       "R": 158.831,
+       "mean": 0.3694
+      },
+      "2015": {
+       "n": 38,
+       "R": 34.654,
+       "mean": 0.9119
+      },
+      "2016": {
+       "n": 42,
+       "R": -3.331,
+       "mean": -0.0793
+      },
+      "2017": {
+       "n": 158,
+       "R": -2.407,
+       "mean": -0.0152
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 783,
+     "R": 247.3946,
+     "mean": 0.316,
+     "dd": 23.1459,
+     "rdd": 10.688,
+     "t": 4.917,
+     "pos": 320,
+     "per_year": {
+      "2013": {
+       "n": 143,
+       "R": 42.652,
+       "mean": 0.2983
+      },
+      "2014": {
+       "n": 422,
+       "R": 166.234,
+       "mean": 0.3939
+      },
+      "2015": {
+       "n": 43,
+       "R": 29.846,
+       "mean": 0.6941
+      },
+      "2016": {
+       "n": 36,
+       "R": 18.481,
+       "mean": 0.5134
+      },
+      "2017": {
+       "n": 139,
+       "R": -9.819,
+       "mean": -0.0706
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 2144,
+     "R": -117.6762,
+     "mean": -0.0549,
+     "dd": 160.0293,
+     "rdd": -0.735,
+     "t": -1.694,
+     "pos": 681,
+     "per_year": {
+      "2013": {
+       "n": 272,
+       "R": -44.852,
+       "mean": -0.1649
+      },
+      "2014": {
+       "n": 475,
+       "R": 4.311,
+       "mean": 0.0091
+      },
+      "2015": {
+       "n": 479,
+       "R": -28.796,
+       "mean": -0.0601
+      },
+      "2016": {
+       "n": 306,
+       "R": -14.888,
+       "mean": -0.0487
+      },
+      "2017": {
+       "n": 612,
+       "R": -33.451,
+       "mean": -0.0547
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 5763,
+   "R": 1060.6277,
+   "mean": 0.184,
+   "dd": 26.9462,
+   "rdd": 39.361,
+   "t": 8.771,
+   "pos": 2413,
+   "per_sym_n": {
+    "USA500IDXUSD": 1913,
+    "USATECHIDXUSD": 1397,
+    "DEUIDXEUR": 1298,
+    "FRAIDXEUR": 1155
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764,
+   "pooled_check": {
+    "n": 5763,
+    "R": 1060.6277,
+    "mean": 0.184,
+    "dd": 26.9462,
+    "rdd": 39.361,
+    "t": 8.771,
+    "pos": 2413
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1265,
+     "R": 295.214,
+     "mean": 0.2334
+    },
+    "2014": {
+     "n": 2191,
+     "R": 456.247,
+     "mean": 0.2082
+    },
+    "2015": {
+     "n": 560,
+     "R": 92.943,
+     "mean": 0.166
+    },
+    "2016": {
+     "n": 551,
+     "R": 68.242,
+     "mean": 0.1239
+    },
+    "2017": {
+     "n": 1196,
+     "R": 147.981,
+     "mean": 0.1237
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 1913,
+     "R": 308.4169,
+     "mean": 0.1612,
+     "dd": 19.6146,
+     "rdd": 15.724,
+     "t": 4.514,
+     "pos": 784,
+     "per_year": {
+      "2013": {
+       "n": 409,
+       "R": 120.501,
+       "mean": 0.2946
+      },
+      "2014": {
+       "n": 593,
+       "R": 84.497,
+       "mean": 0.1425
+      },
+      "2015": {
+       "n": 237,
+       "R": 19.282,
+       "mean": 0.0814
+      },
+      "2016": {
+       "n": 218,
+       "R": 20.123,
+       "mean": 0.0923
+      },
+      "2017": {
+       "n": 456,
+       "R": 64.014,
+       "mean": 0.1404
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1397,
+     "R": 279.5483,
+     "mean": 0.2001,
+     "dd": 18.2144,
+     "rdd": 15.348,
+     "t": 4.749,
+     "pos": 581,
+     "per_year": {
+      "2013": {
+       "n": 312,
+       "R": 58.06,
+       "mean": 0.1861
+      },
+      "2014": {
+       "n": 502,
+       "R": 128.858,
+       "mean": 0.2567
+      },
+      "2015": {
+       "n": 179,
+       "R": 13.465,
+       "mean": 0.0752
+      },
+      "2016": {
+       "n": 163,
+       "R": 19.06,
+       "mean": 0.1169
+      },
+      "2017": {
+       "n": 241,
+       "R": 60.106,
+       "mean": 0.2494
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1298,
+     "R": 218.9775,
+     "mean": 0.1687,
+     "dd": 26.9462,
+     "rdd": 8.126,
+     "t": 3.707,
+     "pos": 549,
+     "per_year": {
+      "2013": {
+       "n": 308,
+       "R": 47.191,
+       "mean": 0.1532
+      },
+      "2014": {
+       "n": 556,
+       "R": 124.387,
+       "mean": 0.2237
+      },
+      "2015": {
+       "n": 69,
+       "R": 18.001,
+       "mean": 0.2609
+      },
+      "2016": {
+       "n": 94,
+       "R": 5.806,
+       "mean": 0.0618
+      },
+      "2017": {
+       "n": 271,
+       "R": 23.593,
+       "mean": 0.0871
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1155,
+     "R": 253.6849,
+     "mean": 0.2196,
+     "dd": 23.4301,
+     "rdd": 10.827,
+     "t": 4.626,
+     "pos": 499,
+     "per_year": {
+      "2013": {
+       "n": 236,
+       "R": 69.463,
+       "mean": 0.2943
+      },
+      "2014": {
+       "n": 540,
+       "R": 118.505,
+       "mean": 0.2195
+      },
+      "2015": {
+       "n": 75,
+       "R": 42.196,
+       "mean": 0.5626
+      },
+      "2016": {
+       "n": 76,
+       "R": 23.254,
+       "mean": 0.306
+      },
+      "2017": {
+       "n": 228,
+       "R": 0.267,
+       "mean": 0.0012
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 3458,
+     "R": -97.8442,
+     "mean": -0.0283,
+     "dd": 126.0406,
+     "rdd": -0.776,
+     "t": -1.23,
+     "pos": 1291,
+     "per_year": {
+      "2013": {
+       "n": 475,
+       "R": -51.776,
+       "mean": -0.109
+      },
+      "2014": {
+       "n": 750,
+       "R": 23.14,
+       "mean": 0.0309
+      },
+      "2015": {
+       "n": 777,
+       "R": 3.569,
+       "mean": 0.0046
+      },
+      "2016": {
+       "n": 551,
+       "R": -24.277,
+       "mean": -0.0441
+      },
+      "2017": {
+       "n": 905,
+       "R": -48.5,
+       "mean": -0.0536
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 5174,
+   "R": 1128.547,
+   "mean": 0.2181,
+   "dd": 28.7787,
+   "rdd": 39.215,
+   "t": 9.029,
+   "pos": 1979,
+   "per_sym_n": {
+    "USA500IDXUSD": 1686,
+    "USATECHIDXUSD": 1211,
+    "DEUIDXEUR": 1203,
+    "FRAIDXEUR": 1074
+   },
+   "cfg_n_fwd": 37285,
+   "fwd12": 1.2764,
+   "pooled_check": {
+    "n": 5174,
+    "R": 1128.547,
+    "mean": 0.2181,
+    "dd": 28.7787,
+    "rdd": 39.215,
+    "t": 9.029,
+    "pos": 1979
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1128,
+     "R": 304.212,
+     "mean": 0.2697
+    },
+    "2014": {
+     "n": 1964,
+     "R": 476.197,
+     "mean": 0.2425
+    },
+    "2015": {
+     "n": 510,
+     "R": 95.973,
+     "mean": 0.1882
+    },
+    "2016": {
+     "n": 510,
+     "R": 64.58,
+     "mean": 0.1266
+    },
+    "2017": {
+     "n": 1062,
+     "R": 187.584,
+     "mean": 0.1766
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 1686,
+     "R": 278.595,
+     "mean": 0.1652,
+     "dd": 20.216,
+     "rdd": 13.781,
+     "t": 3.951,
+     "pos": 607,
+     "per_year": {
+      "2013": {
+       "n": 357,
+       "R": 109.386,
+       "mean": 0.3064
+      },
+      "2014": {
+       "n": 529,
+       "R": 91.801,
+       "mean": 0.1735
+      },
+      "2015": {
+       "n": 212,
+       "R": 20.435,
+       "mean": 0.0964
+      },
+      "2016": {
+       "n": 200,
+       "R": 6.112,
+       "mean": 0.0306
+      },
+      "2017": {
+       "n": 388,
+       "R": 50.86,
+       "mean": 0.1311
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1211,
+     "R": 280.0923,
+     "mean": 0.2313,
+     "dd": 20.4472,
+     "rdd": 13.698,
+     "t": 4.566,
+     "pos": 442,
+     "per_year": {
+      "2013": {
+       "n": 265,
+       "R": 49.0,
+       "mean": 0.1849
+      },
+      "2014": {
+       "n": 426,
+       "R": 121.266,
+       "mean": 0.2847
+      },
+      "2015": {
+       "n": 158,
+       "R": 10.184,
+       "mean": 0.0645
+      },
+      "2016": {
+       "n": 148,
+       "R": 16.92,
+       "mean": 0.1143
+      },
+      "2017": {
+       "n": 214,
+       "R": 82.722,
+       "mean": 0.3865
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1203,
+     "R": 254.4235,
+     "mean": 0.2115,
+     "dd": 28.7787,
+     "rdd": 8.841,
+     "t": 4.203,
+     "pos": 482,
+     "per_year": {
+      "2013": {
+       "n": 285,
+       "R": 55.807,
+       "mean": 0.1958
+      },
+      "2014": {
+       "n": 512,
+       "R": 130.344,
+       "mean": 0.2546
+      },
+      "2015": {
+       "n": 68,
+       "R": 17.927,
+       "mean": 0.2636
+      },
+      "2016": {
+       "n": 91,
+       "R": 14.274,
+       "mean": 0.1569
+      },
+      "2017": {
+       "n": 247,
+       "R": 36.072,
+       "mean": 0.146
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1074,
+     "R": 315.4362,
+     "mean": 0.2937,
+     "dd": 24.0528,
+     "rdd": 13.114,
+     "t": 5.56,
+     "pos": 448,
+     "per_year": {
+      "2013": {
+       "n": 221,
+       "R": 90.019,
+       "mean": 0.4073
+      },
+      "2014": {
+       "n": 497,
+       "R": 132.786,
+       "mean": 0.2672
+      },
+      "2015": {
+       "n": 72,
+       "R": 47.428,
+       "mean": 0.6587
+      },
+      "2016": {
+       "n": 71,
+       "R": 27.273,
+       "mean": 0.3841
+      },
+      "2017": {
+       "n": 213,
+       "R": 17.93,
+       "mean": 0.0842
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 3139,
+     "R": -138.8338,
+     "mean": -0.0442,
+     "dd": 167.071,
+     "rdd": -0.831,
+     "t": -1.704,
+     "pos": 1046,
+     "per_year": {
+      "2013": {
+       "n": 442,
+       "R": -62.574,
+       "mean": -0.1416
+      },
+      "2014": {
+       "n": 688,
+       "R": -1.561,
+       "mean": -0.0023
+      },
+      "2015": {
+       "n": 703,
+       "R": -1.872,
+       "mean": -0.0027
+      },
+      "2016": {
+       "n": 513,
+       "R": -30.704,
+       "mean": -0.0599
+      },
+      "2017": {
+       "n": 793,
+       "R": -42.123,
+       "mean": -0.0531
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 1.5,
+   "tp": 6.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 9691,
+   "R": 1636.5599,
+   "mean": 0.1689,
+   "dd": 42.2147,
+   "rdd": 38.768,
+   "t": 8.464,
+   "pos": 3085,
+   "per_sym_n": {
+    "USA500IDXUSD": 3174,
+    "USATECHIDXUSD": 2360,
+    "DEUIDXEUR": 2194,
+    "FRAIDXEUR": 1963
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921,
+   "pooled_check": {
+    "n": 9691,
+    "R": 1636.5599,
+    "mean": 0.1689,
+    "dd": 42.2147,
+    "rdd": 38.768,
+    "t": 8.464,
+    "pos": 3085
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 2026,
+     "R": 483.798,
+     "mean": 0.2388
+    },
+    "2014": {
+     "n": 3570,
+     "R": 775.703,
+     "mean": 0.2173
+    },
+    "2015": {
+     "n": 1009,
+     "R": 113.271,
+     "mean": 0.1123
+    },
+    "2016": {
+     "n": 1021,
+     "R": 56.997,
+     "mean": 0.0558
+    },
+    "2017": {
+     "n": 2065,
+     "R": 206.791,
+     "mean": 0.1001
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 3174,
+     "R": 441.2218,
+     "mean": 0.139,
+     "dd": 42.2147,
+     "rdd": 10.452,
+     "t": 4.064,
+     "pos": 962,
+     "per_year": {
+      "2013": {
+       "n": 652,
+       "R": 207.653,
+       "mean": 0.3185
+      },
+      "2014": {
+       "n": 975,
+       "R": 151.283,
+       "mean": 0.1552
+      },
+      "2015": {
+       "n": 418,
+       "R": 25.143,
+       "mean": 0.0602
+      },
+      "2016": {
+       "n": 394,
+       "R": -1.571,
+       "mean": -0.004
+      },
+      "2017": {
+       "n": 735,
+       "R": 58.715,
+       "mean": 0.0799
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 2360,
+     "R": 498.4997,
+     "mean": 0.2112,
+     "dd": 23.644,
+     "rdd": 21.084,
+     "t": 5.219,
+     "pos": 756,
+     "per_year": {
+      "2013": {
+       "n": 499,
+       "R": 122.397,
+       "mean": 0.2453
+      },
+      "2014": {
+       "n": 817,
+       "R": 199.872,
+       "mean": 0.2446
+      },
+      "2015": {
+       "n": 315,
+       "R": 21.446,
+       "mean": 0.0681
+      },
+      "2016": {
+       "n": 296,
+       "R": 39.307,
+       "mean": 0.1328
+      },
+      "2017": {
+       "n": 433,
+       "R": 115.477,
+       "mean": 0.2667
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 2194,
+     "R": 322.9032,
+     "mean": 0.1472,
+     "dd": 41.9029,
+     "rdd": 7.706,
+     "t": 3.457,
+     "pos": 719,
+     "per_year": {
+      "2013": {
+       "n": 509,
+       "R": 77.344,
+       "mean": 0.152
+      },
+      "2014": {
+       "n": 888,
+       "R": 223.024,
+       "mean": 0.2512
+      },
+      "2015": {
+       "n": 131,
+       "R": 25.822,
+       "mean": 0.1971
+      },
+      "2016": {
+       "n": 184,
+       "R": 14.281,
+       "mean": 0.0776
+      },
+      "2017": {
+       "n": 482,
+       "R": -17.567,
+       "mean": -0.0364
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1963,
+     "R": 373.9353,
+     "mean": 0.1905,
+     "dd": 35.2547,
+     "rdd": 10.607,
+     "t": 4.248,
+     "pos": 648,
+     "per_year": {
+      "2013": {
+       "n": 366,
+       "R": 76.403,
+       "mean": 0.2088
+      },
+      "2014": {
+       "n": 890,
+       "R": 201.525,
+       "mean": 0.2264
+      },
+      "2015": {
+       "n": 145,
+       "R": 40.861,
+       "mean": 0.2818
+      },
+      "2016": {
+       "n": 147,
+       "R": 4.98,
+       "mean": 0.0339
+      },
+      "2017": {
+       "n": 415,
+       "R": 50.167,
+       "mean": 0.1209
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 5741,
+     "R": 64.8074,
+     "mean": 0.0113,
+     "dd": 128.7537,
+     "rdd": 0.503,
+     "t": 0.495,
+     "pos": 1703,
+     "per_year": {
+      "2013": {
+       "n": 812,
+       "R": -6.616,
+       "mean": -0.0081
+      },
+      "2014": {
+       "n": 1229,
+       "R": 50.637,
+       "mean": 0.0412
+      },
+      "2015": {
+       "n": 1292,
+       "R": 3.168,
+       "mean": 0.0025
+      },
+      "2016": {
+       "n": 966,
+       "R": 25.616,
+       "mean": 0.0265
+      },
+      "2017": {
+       "n": 1442,
+       "R": -7.998,
+       "mean": -0.0055
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 50,
+   "bbw": 18,
+   "sess": 0,
+   "sl": 2.0,
+   "tp": 6.0,
+   "hold": 96,
+   "trail": 0,
+   "n": 7649,
+   "R": 1236.8976,
+   "mean": 0.1617,
+   "dd": 32.2254,
+   "rdd": 38.383,
+   "t": 8.169,
+   "pos": 2714,
+   "per_sym_n": {
+    "USA500IDXUSD": 2460,
+    "USATECHIDXUSD": 1838,
+    "DEUIDXEUR": 1753,
+    "FRAIDXEUR": 1598
+   },
+   "cfg_n_fwd": 50272,
+   "fwd12": 0.9921,
+   "pooled_check": {
+    "n": 7649,
+    "R": 1236.8976,
+    "mean": 0.1617,
+    "dd": 32.2254,
+    "rdd": 38.383,
+    "t": 8.169,
+    "pos": 2714
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 1627,
+     "R": 391.816,
+     "mean": 0.2408
+    },
+    "2014": {
+     "n": 2789,
+     "R": 562.188,
+     "mean": 0.2016
+    },
+    "2015": {
+     "n": 801,
+     "R": 59.196,
+     "mean": 0.0739
+    },
+    "2016": {
+     "n": 831,
+     "R": 54.448,
+     "mean": 0.0655
+    },
+    "2017": {
+     "n": 1601,
+     "R": 169.25,
+     "mean": 0.1057
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 2460,
+     "R": 330.055,
+     "mean": 0.1342,
+     "dd": 31.4966,
+     "rdd": 10.479,
+     "t": 3.886,
+     "pos": 824,
+     "per_year": {
+      "2013": {
+       "n": 515,
+       "R": 143.862,
+       "mean": 0.2793
+      },
+      "2014": {
+       "n": 755,
+       "R": 120.904,
+       "mean": 0.1601
+      },
+      "2015": {
+       "n": 330,
+       "R": 17.448,
+       "mean": 0.0529
+      },
+      "2016": {
+       "n": 320,
+       "R": 18.353,
+       "mean": 0.0574
+      },
+      "2017": {
+       "n": 540,
+       "R": 29.488,
+       "mean": 0.0546
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1838,
+     "R": 339.6779,
+     "mean": 0.1848,
+     "dd": 18.915,
+     "rdd": 17.958,
+     "t": 4.552,
+     "pos": 635,
+     "per_year": {
+      "2013": {
+       "n": 402,
+       "R": 109.586,
+       "mean": 0.2726
+      },
+      "2014": {
+       "n": 617,
+       "R": 124.799,
+       "mean": 0.2023
+      },
+      "2015": {
+       "n": 242,
+       "R": 6.412,
+       "mean": 0.0265
+      },
+      "2016": {
+       "n": 239,
+       "R": 20.37,
+       "mean": 0.0852
+      },
+      "2017": {
+       "n": 338,
+       "R": 78.51,
+       "mean": 0.2323
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1753,
+     "R": 220.3686,
+     "mean": 0.1257,
+     "dd": 32.2254,
+     "rdd": 6.838,
+     "t": 2.995,
+     "pos": 642,
+     "per_year": {
+      "2013": {
+       "n": 411,
+       "R": 41.357,
+       "mean": 0.1006
+      },
+      "2014": {
+       "n": 703,
+       "R": 149.755,
+       "mean": 0.213
+      },
+      "2015": {
+       "n": 112,
+       "R": 10.402,
+       "mean": 0.0929
+      },
+      "2016": {
+       "n": 148,
+       "R": 7.468,
+       "mean": 0.0505
+      },
+      "2017": {
+       "n": 379,
+       "R": 11.386,
+       "mean": 0.03
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 1598,
+     "R": 346.7961,
+     "mean": 0.217,
+     "dd": 29.4745,
+     "rdd": 11.766,
+     "t": 5.044,
+     "pos": 613,
+     "per_year": {
+      "2013": {
+       "n": 299,
+       "R": 97.01,
+       "mean": 0.3244
+      },
+      "2014": {
+       "n": 714,
+       "R": 166.729,
+       "mean": 0.2335
+      },
+      "2015": {
+       "n": 117,
+       "R": 24.934,
+       "mean": 0.2131
+      },
+      "2016": {
+       "n": 124,
+       "R": 8.258,
+       "mean": 0.0666
+      },
+      "2017": {
+       "n": 344,
+       "R": 49.865,
+       "mean": 0.145
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 4524,
+     "R": -7.0881,
+     "mean": -0.0016,
+     "dd": 115.0283,
+     "rdd": -0.062,
+     "t": -0.069,
+     "pos": 1485,
+     "per_year": {
+      "2013": {
+       "n": 665,
+       "R": -31.341,
+       "mean": -0.0471
+      },
+      "2014": {
+       "n": 962,
+       "R": 34.219,
+       "mean": 0.0356
+      },
+      "2015": {
+       "n": 1030,
+       "R": 3.109,
+       "mean": 0.003
+      },
+      "2016": {
+       "n": 767,
+       "R": -8.977,
+       "mean": -0.0117
+      },
+      "2017": {
+       "n": 1100,
+       "R": -4.099,
+       "mean": -0.0037
+      }
+     }
+    }
+   }
+  },
+  {
+   "v": 5,
+   "rsi": 40,
+   "bbw": 15,
+   "sess": 0,
+   "sl": 2.5,
+   "tp": 8.0,
+   "hold": 48,
+   "trail": 0,
+   "n": 4451,
+   "R": 900.4576,
+   "mean": 0.2023,
+   "dd": 24.2092,
+   "rdd": 37.195,
+   "t": 8.282,
+   "pos": 1843,
+   "per_sym_n": {
+    "USA500IDXUSD": 1500,
+    "USATECHIDXUSD": 1081,
+    "DEUIDXEUR": 1000,
+    "FRAIDXEUR": 870
+   },
+   "cfg_n_fwd": 19298,
+   "fwd12": 0.2417,
+   "pooled_check": {
+    "n": 4451,
+    "R": 900.4576,
+    "mean": 0.2023,
+    "dd": 24.2092,
+    "rdd": 37.195,
+    "t": 8.282,
+    "pos": 1843
+   },
+   "per_year_pooled": {
+    "2013": {
+     "n": 997,
+     "R": 210.149,
+     "mean": 0.2108
+    },
+    "2014": {
+     "n": 1761,
+     "R": 469.207,
+     "mean": 0.2664
+    },
+    "2015": {
+     "n": 402,
+     "R": 76.051,
+     "mean": 0.1892
+    },
+    "2016": {
+     "n": 372,
+     "R": 16.794,
+     "mean": 0.0451
+    },
+    "2017": {
+     "n": 919,
+     "R": 128.257,
+     "mean": 0.1396
+    }
+   },
+   "per_sym": {
+    "USA500IDXUSD": {
+     "n": 1500,
+     "R": 260.3,
+     "mean": 0.1735,
+     "dd": 23.3451,
+     "rdd": 11.15,
+     "t": 4.221,
+     "pos": 611,
+     "per_year": {
+      "2013": {
+       "n": 316,
+       "R": 76.803,
+       "mean": 0.243
+      },
+      "2014": {
+       "n": 484,
+       "R": 95.806,
+       "mean": 0.1979
+      },
+      "2015": {
+       "n": 178,
+       "R": 26.313,
+       "mean": 0.1478
+      },
+      "2016": {
+       "n": 151,
+       "R": 6.218,
+       "mean": 0.0412
+      },
+      "2017": {
+       "n": 371,
+       "R": 55.16,
+       "mean": 0.1487
+      }
+     }
+    },
+    "USATECHIDXUSD": {
+     "n": 1081,
+     "R": 210.7541,
+     "mean": 0.195,
+     "dd": 21.109,
+     "rdd": 9.984,
+     "t": 3.971,
+     "pos": 432,
+     "per_year": {
+      "2013": {
+       "n": 251,
+       "R": 47.815,
+       "mean": 0.1905
+      },
+      "2014": {
+       "n": 406,
+       "R": 113.102,
+       "mean": 0.2786
+      },
+      "2015": {
+       "n": 126,
+       "R": -5.603,
+       "mean": -0.0445
+      },
+      "2016": {
+       "n": 119,
+       "R": 8.671,
+       "mean": 0.0729
+      },
+      "2017": {
+       "n": 179,
+       "R": 46.77,
+       "mean": 0.2613
+      }
+     }
+    },
+    "DEUIDXEUR": {
+     "n": 1000,
+     "R": 186.6182,
+     "mean": 0.1866,
+     "dd": 24.2092,
+     "rdd": 7.709,
+     "t": 3.509,
+     "pos": 422,
+     "per_year": {
+      "2013": {
+       "n": 248,
+       "R": 33.071,
+       "mean": 0.1334
+      },
+      "2014": {
+       "n": 441,
+       "R": 149.249,
+       "mean": 0.3384
+      },
+      "2015": {
+       "n": 48,
+       "R": 11.582,
+       "mean": 0.2413
+      },
+      "2016": {
+       "n": 56,
+       "R": -5.67,
+       "mean": -0.1012
+      },
+      "2017": {
+       "n": 207,
+       "R": -1.615,
+       "mean": -0.0078
+      }
+     }
+    },
+    "FRAIDXEUR": {
+     "n": 870,
+     "R": 242.7853,
+     "mean": 0.2791,
+     "dd": 17.9721,
+     "rdd": 13.509,
+     "t": 4.984,
+     "pos": 378,
+     "per_year": {
+      "2013": {
+       "n": 182,
+       "R": 52.46,
+       "mean": 0.2882
+      },
+      "2014": {
+       "n": 430,
+       "R": 111.051,
+       "mean": 0.2583
+      },
+      "2015": {
+       "n": 50,
+       "R": 43.759,
+       "mean": 0.8752
+      },
+      "2016": {
+       "n": 46,
+       "R": 7.574,
+       "mean": 0.1646
+      },
+      "2017": {
+       "n": 162,
+       "R": 27.942,
+       "mean": 0.1725
+      }
+     }
+    },
+    "XAUUSD": {
+     "n": 2542,
+     "R": -97.2333,
+     "mean": -0.0383,
+     "dd": 117.7694,
+     "rdd": -0.826,
+     "t": -1.403,
+     "pos": 929,
+     "per_year": {
+      "2013": {
+       "n": 337,
+       "R": -37.428,
+       "mean": -0.1111
+      },
+      "2014": {
+       "n": 540,
+       "R": 12.921,
+       "mean": 0.0239
+      },
+      "2015": {
+       "n": 566,
+       "R": -12.323,
+       "mean": -0.0218
+      },
+      "2016": {
+       "n": 390,
+       "R": -5.05,
+       "mean": -0.0129
+      },
+      "2017": {
+       "n": 709,
+       "R": -55.353,
+       "mean": -0.0781
+      }
+     }
+    }
+   }
+  }
+ ]
+}

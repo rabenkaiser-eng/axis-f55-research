@@ -1,0 +1,122 @@
+[
+ {
+  "tag": "F59_L8_l0_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "label": "A base L8+EMA H4",
+  "key": "T15_R3_D1_L8_l0_t25_S0_P1.5_Q10.0_H48"
+ },
+ {
+  "tag": "F59_L8_l65_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "label": "B +M30 rng<0.75",
+  "key": "T15_R3_D1_L8_l65_t25_S0_P1.5_Q10.0_H48"
+ },
+ {
+  "tag": "F59_L8_l1_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "label": "C +M30 atr<0.75",
+  "key": "T15_R3_D1_L8_l1_t25_S0_P1.5_Q10.0_H48"
+ },
+ {
+  "tag": "F59_L8_l0_T30_t25_R0_V0_S0_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "D thr30 L8",
+  "key": "T30_R0_D1_L8_l0_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T30_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "E thr30 L8 P2Q10",
+  "key": "T30_R0_D1_L8_l0_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR5_H48",
+  "label": "F A + trail5",
+  "key": "T15_R3_D1_L8_l0_t25_S0_P1.5_Q10.0_H48_TR5"
+ },
+ {
+  "tag": "F59_L8_l0_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR1_H48",
+  "label": "G A + trail1",
+  "key": "T15_R3_D1_L8_l0_t25_S0_P1.5_Q10.0_H48_TR1"
+ },
+ {
+  "tag": "F59_L0_l0_T30_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "H thr30 sans trigger",
+  "key": "T30_R0_D1_L0_l0_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L0_l0_T40_t25_R0_V0_S0_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "I thr40 sans trigger",
+  "key": "T40_R0_D1_L0_l0_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l9_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "J +M30 pos21>0.75",
+  "key": "T15_R3_D1_L8_l9_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T20_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "K thr20 L8 (12/12)",
+  "key": "T20_R0_D1_L8_l0_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L8_l1_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "L C Q8",
+  "key": "T15_R3_D1_L8_l1_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l65_T30_t25_R0_V0_S0_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "M thr30 +M30 rng",
+  "key": "T30_R0_D1_L8_l65_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l65_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "N B Q8H96",
+  "key": "T15_R3_D1_L8_l65_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L66_l0_T40_t25_R0_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "label": "O thr40 L66",
+  "key": "T40_R0_D1_L66_l0_t25_S0_P1.5_Q10.0_H48"
+ },
+ {
+  "tag": "F59_L66_l0_T30_t25_R0_V0_S0_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "P thr30 L66",
+  "key": "T30_R0_D1_L66_l0_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L66_l0_T20_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "Q thr20 L66",
+  "key": "T20_R0_D1_L66_l0_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T25_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "R thr25 L8 P2Q10",
+  "key": "T25_R0_D1_L8_l0_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L8_l8_T30_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.00_Q10.00_TR0_H96",
+  "label": "S +M30 pos21<0.25",
+  "key": "T30_R0_D1_L8_l8_t25_S0_P2.0_Q10.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T15_t25_R3_V0_S15_D1_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "label": "T A S15",
+  "key": "T15_R3_D1_L8_l0_t25_S15_P1.5_Q10.0_H48"
+ },
+ {
+  "tag": "F59_L8_l0_T30_t25_R0_V0_S1_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "U D S1 London",
+  "key": "T30_R0_D1_L8_l0_t25_S1_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T30_t25_R0_V0_S16_D1_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "V D S16 !=21h",
+  "key": "T30_R0_D1_L8_l0_t25_S16_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T30_t25_R0_V0_S0_D2_A14_O0.50_X0_P1.50_Q8.00_TR0_H96",
+  "label": "W miroir SHORT (refute)",
+  "key": "T30_R0_D2_L8_l0_t25_S0_P1.5_Q8.0_H96"
+ },
+ {
+  "tag": "F59_L8_l0_T15_t25_R3_V0_S0_D2_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "label": "X miroir SHORT R3",
+  "key": "T15_R3_D2_L8_l0_t25_S0_P1.5_Q10.0_H48"
+ }
+]

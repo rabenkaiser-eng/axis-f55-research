@@ -1071,6 +1071,70 @@ void OnTick()
       if(InpRev==1){ bool xx=tl; tl=ts; ts=xx; }
       lng=tl; sht=ts;
    }
+   else if(InpFam==58){ // W6 DIP mean-reversion LONG 1h (indices) : variantes InpLook 1..8
+      // b_ema : close sous EMA20/50/200 M5 ; b_rsi : RSI14 M5 (gRsiS) < InpThr
+      // b_cp : cloture dans le bas de la bougie (<0.35) ; b_lw : meche basse > 0.15
+      // b_bb : largeur BB20 en bp = 4*sd20/close*10000 < InpThr2
+      // b_hh : close < plus haut des 100 barres precedentes ; b_h4/b_h1 : close < EMA200 H4/H1
+      double rsi58=gRsiS(PERIOD_CURRENT,14,1);
+      double ema20v=B(hM5_20,1), ema50v=B(hMA50,1), ema200v=B(hMA3,1);
+      double s58=0.0, s258=0.0;
+      for(int k=1;k<=20;k++){ double x58=iClose(_Symbol,PERIOD_CURRENT,k); s58+=x58; s258+=x58*x58; }
+      double m58=s58/20.0, v58=MathMax(s258/20.0-m58*m58,0.0);
+      double bbwbp=4.0*MathSqrt(v58)/MathMax(c1,1e-12)*10000.0;
+      double rng58=h1-l1;
+      double cp58=(rng58>0)? (c1-l1)/rng58 : 1.0;
+      double lw58=(rng58>0)? (MathMin(c1,o1)-l1)/rng58 : 0.0;
+      double hh58=-1e9;
+      for(int k=2;k<=101;k++) hh58=MathMax(hh58,iHigh(_Symbol,PERIOD_CURRENT,k));
+      double dhh58=(atr>0)? (hh58-c1)/atr : 0.0;
+      bool bEma58=(c1<ema20v && c1<ema50v && c1<ema200v);
+      bool bRsi58=(rsi58<InpThr);
+      bool bCp58=(cp58<0.35);
+      bool bLw58=(lw58>0.15);
+      bool bBb58=(bbwbp<InpThr2);
+      bool bHh58=(dhh58>0.0);
+      bool bH458=(c1<B(hE4_200,1));
+      bool bH158=(c1<B(hE1_200,1));
+      bool dip58=false;
+      if(InpLook==1) dip58=(bEma58 && bRsi58);
+      else if(InpLook==2) dip58=(bEma58 && bRsi58 && bCp58);
+      else if(InpLook==3) dip58=(bEma58 && bRsi58 && bCp58 && bLw58);
+      else if(InpLook==4) dip58=(bEma58 && bRsi58 && bCp58 && bLw58 && bBb58);
+      else if(InpLook==5) dip58=(bEma58 && bRsi58 && bBb58 && bHh58);
+      else if(InpLook==6) dip58=(bEma58 && bRsi58 && bBb58 && bH458);
+      else if(InpLook==7) dip58=(bEma58 && bRsi58 && bCp58 && bLw58 && bBb58 && bHh58 && bH458);
+      else if(InpLook==8){
+         int sc58=(int)bEma58+(int)bRsi58+(int)bCp58+(int)bLw58+(int)bBb58+(int)bHh58+(int)bH458+(int)bH158;
+         dip58=(sc58>=5);
+      }
+      else dip58=(bEma58 && bRsi58 && bCp58 && bLw58 && bBb58);
+      lng=dip58; sht=false;
+   }
+   else if(InpFam==59){ // W7 TREND / EXPANSION ATR H4 + regime EMA H4/H1 (indices, window C)
+      // InpThr  = seuil d'expansion ATR H4 en % : gCond(0,H4) -> ATR14_SMA / ATR50_SMA > 1 + InpThr/100
+      // InpTrend = regime EMA : 0=aucun | 1=close>EMA200 M5 (gate global) | 2=close>EMA200 H4
+      //   3=EMA50>EMA200 H4 | 4=close>EMA200 H1 | 5=EMA50>EMA200 H1
+      //   6=close>EMA200 H4 ET EMA50>EMA200 H4 | 7=close>EMA200 H4 ET close>EMA200 H1 | 8=ADX H4>25
+      // InpLook  = declencheur M5 : 0=aucun, sinon gCond(InpLook, PERIOD_CURRENT, ..., InpThr2, InpOffset)
+      // InpLook2 = porte M30      : 0=aucune, sinon gCond(InpLook2, PERIOD_M30, ..., InpThr2, InpOffset)
+      // InpDir 1=LONG (recommande) / 2=SHORT (miroir, refute sur indices) ; InpSess = fenetre horaire
+      bool exp4_59 = gCond(0, PERIOD_H4, hE4_20, hE4_50, hE4_200, hADX4, InpThr, InpOffset);
+      double e4s50_59 = B(hE4_50,1), e4s200_59 = B(hE4_200,1);
+      double e1s50_59 = B(hE1_50,1), e1s200_59 = B(hE1_200,1);
+      bool regL_59 = true, regS_59 = true;
+      if(InpTrend==2){ regL_59=(c1>e4s200_59); regS_59=(c1<e4s200_59); }
+      else if(InpTrend==3){ regL_59=(e4s50_59>e4s200_59); regS_59=(e4s50_59<e4s200_59); }
+      else if(InpTrend==4){ regL_59=(c1>e1s200_59); regS_59=(c1<e1s200_59); }
+      else if(InpTrend==5){ regL_59=(e1s50_59>e1s200_59); regS_59=(e1s50_59<e1s200_59); }
+      else if(InpTrend==6){ regL_59=(c1>e4s200_59 && e4s50_59>e4s200_59); regS_59=(c1<e4s200_59 && e4s50_59<e4s200_59); }
+      else if(InpTrend==7){ regL_59=(c1>e4s200_59 && c1>e1s200_59); regS_59=(c1<e4s200_59 && c1<e1s200_59); }
+      else if(InpTrend==8){ double adx4_59=B(hADX4,1); regL_59=(adx4_59>25.0); regS_59=regL_59; }
+      bool tg5_59 = (InpLook<=0) ? true : gCond(InpLook, PERIOD_CURRENT, hM5_20, hMA50, hMA3, hADX, InpThr2, InpOffset);
+      bool g30_59 = (InpLook2<=0) ? true : gCond(InpLook2, PERIOD_M30, hE30_20, hE30_50, hE30_200, hADX30, InpThr2, InpOffset);
+      if(exp4_59 && tg5_59 && g30_59){ lng=regL_59; sht=regS_59; }
+      if(InpRev==1){ bool xx59=lng; lng=sht; sht=xx59; }
+   }
    if(InpFam<55 && InpRev==1){ bool x=lng; lng=sht; sht=x; }
    bool allowL=true,allowS=true;
    if(InpDir==1) allowS=false;
