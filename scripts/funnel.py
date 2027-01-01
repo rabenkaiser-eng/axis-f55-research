@@ -265,7 +265,7 @@ def step(pod, sym, runner, st, store=save, other=None, hist=None):
                 if not r: verdict(c, "A", False, "aucun trade", ""); continue
                 m = [x for x in (merge(per, t) for t in nb[c["tag"]])]
                 pos = sum(1 for x in m if x and x["R"] > 0) / len(m); med = median(x["R"] / x["n"] if x else 0.0 for x in m)
-                ok = r["R"] > 0 and r["R2"] > -0.15 * r["R"] and pos >= NEIGH_POS and med >= NEIGH_KEEP * r["R"] / r["n"]
+                ok = r["R"] > 0 and r["R2"] > -0.30 * r["R"] and pos >= NEIGH_POS and med >= NEIGH_KEEP * r["R"] / r["n"]
                 verdict(c, "A", ok, "R=%.1f coutx2=%.1f voisins+ %.0f%% medR=%.3f/%.3f" % (r["R"], r["R2"], 100 * pos, med, r["R"] / r["n"]), "B")
             store(pod, st)
     void = dict(R=0.0, R2=0.0, n=0, dd=0, t=0.0, day={}, tr=[])
