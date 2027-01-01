@@ -78,7 +78,7 @@ def best(s, R):
         if g > R["max_risk_pct"]: break
         p, k, t = simulate(s, g, R)
         if k > R["max_breach"]: break
-        if b is None or p > b[1]: b = (g, p, k, t)
+        if b is None or p > b[1] + 1e-9 or (abs(p - b[1]) <= 1e-9 and g > b[0]): b = (g, p, k, t)
     return b
 
 def build(cs, R):
@@ -86,7 +86,7 @@ def build(cs, R):
     for c in cs:
         if len(book) >= R["max_strats"]: break
         s = series(book + [c], R); x = best(s, R) if s else None
-        if x and (cur is None or x[1] > cur[1] + 0.005): book.append(c); cur = x
+        if x and (cur is None or (x[1] >= cur[1] - 0.005 and x[2] <= R["max_breach"])): book.append(c); cur = x
     return book, cur
 
 def section(title, cs, R):

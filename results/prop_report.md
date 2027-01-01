@@ -6,31 +6,63 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 
 | | |
 |---|---|
-| strategies retenues | 2 sur 27 |
-| risque par trade | 0.20 % |
+| strategies retenues | 18 sur 29 |
+| risque par trade | 0.10 % |
 | P(objectif +8 % en 250 jours) | 100 % |
-| P(casse) | 0.1 % |
-| duree mediane si reussite | 81 jours ouvres |
-| rendement moyen | 2.08 % par mois |
-| mois positifs | 91 % |
-| pire mois | -1.24 % |
+| P(casse) | 0.0 % |
+| duree mediane si reussite | 34 jours ouvres |
+| rendement moyen | 5.11 % par mois |
+| mois positifs | 94 % |
+| pire mois | -1.18 % |
 
 - GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96`
 - USDCHF `F57_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48`
+- USDCHF `F55_L40_l3_T25_t70_R0_V0_S2_D2_A21_O0.50_X11_P3.00_Q8.00_TR2556_H144`
+- GBPJPY `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H48`
+- NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144`
+- NZDUSD `F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.50_Q10.00_TR20_H96`
+- USDCHF `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
+- NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
+- USDCHF `F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.00_Q8.00_TR11_H144`
+- USDCHF `F55_L11_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P2.50_Q8.00_TR1306_H288`
+- NZDUSD `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
+- GBPJPY `F55_L40_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P2.00_Q10.00_TR1303_H48`
+- NZDUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- GBPJPY `F55_L3_l3_T15_t25_R0_V0_S7_D1_A14_O0.50_X51_P2.00_Q10.00_TR2604_H96`
+- USDCHF `F55_L6_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.50_Q10.00_TR1244_H144`
+- USDCHF `F55_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
 
 ## Book elargi (DEMO + VEILLE), demo seulement
 
 | | |
 |---|---|
-| strategies retenues | 2 sur 74 |
-| risque par trade | 0.20 % |
+| strategies retenues | 18 sur 80 |
+| risque par trade | 0.10 % |
 | P(objectif +8 % en 250 jours) | 100 % |
-| P(casse) | 0.1 % |
-| duree mediane si reussite | 81 jours ouvres |
-| rendement moyen | 2.08 % par mois |
-| mois positifs | 91 % |
-| pire mois | -1.24 % |
+| P(casse) | 0.0 % |
+| duree mediane si reussite | 34 jours ouvres |
+| rendement moyen | 5.11 % par mois |
+| mois positifs | 94 % |
+| pire mois | -1.18 % |
 
 - GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96`
 - USDCHF `F57_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48`
+- USDCHF `F55_L40_l3_T25_t70_R0_V0_S2_D2_A21_O0.50_X11_P3.00_Q8.00_TR2556_H144`
+- GBPJPY `F55_L6_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H48`
+- NZDUSD `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X9_P2.50_Q8.00_TR1113_H144`
+- NZDUSD `F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.50_Q10.00_TR20_H96`
+- USDCHF `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
+- NZDJPY `F55_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
+- USDCHF `F55_L40_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.00_Q8.00_TR11_H144`
+- USDCHF `F55_L11_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P2.50_Q8.00_TR1306_H288`
+- NZDUSD `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
+- GBPJPY `F55_L40_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P2.00_Q10.00_TR1303_H48`
+- NZDUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- GBPJPY `F55_L3_l3_T15_t25_R0_V0_S7_D1_A14_O0.50_X51_P2.00_Q10.00_TR2604_H96`
+- USDCHF `F55_L6_l3_T25_t50_R0_V0_S7_D2_A14_O0.50_X5_P3.50_Q10.00_TR1244_H144`
+- USDCHF `F55_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
 
