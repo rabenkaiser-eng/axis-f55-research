@@ -50,9 +50,11 @@ def main():
                 per = {}
                 for att in range(3):
                     per = r.run(sym, lst, PERIODS, tdir="idxw3" + BATCH.lower())
+                    per = {t: v for t, v in per.items() if v and t in set(lst)}
                     if any(per.get(k) for k in per): break
                     n = r.collected(F.INST[POD][0])
                     if n is None or n == 0: time.sleep(20 + 20 * att)
+                per = {t: v for t, v in per.items() if v and t in set(lst)}
                 res = {}
                 for k, d in per.items():
                     rows = sorted([(v["R"], v["n"], short.get(t, t), v.get("dd", 0), v.get("t", 0)) for t, v in d.items()], reverse=True)
