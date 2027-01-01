@@ -1,0 +1,122 @@
+[
+ {
+  "tag": "F55_L1_l80_T10_t25_R0_V0_S17_D1_A14_O0.50_X1_P2.50_Q8.00_TR1227_H96",
+  "sym": "ESPIDXEUR,FRAIDXEUR,EUSIDXEUR",
+  "why": "M4 #1 (mecanisme le plus solide): M30 e50_200<-1.403 + S17(h>=16) + trail 2ATR arme 0.5R; C n57071 mR+0.473 t_adj3.90 R/dd15.66, post-C n127639 mR+0.272 t3.70 R/dd17.92, 14/14 annees>0"
+ },
+ {
+  "tag": "F55_L1_l82_T10_t25_R0_V0_S17_D1_A14_O0.50_X1_P2.50_Q8.00_TR1227_H96",
+  "sym": "ESPIDXEUR,FRAIDXEUR,EUSIDXEUR",
+  "why": "M4 #2: M30 close-EMA200<-2.210 + S17 + TR1227; C mR+0.452 t3.89 R/dd20.34, post-C mR+0.222 t3.08 R/dd14.73, 14/14 annees"
+ },
+ {
+  "tag": "F55_L1_l1_T10_t10_R0_V0_S17_D1_A14_O0.50_X81_P2.50_Q8.00_TR1227_H96",
+  "sym": "ESPIDXEUR,FRAIDXEUR,EUSIDXEUR",
+  "why": "M4 #4: M5 e50_200<-1.810 + S17 + TR1227; C n66239 mR+0.368 t3.62 R/dd23.77, post-C n138489 mR+0.191 t2.82 R/dd10.96"
+ },
+ {
+  "tag": "F55_L65_l1_T20_t10_R0_V0_S17_D1_A14_O0.50_X1_P2.50_Q8.00_TR1227_H96",
+  "sym": "ESPIDXEUR,FRAIDXEUR,EUSIDXEUR",
+  "why": "M4 #3: M5 ATR-ratio<0.80 (id1 T20) + M30 id1 + S17 + TR1227; C n121438 mR+0.301 t3.83 R/dd13.54, post-C n235608 mR+0.265 t4.73 R/dd19.38 (meilleur t post-C de M4)"
+ },
+ {
+  "tag": "F57_L100_l89_T25_t25_R0_V0_S0_D1_A14_O0.50_X89_P2.50_Q8.00_TR0_H48",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M2 #10: H1 e50_200<-1.978 SEUL (porte HTF baissiere, sans heure) + porte neutre 89; C n297217 mR+0.397 t2.94 R/dd7.78 80% ans, post-C mR+0.131 t2.10 - le tag M2 le plus propre (1 seule condition)"
+ },
+ {
+  "tag": "F57_L103_l110_T25_t25_R0_V0_S0_D1_A14_O0.50_X89_P2.50_Q8.00_TR0_H96",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M2 #9: H1 e50_200<3.583 + hour>=17; plus gros n de la famille (C 275605) avec tC3.41 ET tP2.03 (le seul tag M2 a tP>2 sur grand n)"
+ },
+ {
+  "tag": "F55_L104_l110_T25_t25_R0_V0_S0_D1_A14_O0.50_X89_P2.50_Q8.00_TR0_H96",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M2 #11: H4 e50_200<-1.462 + hour>=17, H96; C n72009 mR+1.221 t3.30 R/dd4.47, post-C mR+0.363 t1.79 87% ans - meilleur R/trade post-C de la famille"
+ },
+ {
+  "tag": "F55_L104_l110_T25_t25_R0_V0_S0_D1_A14_O0.50_X120_P2.50_Q8.00_TR0_H96",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M2 #13: H4 e50_200<-1.462 + hour>=17 + M5 ATR<0.8xmoy50 (id120); C n43384 mR+1.555 t2.85, post-C mR+0.491 t1.45 (le trigger M5 augmente le R/trade dans les 2 fenetres)"
+ },
+ {
+  "tag": "F55_L89_l89_T25_t25_R0_V0_S0_D1_A14_O0.50_X112_P2.50_Q8.00_TR0_H12",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M2 #19: hour<=2 UTC (id112) + portes neutres, H12; C n114031 mR+0.124 t4.26 93% ans, post-C mR+0.050 t3.41 93% ans - mecanisme DIFFERENT (drift nuit asiatique), t le plus stable des 2 fenetres"
+ },
+ {
+  "tag": "F55_L7_l5_T25_t25_R0_V0_S0_D1_A14_O0.50_X69_P2.50_Q8.00_TR0_H48",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR,ESPIDXEUR,EUSIDXEUR",
+  "why": "M1 #1: H4 ADX<20 (L7) + M30 id5 + M5 day_pos>0.85 (X69), h12; C n48945 mR+0.262 t5.12 R/dd12.79 5/5 ans, post-C n116444 mR+0.128 t4.24 R/dd9.49 9/9 ans, 6/6 symboles"
+ },
+ {
+  "tag": "F55_L7_l1_T25_t20_R0_V0_S0_D1_A14_O0.50_X11_P2.50_Q8.00_TR0_H48",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR,ESPIDXEUR,EUSIDXEUR",
+  "why": "M1 #3: H4 ADX<20 + M30 ATR-contraction(t20) + M5 d_ema200>+1ATR (X11); t le plus symetrique des 24 M1 (C 4.13 / post-C 4.68), R/dd 7.17/8.53, 6/6 symboles"
+ },
+ {
+  "tag": "F55_L10_l7_T20_t25_R0_V0_S0_D1_A14_O0.50_X3_P2.50_Q8.00_TR0_H48",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDEUR,FRAIDXEUR,ESPIDXEUR,EUSIDXEUR",
+  "why": "M1 #5 + SEUL exemplaire M1 avec H4 L10 (close<EMA200-1ATR) au lieu de L7: M30 ADX<20 + M5 volume M30/M5 bas (X3); C n84843 mR+0.265 t3.98 R/dd7.79, post-C n220589 mR+0.103 t4.25 R/dd6.73, 6/6 syms"
+ },
+ {
+  "tag": "F55_L130_l130_T25_t25_R0_V0_S0_D1_A14_O0.50_X131_P2.50_Q8.00_TR0_H48",
+  "sym": "USA500IDXUSD,DEUIDXEUR,FRAIDXEUR,EUSIDXEUR,ESPIDXEUR",
+  "why": "M3 #1 (id remappe 131 = bbw_rel<0.00143 & vendredi): C n104825 mR+0.277 t_adj7.33 t_ex6.07 R/dd3.91, post-C n189757 mR+0.118 t4.63 t_ex3.50 R/dd2.28, 13/15 syms+ - meilleur t des 341 tags"
+ },
+ {
+  "tag": "F55_L130_l130_T25_t25_R0_V0_S0_D1_A14_O0.50_X142_P2.50_Q8.00_TR0_H48",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M3 #13 (id 142 = close dans le bas 10% de la bougie M5): C n545914 mR+0.095 t6.94 t_ex3.89 R/dd5.98, post-C n1021159 mR+0.043 t4.47 t_ex2.18 R/dd3.89, 15/15 symboles positifs dans les 2 fenetres"
+ },
+ {
+  "tag": "F55_L130_l130_T25_t25_R0_V0_S0_D1_A14_O0.50_X149_P2.50_Q8.00_TR0_H24",
+  "sym": "USA500IDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M3 #21 (id 149 = close>EMA200+0.5ATR & ATR<0.8xmoy & hour==17): C n55719 mR+0.261 t6.65 t_ex5.65 100% ans, post-C n120667 mR+0.076 t3.09 t_ex2.05 89% - combine regime haussier + fin de seance"
+ },
+ {
+  "tag": "F55_L130_l130_T25_t25_R0_V0_S0_D2_A14_O0.50_X135_P2.50_Q8.00_TR0_H24",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "M3 #5 (id 135 = SHORT: lundi EU open 7-8h, close>EMA200+1ATR): C n36621 mR+0.284 t6.17 t_ex7.03 100% ans, post-C n71802 mR+0.118 t3.61 t_ex4.35 67% - SEUL short avec preuve dans les 2 fenetres (diversifie la direction)"
+ },
+ {
+  "tag": "F55_L9_l4_T25_t25_R0_V0_S0_D1_A14_O0.50_X29_P2.50_Q8.00_TR0_H96",
+  "sym": "XAUUSD,USA500IDXUSD,USA30IDXUSD,USATECHIDXUSD,FRAIDXEUR",
+  "why": "M5 C1 (proxy R01/R44: H4 pos21>0.75 + M30 RSI<35 + M5 close<sous low20): C n27428 mR+0.118 t1.83 R/dd6.91, post-C n83102 mR+0.072 t2.06 R/dd10.00; contexte 15 indices, mecanisme contournee (achat de survente dans un H4 haut)"
+ },
+ {
+  "tag": "F55_L9_l4_T25_t25_R0_V0_S0_D1_A14_O0.50_X66_P2.50_Q8.00_TR0_H96",
+  "sym": "XAUUSD,USA500IDXUSD,USA30IDXUSD,USATECHIDXUSD,FRAIDXEUR",
+  "why": "M5 C5 (proxy R05: H4 pos21>0.75 + M30 RSI<35 + M5 pos50<0.10): C n18777 mR+0.132 t1.68 R/dd8.60, post-C n57014 mR+0.064 t1.37 R/dd5.54 100%/78% ans"
+ },
+ {
+  "tag": "F60_L2_l10_T25_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.50_Q8.00_TR0_H96",
+  "sym": "USATECHIDXUSD,USA30IDXUSD,DEUIDXEUR",
+  "why": "W10 always-MR (L2 = ret1<0 -> long, sans regime): famille entiere jamais passee au funnel; pooled 15 indices n319497 R+6144.7 R/dd4.56 t6.93 (le mieux des 4 modes F60), 3 symboles positifs dans LES DEUX fenetres (USATECH 4.76/6.14, USA30 3.87/6.77, DEU 2.67/3.37)"
+ },
+ {
+  "tag": "F60_L0_l10_T25_t25_R0_V0_S0_D1_A14_O0.50_X0_P2.50_Q8.00_TR0_H96",
+  "sym": "USATECHIDXUSD,USA30IDXUSD,DEUIDXEUR",
+  "why": "W10 switch H4 (L0 = bull->momentum, bear->MR), mesure par fenetre: C n94073 R/dd0.65 t1.88 / post-C n218343 R/dd3.41 t5.87; mecanisme 'bascule de regime dans le meme tag' qui n'existe dans aucune autre famille - controle direct de L2"
+ },
+ {
+  "tag": "F55_L10_l0_T25_t25_R0_V0_S0_D1_A14_O0.50_X62_P2.50_Q8.00_TR0_H96",
+  "sym": "ESPIDXEUR,FRAIDXEUR,EUSIDXEUR",
+  "why": "W4/W3 cellule de reference (la SEULE positive dans les 2 fenetres avec n>=100 sur ESPIDXEUR): C n106 R+20.94 t1.25 R/dd2.02, SEL+B n142 R+29.58 t1.50 R/dd1.31 - tag de controle obligatoire du batch (config du gagnant actuel)"
+ },
+ {
+  "tag": "F55_L10_l0_T25_t25_R0_V0_S0_D1_A14_O0.50_X62_P2.50_Q8.00_TR1207_H96",
+  "sym": "ESPIDXEUR,FRAIDXEUR,EUSIDXEUR",
+  "why": "W4 #3: meme cellule + trail 2 ATR (TR1207): sim B5 mR +0.024 C / +0.022 SEL (seul axe d'exit qui ameliore R/dd sans sacrifier la moyenne dans les 2 fenetres)"
+ },
+ {
+  "tag": "F58_L5_l25_T50_t15_R0_V0_S0_D1_A14_O0.50_X0_P1.00_Q8.00_TR0_H96",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "W6 F58 ref (dip MR long 1h: close<EMA20/50/200 & RSI<50 & bbw<15bp): C 2013-2017 n8472 R+2790 mean+0.329 R/dd55.3 t+9.93, 4/4 indices positifs (XAU nul) - C-SEUL, aucune mesure post-C -> a valider"
+ },
+ {
+  "tag": "F59_L8_l0_T15_t25_R3_V0_S0_D1_A14_O0.50_X0_P1.50_Q10.00_TR0_H48",
+  "sym": "USA500IDXUSD,USATECHIDXUSD,DEUIDXEUR,FRAIDXEUR",
+  "why": "W7 F59 ref (expansion ATR H4 T15 + regime EMA50>EMA200 H4 R3): C n17129 R+1439 mean+0.084 t5.37 R/dd5.15 5/5 ans - C-SEUL (post-C non mesure) -> crack a tester au retour des pods"
+ }
+]
