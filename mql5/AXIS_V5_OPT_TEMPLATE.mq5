@@ -1389,7 +1389,9 @@ void StepVirtuals()
          MqlDateTime dt,d0; TimeToStruct(iTime(_Symbol,PERIOD_CURRENT,1),dt); TimeToStruct((datetime)vT0[i],d0);
          bool crossed=(dt.day_of_year>d0.day_of_year)||(dt.year>d0.year);
          bool sameDayClose=(dt.year==d0.year && dt.day_of_year==d0.day_of_year && dt.hour>=21 && d0.hour<21);
-         if(vBar[i]>=InpMaxBars || crossed || sameDayClose){ rr=vSide[i]*(cl-vEntry[i])/(InpSLMult*vAtr[i]); done=true; }
+         // InpVolF: 0/1 = template (crossed + sameDayClose) ; 2 = AUCUNE sortie de session ; 3 = crossed seul
+         bool sessX = (InpVolF==2) ? false : ((InpVolF==3) ? crossed : (crossed || sameDayClose));
+         if(vBar[i]>=InpMaxBars || sessX){ rr=vSide[i]*(cl-vEntry[i])/(InpSLMult*vAtr[i]); done=true; }
       }
       if(!done) UpdateTrail(i);
       if(done){ double pip=(_Digits==3||_Digits==5)?0.0001:0.01;
