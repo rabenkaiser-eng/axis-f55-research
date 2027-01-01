@@ -1059,6 +1059,18 @@ void OnTick()
       lng = tl && okL;
       sht = ts && okS;
    }
+   else if(InpFam==60){ // W10 REGIME SWITCH : regime H4 (EMA50>EMA200) -> momentum vs mean-reversion
+      double e50h=B(hE4_50,1), e200h=B(hE4_200,1);
+      bool bull=(e50h>0 && e200h>0 && e50h>e200h);
+      bool mom=(c1>c2);   // ret1 M5 > 0
+      bool tl=false, ts=false;
+      if(InpLook==0){ tl=(bull&&mom)||(!bull&&!mom); ts=(bull&&!mom)||(!bull&&mom); }
+      else if(InpLook==1){ tl=(bull&&!mom)||(!bull&&mom); ts=(bull&&mom)||(!bull&&!mom); }
+      else if(InpLook==2){ tl=(!mom); ts=mom; }
+      else { tl=mom; ts=(!mom); }
+      if(InpRev==1){ bool xx=tl; tl=ts; ts=xx; }
+      lng=tl; sht=ts;
+   }
    if(InpFam<55 && InpRev==1){ bool x=lng; lng=sht; sht=x; }
    bool allowL=true,allowS=true;
    if(InpDir==1) allowS=false;
