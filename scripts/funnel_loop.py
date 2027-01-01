@@ -15,10 +15,12 @@ def main(pod):
         try:
             st = F.load(pod)
             other = F.load("p2" if pod == "72" else "72")
+            cc = Counter(v["sym"] for v in st["cands"].values() if v.get("stage") == "C")
             c = Counter(v["sym"] for v in st["cands"].values() if v.get("stage") in ("A", "B"))
-            if not c:
+            pool = cc if cc else c          # priorite : les candidats a re-tester en C (data nettoyee)
+            if not pool:
                 time.sleep(60); continue
-            sym = c.most_common(1)[0][0]
+            sym = pool.most_common(1)[0][0]; c = pool
             got = False
             for _ in range(1200):
                 try: os.mkdir(lock); got = True; break
