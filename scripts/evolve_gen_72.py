@@ -67,9 +67,9 @@ SPACE54 = dict(
 
 SPACE55 = dict(
     fam=[55],
-    look=list(range(0,72)),        # H4 cond id (0..63 + 64..71 nouveaux)
-    look2=list(range(0,72)),       # M30 cond id
-    rev=list(range(0,72)),         # M5 cond id
+    look=list(range(0,80)),        # H4 cond id (0..63 + 64..71 nouveaux)
+    look2=list(range(0,80)),       # M30 cond id
+    rev=list(range(0,80)),         # M5 cond id
     thr=[10,15,20,25,30,40,50], thr2=[10,15,20,25,30,40,50],
     trend=[0], volf=[0], sess=[0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], atrp=[14],
     off=[0.25,0.5,1.0], dirn=[1,2],
