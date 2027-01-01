@@ -31,7 +31,7 @@ def main(pod):
             finally:
                 try: os.rmdir(lock)
                 except OSError: pass
-                time.sleep(5)
+                time.sleep(30)   # yield : laisse les sweeps/injecteurs en attente prendre le lock
         except Exception as e:
             print("[%s] loop err %s" % (time.strftime("%H:%M:%S"), str(e)[-200:]), flush=True)
             time.sleep(30)
