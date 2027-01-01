@@ -71,7 +71,7 @@ SPACE55 = dict(
     look2=list(range(0,72)),       # M30 cond id
     rev=list(range(0,72)),         # M5 cond id
     thr=[10,15,20,25,30,40,50], thr2=[10,15,20,25,30,40,50],
-    trend=[0], volf=[0], sess=[0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], atrp=[14],
+    trend=[0], volf=[0], sess=[0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], atrp=[14],
     off=[0.25,0.5,1.0], dirn=[1,2],
     sl=[1.0,1.5,2.0,2.5,3.0], tp=[4.0,5.0,8.0,10.0],
     trail=[0]*20 + [0] + [t for t in range(1,48) if t not in (24,25,26)] + [1000 + k*100 + a*10 + q for k in range(1,17) if k not in (4,8) for a in range(6) for q in range(8)],
