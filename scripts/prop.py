@@ -100,6 +100,13 @@ def section(title, cs, R):
           "| P(objectif +%.0f %% en %d jours) | %.0f %% |" % (R["target_pct"], R["horizon_days"], 100 * p), "| P(casse) | %.1f %% |" % (100 * k),
           "| duree mediane si reussite | %s jours ouvres |" % t, "| rendement moyen | %.2f %% par mois |" % (sum(mon) / len(mon)),
           "| mois positifs | %.0f %% |" % (100 * sum(m > 0 for m in mon) / len(mon)), "| pire mois | %.2f %% |" % min(mon), ""]
+    L += ["", "| risque/trade | P(+8 %) | P(casse) | med j | %/mo |", "|---|---|---|---|---|"]
+    for g in (0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35):
+        if g > R["max_risk_pct"]: break
+        pg, kg, tg = simulate(s, g, R)
+        mg = [sum(a for a, _ in s[i:i + 21]) * g for i in range(0, len(s) - 20, 21)]
+        L += ["| %.2f %% | %.0f %% | %.1f %% | %s | %.2f %% |" % (g, 100 * pg, 100 * kg, tg, sum(mg) / len(mg))]
+    L += [""]
     L += ["- %s `%s`" % (c["sym"], c["tag"]) for c in book] + [""]
     return L, dict(risk=g, p_pass=p, p_breach=k, strats=[dict(sym=c["sym"], tag=c["tag"], stage=c["stage"]) for c in book])
 

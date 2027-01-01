@@ -1,12 +1,12 @@
 # PORTEFEUILLE PROP — AXIS F55
-2027-01-01 03:45
+2027-01-01 03:46
 
 ## Book demontre (DEMO + DEMO_PROV)
 
 | | |
 |---|---|
 | strategies | 29 |
-| risque/trade | 0.05 % |
+| risque/trade | 0.35 % |
 | P(+8 % en 250 j) | 100 % |
 | P(casse) | 0.0 % |
 
@@ -45,7 +45,7 @@
 | | |
 |---|---|
 | strategies | 30 |
-| risque/trade | 0.05 % |
+| risque/trade | 0.35 % |
 | P(+8 % en 250 j) | 100 % |
 | P(casse) | 0.0 % |
 
