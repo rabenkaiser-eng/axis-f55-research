@@ -399,6 +399,25 @@ bool gCond(int id, ENUM_TIMEFRAMES tf, int e20h, int e50h, int e200h, int adxhh,
       if(id==78) return (((c1-l1)/rng) < 0.2129);
       return (((MathMin(o1,c1)-l1)/rng) < 0.06803);
    }
+   if(id==89) return true;   // M2 : porte neutre
+   if(id>=100 && id<=105){   // M2 : portes HTF sur le tf du slot (e50_200 / close-EMA200 / close-EMA50)
+      if(id==100) return ((B(e50h,1)-B(e200h,1))/atr < -1.978);
+      if(id==101) return ((B(e50h,1)-B(e200h,1))/atr < -1.414);
+      if(id==102) return ((c1-B(e200h,1))/atr < -2.158);
+      if(id==103) return ((B(e50h,1)-B(e200h,1))/atr <  3.583);
+      if(id==104) return ((B(e50h,1)-B(e200h,1))/atr < -1.462);
+      return ((c1-B(e50h,1))/atr < -1.073);
+   }
+   if(id>=110 && id<=112){   // M2 : heure UTC de la barre 1
+      MqlDateTime dt110; TimeToStruct(iTime(_Symbol,tf,1),dt110);
+      if(id==110) return (dt110.hour >= 17);
+      if(id==111) return (dt110.hour >= 16);
+      return (dt110.hour <= 2);
+   }
+   if(id==120){ double s120=0; for(int k=1;k<=50;k++) s120+=gAtrS(tf,14,k); return (atr/(s120/50.0) < 0.80); }
+   if(id==121){ double s121=0; for(int k=1;k<=20;k++) s121+=iClose(_Symbol,tf,k); return (c1 < s121/20.0); }
+   if(id==122){ double rng122=h1-l1; if(rng122<=0) return false; return ((h1-MathMax(o1,c1))/rng122 > 0.5845); }
+   if(id==123){ return ((c1-iClose(_Symbol,tf,9))/atr < -1.417); }
    return false;
 }
 double gEma34(ENUM_TIMEFRAMES tf, int shift)
