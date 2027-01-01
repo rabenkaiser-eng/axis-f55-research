@@ -31,7 +31,7 @@ def main():
     abbr = {}
     for t in tags:
         g = t.split("_")
-        abbr[t] = "%s_%s_%s_%s_%s_%s" % (g[1], g[2], g[4], g[7], g[11], g[16])
+        abbr[t] = "%s_%s_%s_%s_%s_%s" % (g[1], g[2], g[4], g[7], g[11] if len(g) > 11 else "?", g[-1])
     if not acquire_lock():
         print("lock %s deja pris — abandon" % LOCK, flush=True); return
     try:
