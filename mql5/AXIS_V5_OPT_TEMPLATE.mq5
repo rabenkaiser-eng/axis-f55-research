@@ -150,6 +150,8 @@ bool SessionOk()
    if(InpSess==14) return (h>=16 || h<2);
    if(InpSess==15) return (h>=6 && h<21);
    if(InpSess==16) return (h!=21);   // 16 = toutes heures SAUF 21 UTC (heure du rollover/swap) : pas d'entree au rollover
+   if(InpSess==17) return (h>=16);   // M4 : fin de seance US (>=16 UTC)
+   if(InpSess==18) return (h<6);     // M4 : nuit / Asie
    return (h>=6 && h<21);
 }
 
@@ -418,6 +420,21 @@ bool gCond(int id, ENUM_TIMEFRAMES tf, int e20h, int e50h, int e200h, int adxhh,
    if(id==121){ double s121=0; for(int k=1;k<=20;k++) s121+=iClose(_Symbol,tf,k); return (c1 < s121/20.0); }
    if(id==122){ double rng122=h1-l1; if(rng122<=0) return false; return ((h1-MathMax(o1,c1))/rng122 > 0.5845); }
    if(id==123){ return ((c1-iClose(_Symbol,tf,9))/atr < -1.417); }
+   // ---- M4 : conditions quantiles indices (fixes) ----
+   if(id==80) return ((B(e50h,1)-B(e200h,1))/atr) < -1.403;
+   if(id==81) return ((B(e50h,1)-B(e200h,1))/atr) < -1.810;
+   if(id==82) return ((c1-B(e200h,1))/atr) < -2.210;
+   if(id==83) return ((c1-B(e200h,1))/atr) < -2.730;
+   if(id==84) return ((c1-B(e200h,1))/atr) >  5.171;
+   if(id==86) return ((c1-B(e50h,1))/atr) < -1.347;
+   if(id==87) return ((B(e50h,1)-B(e200h,1))/atr) > 3.591;
+   if(id==85){
+      double s=0,s2=0; for(int k=1;k<=34;k++){ double x=iClose(_Symbol,tf,k); s+=x; s2+=x*x; }
+      double m=s/34.0, sd=MathSqrt(MathMax(s2/34.0-m*m,1e-18));
+      double e=gEma34(tf,1);
+      if(sd<=0.0) return false;
+      return ((c1-e)/(2.0*sd)) < -0.4064;
+   }
    return false;
 }
 double gEma34(ENUM_TIMEFRAMES tf, int shift)
