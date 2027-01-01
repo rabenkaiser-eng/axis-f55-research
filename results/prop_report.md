@@ -6,25 +6,25 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 
 | | |
 |---|---|
-| strategies retenues | 29 sur 29 |
+| strategies retenues | 30 sur 30 |
 | risque par trade | 0.05 % |
 | P(objectif +8 % en 250 jours) | 100 % |
 | P(casse) | 0.0 % |
 | duree mediane si reussite | 58 jours ouvres |
-| rendement moyen | 2.92 % par mois |
+| rendement moyen | 2.91 % par mois |
 | mois positifs | 94 % |
-| pire mois | -1.01 % |
+| pire mois | -0.76 % |
 
 
 | risque/trade | P(+8 %) | P(casse) | med j | %/mo |
 |---|---|---|---|---|
-| 0.05 % | 100 % | 0.0 % | 58 | 2.92 % |
-| 0.10 % | 100 % | 0.4 % | 30 | 5.83 % |
-| 0.15 % | 94 % | 5.7 % | 19 | 8.75 % |
-| 0.20 % | 74 % | 25.8 % | 13 | 11.67 % |
-| 0.25 % | 61 % | 39.2 % | 10 | 14.58 % |
-| 0.30 % | 55 % | 45.0 % | 8 | 17.50 % |
-| 0.35 % | 52 % | 48.4 % | 7 | 20.42 % |
+| 0.05 % | 100 % | 0.0 % | 58 | 2.91 % |
+| 0.10 % | 100 % | 0.4 % | 29 | 5.83 % |
+| 0.15 % | 95 % | 5.0 % | 19 | 8.74 % |
+| 0.20 % | 75 % | 25.4 % | 13 | 11.66 % |
+| 0.25 % | 62 % | 38.2 % | 10 | 14.57 % |
+| 0.30 % | 56 % | 44.5 % | 8 | 17.48 % |
+| 0.35 % | 48 % | 51.9 % | 7 | 20.40 % |
 
 - GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96`
 - USDCHF `F57_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48`
@@ -39,6 +39,7 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 - NZDUSD `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
 - GBPJPY `F55_L40_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P2.00_Q10.00_TR1303_H48`
 - NZDUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- USDCAD `F55_L40_l3_T25_t20_R0_V0_S8_D2_A14_O0.50_X28_P3.00_Q5.00_TR1950_H144`
 - GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
 - GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
 - GBPJPY `F55_L3_l3_T15_t25_R0_V0_S7_D1_A14_O0.50_X51_P2.00_Q10.00_TR2604_H96`
@@ -60,25 +61,25 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 
 | | |
 |---|---|
-| strategies retenues | 30 sur 82 |
+| strategies retenues | 30 sur 101 |
 | risque par trade | 0.05 % |
 | P(objectif +8 % en 250 jours) | 100 % |
 | P(casse) | 0.0 % |
-| duree mediane si reussite | 59 jours ouvres |
-| rendement moyen | 2.90 % par mois |
+| duree mediane si reussite | 60 jours ouvres |
+| rendement moyen | 2.86 % par mois |
 | mois positifs | 94 % |
-| pire mois | -0.69 % |
+| pire mois | -0.43 % |
 
 
 | risque/trade | P(+8 %) | P(casse) | med j | %/mo |
 |---|---|---|---|---|
-| 0.05 % | 100 % | 0.0 % | 59 | 2.90 % |
-| 0.10 % | 100 % | 0.5 % | 30 | 5.80 % |
-| 0.15 % | 91 % | 8.6 % | 19 | 8.70 % |
-| 0.20 % | 72 % | 28.2 % | 13 | 11.60 % |
-| 0.25 % | 63 % | 36.6 % | 11 | 14.51 % |
-| 0.30 % | 55 % | 44.6 % | 8 | 17.41 % |
-| 0.35 % | 55 % | 45.4 % | 7 | 20.31 % |
+| 0.05 % | 100 % | 0.0 % | 60 | 2.86 % |
+| 0.10 % | 100 % | 0.5 % | 30 | 5.72 % |
+| 0.15 % | 93 % | 7.2 % | 20 | 8.58 % |
+| 0.20 % | 76 % | 23.7 % | 14 | 11.44 % |
+| 0.25 % | 63 % | 37.1 % | 11 | 14.30 % |
+| 0.30 % | 58 % | 42.2 % | 9 | 17.15 % |
+| 0.35 % | 52 % | 48.3 % | 7 | 20.01 % |
 
 - GBPJPY `F55_L3_l3_T15_t30_R0_V0_S2_D2_A14_O0.50_X42_P3.00_Q10.00_TR1302_H96`
 - USDCHF `F57_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48`
@@ -93,6 +94,7 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 - NZDUSD `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
 - GBPJPY `F55_L40_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X42_P2.00_Q10.00_TR1303_H48`
 - NZDUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
+- USDCAD `F55_L40_l3_T25_t20_R0_V0_S8_D2_A14_O0.50_X28_P3.00_Q5.00_TR1950_H144`
 - GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
 - GBPUSD `F57_L3_l3_T20_t40_R0_V0_S7_D2_A21_O0.50_X5_P3.00_Q8.00_TR2255_H144`
 - GBPJPY `F55_L3_l3_T15_t25_R0_V0_S7_D1_A14_O0.50_X51_P2.00_Q10.00_TR2604_H96`
@@ -109,5 +111,4 @@ Regles : objectif 8.0 %, perte jour 3.0 %, DD 5.0 % (suiveur), 20 trades/jour ma
 - GBPUSD `F57_L3_l3_T25_t40_R0_V0_S7_D2_A14_O0.50_X28_P3.00_Q10.00_TR6_H96`
 - GBPUSD `F55_L3_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X67_P2.50_Q8.00_TR0_H144`
 - GBPUSD `F55_L3_l3_T25_t50_R0_V0_S2_D2_A14_O0.50_X67_P2.50_Q8.00_TR0_H144`
-- GBPUSD `F55_L3_l3_T20_t50_R0_V0_S2_D2_A14_O0.50_X9_P2.00_Q8.00_TR1302_H48`
 
