@@ -24,7 +24,7 @@ from evolve_gen_72 import SPACE55, canon, canon_tag, parse_tag, tag_of
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "..", "results")
 # i1504 de p2 n'a pas toutes les donnees : i1503 sur les deux pods. Autre valeur : FUNNEL_INST_P2="i1503 .wpi33 97"
-INST = {p: tuple(os.environ.get("FUNNEL_INST_" + p.upper(), "i1503 .wpi33 97").split()) for p in ("72", "p2")}
+INST = {p: tuple(os.environ.get("FUNNEL_INST_" + p.upper(), "i1503 .wpi33 96").split()) for p in ("72", "p2")}   # display 96 : la factory tient :97 (i1502) -> conflit X -> terminal mort en 8-10s
 SEL = [("2019.01.01", "2021.01.01"), ("2023.01.01", "2025.01.01"), ("2025.01.01", "2026.09.30")]
 Y2018 = [("2018.03.01", "2019.01.01")]     # donnees a partir de 2018 : 2 mois laisses aux EMA200 H4
 Y2122 = [("2021.01.01", "2023.01.01")]
