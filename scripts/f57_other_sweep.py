@@ -15,7 +15,7 @@ LOCK = "C:/EAFarm/funnel_%s.lock" % POD
 SYMS = ("EURUSD", "EURGBP", "AUDUSD", "USDCAD")
 
 
-def acquire_lock(timeout=3600):
+def acquire_lock(timeout=14400):
     for _ in range(timeout // 10):
         try:
             os.mkdir(LOCK)
