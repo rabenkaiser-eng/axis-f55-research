@@ -17,9 +17,12 @@ Usage:
 """
 import json, os, subprocess, sys, time
 
+_EXTRA = ["funnel_loop.py", "idx_wlist_sweep.py", "idx_batch_sweep.py", "idx_breakthrough_sweep.py",
+          "idx_f56_sweep.py", "idx_bt_refine_sweep.py", "inject_tags_step.py", "requeue_a.py",
+          "frame_holdout_fx", "thr2_sweep", "pattern_ab"]
 LOCKS = {
-    "72": ("C:/EAFarm/funnel_72.lock", ["funnel.py step 72"]),
-    "p2": ("C:/EAFarm/funnel_p2.lock", ["funnel.py step p2", "frame_holdout_fx", "thr2_sweep", "pattern_ab"]),
+    "72": ("C:/EAFarm/funnel_72.lock", ["funnel.py step 72", "funnel_loop.py 72", " 72 W", " 72 A", " 72 B", " 72 C", " 72 C2", "requeue_a.py 72"] + _EXTRA),
+    "p2": ("C:/EAFarm/funnel_p2.lock", ["funnel.py step p2", "funnel_loop.py p2", " p2 W", " p2 A", " p2 B", " p2 C", "requeue_a.py p2"] + _EXTRA),
 }
 STALE_MINUTES = 30
 
