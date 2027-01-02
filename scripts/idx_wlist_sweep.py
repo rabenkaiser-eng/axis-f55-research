@@ -48,11 +48,11 @@ def main():
                 per = {}
                 for att in range(3):
                     per = r.run(sym, tags, PERIODS, tdir="idxwl" + NAME.lower())
-                    per = {t: v for t, v in per.items() if v and t in set(tags)}
+                    per = {k: {t: v for t, v in d.items() if v and t in set(tags)} for k, d in per.items()}  # per = {periode: {tag: stats}}
                     if any(per.get(k) for k in per): break
                     n = r.collected(F.INST[POD][0])
                     if n is None or n == 0: time.sleep(20 + 20 * att)
-                per = {t: v for t, v in per.items() if v and t in set(tags)}
+                per = {k: {t: v for t, v in d.items() if v and t in set(tags)} for k, d in per.items()}  # per = {periode: {tag: stats}}
                 res = {}
                 for k, d in per.items():
                     rows = sorted([(v["R"], v["n"], abbr.get(t, t), v.get("dd", 0), v.get("t", 0)) for t, v in d.items()], reverse=True)

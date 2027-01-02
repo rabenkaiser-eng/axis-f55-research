@@ -1,1 +1,5 @@
 work_idxw2/*.npz
+*.npz
+work_*/
+traces_sample/
+*.log

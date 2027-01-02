@@ -1,0 +1,178 @@
+== 1. PROFIL HORAIRE DE-MOYENNE PAR SYMBOLE (mean_f1(h) - mean_f1(sym)) ==
+USA500IDXUSD    +0.19 -0.04 +0.02 +0.10 +0.23 +0.11 -0.06 -0.07 -0.06 -0.04 +0.09 -0.05 -0.07 +0.08 +0.03 -0.03 -0.05 +0.10 -0.06 +0.00 +0.16   .   -0.19 -0.09
+USATECHIDXUSD   +0.18 -0.00 +0.04 +0.06 +0.30 +0.18 -0.09 -0.11 -0.04 -0.02 +0.11 +0.08 -0.04 -0.01 -0.01 -0.05 -0.06 +0.05 -0.09 -0.02 -0.09   .   -0.06 +0.03
+USA30IDXUSD     +0.20 -0.01 +0.07 +0.08 +0.24 +0.30 -0.01 -0.11 -0.10 -0.03 +0.08 -0.04 -0.10 +0.10 +0.05 -0.05 -0.05 +0.09 -0.08 -0.03 -0.08   .   -0.08 -0.09
+DEUIDXEUR       +0.26 +0.03 +0.01 -0.12 +0.34 +0.87 +0.06 -0.08 -0.03 -0.03 +0.01 -0.04 -0.11 -0.06 -0.03 -0.06 -0.04 +0.13 +0.08 -0.17 -0.20 -0.27 +0.00 +0.01
+FRAIDXEUR       +0.28 +0.05 +0.06 -0.09 +0.32 +0.80 -0.13 -0.18 +0.02 -0.01 +0.02 -0.02 -0.05 -0.01 -0.05 -0.09 -0.03 +0.16 +0.11 -0.18 -0.53 -0.28 +0.05 +0.12
+GBRIDXGBP       +0.09 -0.04 +0.10 -0.13 +0.38 +0.90 +0.13 -0.08 -0.11 -0.08 -0.01 +0.02 -0.01 +0.06 -0.05 -0.07 -0.05 +0.14 +0.05 -0.14 -0.52 -0.55 -0.03 -0.07
+ITAIDXEUR         .     .     .     .     .     .     .   -0.23 -0.03 -0.06 +0.01 +0.08 +0.12 +0.01 -0.02 +0.01   .     .     .     .     .     .     .     .  
+EUSIDXEUR         .     .     .     .     .     .   -0.17 -0.12 +0.05 +0.01 +0.08 +0.01 -0.03 +0.00 +0.00 -0.04 -0.04 +0.10 +0.08 +0.04   .     .     .     .  
+ESPIDXEUR         .     .     .     .     .     .     .   -0.10 -0.02 -0.06 +0.03 -0.03 +0.04 +0.07 -0.00 -0.04 -0.01 +0.24 +0.38   .     .     .     .     .  
+CHEIDXCHF         .     .     .     .     .     .   -0.24 -0.21 -0.04 +0.02 +0.03 +0.02 -0.02 -0.03 +0.03 +0.03 +0.02 +0.22 +0.13 +0.09   .     .     .     .  
+JPNIDXJPY       -0.05 -0.06 -0.06 -0.16 +0.06 +0.01 +0.09 -0.03 -0.04 -0.00 +0.13 +0.07 +0.03 +0.02 -0.02 +0.00 +0.02 +0.24 +0.09 +0.05 +0.01 -0.03 -0.96 -0.50
+HKGIDXHKD         .   +0.01 -0.00 +0.03 -0.39 -0.13 +0.04 -0.02 +0.01 +0.04 +0.11 +0.07 -0.01 +0.00 -0.08 +0.21 +0.04 +0.21 +0.03   .     .     .     .     .  
+AUSIDXAUD       -0.09 -0.12 -0.16 -0.06 +0.11 -0.04 -0.00 -0.06 -0.06 -0.04 +0.09 -0.04 -0.07 +0.28 +0.09 -0.05 +0.03 +0.13 +0.03 -0.08 -0.29   .   +0.58 -0.04
+XAUUSD          +0.16 +0.25 +0.02 -0.17 +0.19 +0.29 -0.20 -0.25 -0.18 -0.05 +0.07 -0.02 +0.02 -0.07 -0.01 -0.01 +0.06 -0.01 -0.01 -0.07 -0.21 +0.60 +0.06 -0.06
+MOYENNE 14 sym +0.14 +0.01 +0.01 -0.05 +0.18 +0.33 -0.05 -0.12 -0.04 -0.02 +0.06 +0.01 -0.02 +0.03 -0.00 -0.02 -0.01 +0.14 +0.06 -0.05 -0.19 -0.11 -0.07 -0.08
+  heures              0     1     2     3     4     5     6     7     8     9    10    11    12    13    14    15    16    17    18    19    20    21    22    23
+
+== 2. STABILITE : cond RSI>65 (id5) M5/M30/H4 et bande 2sig (54) par annee et par symbole ==
+-- mean_f1 | RSI>65 (M5) par annee --
+USA500IDXUSD    n= 47013 mean_f1|rsi>65=-0.006  (freq 21.4%)
+USATECHIDXUSD   n= 48321 mean_f1|rsi>65=+0.054  (freq 21.6%)
+USA30IDXUSD     n= 47375 mean_f1|rsi>65=+0.058  (freq 21.0%)
+DEUIDXEUR       n= 47667 mean_f1|rsi>65=+0.052  (freq 20.7%)
+FRAIDXEUR       n= 46899 mean_f1|rsi>65=-0.015  (freq 20.6%)
+GBRIDXGBP       n= 46091 mean_f1|rsi>65=+0.040  (freq 20.6%)
+ITAIDXEUR       n= 18416 mean_f1|rsi>65=+0.138  (freq 22.3%)
+EUSIDXEUR       n= 34229 mean_f1|rsi>65=-0.005  (freq 19.9%)
+ESPIDXEUR       n= 32917 mean_f1|rsi>65=+0.054  (freq 21.0%)
+CHEIDXCHF       n= 36303 mean_f1|rsi>65=+0.059  (freq 21.2%)
+JPNIDXJPY       n= 54755 mean_f1|rsi>65=+0.062  (freq 21.3%)
+HKGIDXHKD       n= 23867 mean_f1|rsi>65=+0.077  (freq 20.8%)
+AUSIDXAUD       n= 49274 mean_f1|rsi>65=+0.054  (freq 20.7%)
+XAUUSD          n= 74980 mean_f1|rsi>65=-0.093  (freq 18.2%)
+par annee : annee  n  mean_f1|rsi>65  mean_f1_base  ratio | n54 mean_f1|54
+2013  n5= 103083 f1=+0.092  base=+0.053  ratio=1.7 | n54=  9589 f1=-0.049
+2014  n5= 138900 f1=-0.023  base=+0.044  ratio=-0.5 | n54= 13947 f1=-0.010
+2015  n5= 114301 f1=+0.005  base=+0.004  ratio=1.3 | n54= 11574 f1=-0.052
+2016  n5= 116429 f1=+0.029  base=+0.015  ratio=1.9 | n54= 11530 f1=+0.051
+2017  n5= 117235 f1=+0.058  base=+0.079  ratio=0.7 | n54= 10641 f1=+0.106
+
+== 3. GAPS DE SESSION (barre i -> i+1 avec trou > 15 min) ==
+n gaps=25311  mean gret=+0.1572 ATR  median=+0.0084  |mean|=2.453
+par symbol : h_fermeture(h0) le plus frequent, n, mean_gret, |gret|, duree med (min)
+USA500IDXUSD    n= 2437 h0_top=20 ( 821)  mean=+0.041  |g|=1.51  medlen=   50min
+USATECHIDXUSD   n= 2184 h0_top=20 ( 794)  mean=+0.146  |g|=1.65  medlen=   50min
+USA30IDXUSD     n= 1927 h0_top=20 ( 798)  mean=+0.104  |g|=1.70  medlen=   65min
+DEUIDXEUR       n= 1258 h0_top=20 ( 404)  mean=+0.297  |g|=3.20  medlen=  605min
+FRAIDXEUR       n= 1560 h0_top=19 ( 429)  mean=+0.106  |g|=2.58  medlen=  605min
+GBRIDXGBP       n= 1508 h0_top=20 ( 384)  mean=+0.072  |g|=2.50  medlen=  605min
+ITAIDXEUR       n=  937 h0_top=15 ( 502)  mean=+0.496  |g|=2.91  medlen=  925min
+EUSIDXEUR       n= 2254 h0_top=19 ( 827)  mean=+0.142  |g|=2.33  medlen=  605min
+ESPIDXEUR       n= 1611 h0_top=15 ( 569)  mean=+0.278  |g|=4.13  medlen=  935min
+CHEIDXCHF       n= 1555 h0_top=19 ( 681)  mean=+0.389  |g|=3.26  medlen=  605min
+JPNIDXJPY       n= 1447 h0_top=20 ( 400)  mean=+0.140  |g|=3.56  medlen=  300min
+HKGIDXHKD       n= 2129 h0_top= 3 ( 664)  mean=+0.157  |g|=2.61  medlen=   65min
+AUSIDXAUD       n= 3045 h0_top=19 ( 771)  mean=-0.256  |g|=2.19  medlen=   45min
+XAUUSD          n= 1459 h0_top=20 ( 693)  mean=+0.772  |g|=1.79  medlen=   65min
+
+-- mean gret par heure de fermeture (h0) : --
+h0= 0 n=  164 mean=+0.020 |g|=1.19 medlen=  25
+h0= 1 n=  207 mean=+0.424 |g|=1.74 medlen=  30
+h0= 2 n=  313 mean=+0.302 |g|=1.28 medlen=  35
+h0= 3 n=  928 mean=+0.047 |g|=0.85 medlen=  65
+h0= 4 n=  438 mean=-0.012 |g|=0.91 medlen=  40
+h0= 5 n=  467 mean=+0.408 |g|=1.53 medlen=  45
+h0= 6 n=  674 mean=+0.210 |g|=1.51 medlen=  45
+h0= 7 n=  210 mean=+0.031 |g|=1.39 medlen=  25
+h0= 8 n=  620 mean=+0.123 |g|=1.99 medlen=  50
+h0= 9 n=  215 mean=+0.376 |g|=1.17 medlen=  25
+h0=10 n=  279 mean=+0.096 |g|=1.08 medlen=  25
+h0=11 n=  283 mean=-0.024 |g|=1.14 medlen=  25
+h0=12 n=  275 mean=-0.383 |g|=1.95 medlen=  25
+h0=13 n=  271 mean=+0.287 |g|=3.93 medlen= 695
+h0=14 n=  134 mean=-0.473 |g|=3.24 medlen= 102
+h0=15 n= 2052 mean=+0.272 |g|=3.43 medlen= 925
+h0=16 n= 1228 mean=+0.217 |g|=2.67 medlen= 925
+h0=17 n=  811 mean=-0.014 |g|=3.19 medlen= 350
+h0=18 n=  785 mean=+0.175 |g|=2.89 medlen=  60
+h0=19 n= 4522 mean=+0.064 |g|=3.48 medlen= 605
+h0=20 n= 6285 mean=+0.285 |g|=2.66 medlen= 600
+h0=21 n= 2982 mean=+0.065 |g|=1.67 medlen=  65
+h0=22 n=  976 mean=+0.048 |g|=0.95 medlen=  45
+h0=23 n=  192 mean=+0.327 |g|=1.23 medlen=  30
+
+-- mean gret par heure d'ouverture (h1) : --
+h1= 0 n=  671 mean=+0.150 |g|=3.76
+h1= 1 n= 1855 mean=+0.044 |g|=4.26
+h1= 2 n=  192 mean=-0.071 |g|=0.83
+h1= 3 n=  350 mean=+0.183 |g|=1.07
+h1= 4 n=  277 mean=+0.108 |g|=0.78
+h1= 5 n= 1018 mean=+0.072 |g|=0.86
+h1= 6 n= 5067 mean=+0.241 |g|=3.31
+h1= 7 n= 4768 mean=+0.296 |g|=3.28
+h1= 8 n= 1336 mean=+0.416 |g|=3.54
+h1= 9 n=  468 mean=-0.141 |g|=1.06
+h1=10 n=  283 mean=-0.051 |g|=1.31
+h1=11 n=  289 mean=+0.020 |g|=1.11
+h1=12 n=  265 mean=-0.068 |g|=1.02
+h1=13 n=  362 mean=+0.138 |g|=2.92
+h1=14 n=  269 mean=-0.114 |g|=3.46
+h1=15 n=  101 mean=-0.598 |g|=2.12
+h1=16 n=  238 mean=-0.006 |g|=0.81
+h1=17 n=  340 mean=-0.044 |g|=0.74
+h1=18 n=  407 mean=+0.136 |g|=0.71
+h1=19 n=  829 mean=+0.105 |g|=0.94
+h1=20 n= 1070 mean=+0.047 |g|=0.47
+h1=21 n=  699 mean=+0.028 |g|=0.45
+h1=22 n= 2396 mean=+0.199 |g|=1.54
+h1=23 n= 1761 mean=-0.049 |g|=1.82
+
+== 4. HEURES PRESENTES PAR MOIS (USA500 2014-2017, barres M5) : h avec le plus de barres manquantes ==
+-- USA500IDXUSD : barres par heure 19..23 et par annee --
+  2013 h19..23=[2617, 1931, 805, 1185, 1596]  (bars h6-19=31023)
+  2014 h19..23=[2702, 2319, 915, 1634, 2433]  (bars h6-19=40841)
+  2015 h19..23=[2998, 1329, 383, 289, 644]  (bars h6-19=42477)
+  2016 h19..23=[3012, 1171, 97, 0, 24]  (bars h6-19=42079)
+  2017 h19..23=[2974, 1142, 38, 21, 21]  (bars h6-19=41322)
+  juinet~ h19..23=[1211, 422, 72, 519, 520] ; janvier~ h19..23=[1050, 1087, 389, 59, 362]
+-- DEUIDXEUR : barres par heure 19..23 et par annee --
+  2013 h19..23=[1687, 1421, 969, 1307, 1362]  (bars h6-19=33200)
+  2014 h19..23=[2938, 2608, 1951, 2184, 2436]  (bars h6-19=41755)
+  2015 h19..23=[3047, 1276, 327, 228, 370]  (bars h6-19=41859)
+  2016 h19..23=[3072, 1247, 15, 0, 0]  (bars h6-19=41735)
+  2017 h19..23=[3047, 1251, 9, 0, 0]  (bars h6-19=41289)
+  juinet~ h19..23=[1258, 428, 260, 514, 513] ; janvier~ h19..23=[981, 981, 309, 196, 301]
+
+== 5. CORRELATION : intra-journaliere par plage horaire (H1 returns) ==
+-- plage toutes n_keys=3962 mean pairwise=0.463 ; paires US/EU, US/HKG, EU/XAU, US/XAU :
+    USA500-USATEC: 0.85
+    USA500-DEUIDX: 0.68
+    USA500-HKGIDX: 0.57
+    USA500-JPNIDX: 0.71
+    USA500-XAUUSD: -0.17
+    DEUIDX-XAUUSD: -0.20
+    DEUIDX-FRAIDX: 0.87
+    USA500-AUSIDX: 0.76
+    DEUIDX-JPNIDX: 0.65
+-- plage 13-20 US n_keys=1302 mean pairwise=0.427 ; paires US/EU, US/HKG, EU/XAU, US/XAU :
+    USA500-USATEC: 0.86
+    USA500-DEUIDX: 0.71
+    USA500-HKGIDX: 0.50
+    USA500-JPNIDX: 0.63
+    USA500-XAUUSD: -0.28
+    DEUIDX-XAUUSD: -0.28
+    DEUIDX-FRAIDX: 0.89
+    USA500-AUSIDX: 0.58
+    DEUIDX-JPNIDX: 0.59
+-- plage 7-15 EU n_keys=3925 mean pairwise=0.455 ; paires US/EU, US/HKG, EU/XAU, US/XAU :
+    USA500-USATEC: 0.87
+    USA500-DEUIDX: 0.70
+    USA500-HKGIDX: 0.49
+    USA500-JPNIDX: 0.65
+    USA500-XAUUSD: -0.16
+    DEUIDX-XAUUSD: -0.23
+    DEUIDX-FRAIDX: 0.88
+    USA500-AUSIDX: 0.59
+    DEUIDX-JPNIDX: 0.61
+-- plage 0-7 ASIA n_keys=323 mean pairwise=0.424 ; paires US/EU, US/HKG, EU/XAU, US/XAU :
+    USA500-USATEC: 0.92
+    USA500-DEUIDX: 0.69
+    USA500-HKGIDX: 0.52
+    USA500-JPNIDX: 0.71
+    USA500-XAUUSD: -0.18
+    DEUIDX-XAUUSD: -0.13
+    DEUIDX-FRAIDX: 0.83
+    USA500-AUSIDX: 0.69
+    DEUIDX-JPNIDX: 0.74
+-- plage 16-23 n_keys=36 mean pairwise=0.415 ; paires US/EU, US/HKG, EU/XAU, US/XAU :
+    USA500-USATEC: 0.89
+    USA500-DEUIDX: 0.43
+    USA500-HKGIDX: 0.63
+    USA500-JPNIDX: 0.48
+    USA500-XAUUSD: -0.19
+    DEUIDX-XAUUSD: -0.24
+    DEUIDX-FRAIDX: 0.85
+    USA500-AUSIDX: 0.67
+    DEUIDX-JPNIDX: 0.47
